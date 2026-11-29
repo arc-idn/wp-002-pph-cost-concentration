@@ -1,0 +1,183 @@
+# M. Methods, data and what the deposited bundle can and cannot rebuild {#methods}
+
+This block states the whole method before any result, so that a reader can judge every later
+number against the choices that produced it. Eight subsections cover the source, the cohort, the
+condition list, the money, the variables, the statistics, the disclosure control and, last, the
+analyses that the deposited bundle deliberately cannot rebuild.
+
+## M.1 The data source, and why this particular sample
+
+```{r tbl-m1}
+tbl(data.frame(
+  Item = c("Database", "Schema", "Table", "Sampling frame", "Sample size",
+           "Weight variable", "Period usable here", "Unit of analysis", "Money variable"),
+  Specification = c("BPJS Kesehatan Sample Data (JKN administrative claims)",
+    "reguler",
+    "fkrtl, secondary and tertiary care claims",
+    "One per cent random sample of households, not of individuals",
+    paste0(ri(as.numeric(A$denom$n[nrow(A$denom)])), " members in ", A$denom$yr[nrow(A$denom)]),
+    "PSTV15, projecting the sample to national membership",
+    paste0(min(A$years), " to ", max(A$years), ", ", length(A$years), " years"),
+    "One inpatient episode (FKL10 = 2)",
+    "FKL48, the amount verified and paid")),
+  "Table M.1. The source, stated once, so that every later number inherits it.")
+```
+
+The household sampling frame is the reason this sample and not another is used. A sample drawn on
+households keeps whole families together, which is what makes a person-level and a household-level
+statistic meaningful at all, and it is the sample BPJS documents as valid for trends over time and
+for rates against the membership denominator. A sample drawn on episodes would answer none of that.
+
+## M.2 The cohort: what counts as a preventable admission
+
+```{r tbl-m2}
+tbl(data.frame(
+  Step = c("1. Setting", "2. Diagnosis field", "3. Condition list", "4. Period",
+           "5. Cost filter", "6. Weighting"),
+  Rule = c("Inpatient claims only, FKL10 = 2. Outpatient contacts are excluded, because a preventable hospitalisation is by definition an admission.",
+    "The admission diagnosis FKL15A, truncated to three ICD-10 characters. The admission diagnosis, not the discharge diagnosis, because the question is why the person was admitted.",
+    paste0("Membership of the curated True ACSC list, ", A$n_true_codes, " three-character codes."),
+    paste0(min(A$years), " to ", max(A$years), ". FKL15A is empty on every inpatient row in 2015 and 2016, so no preventable admission can be identified in those two years."),
+    "No cost filter. Zero-cost and very high-cost episodes are retained, and the effect of removing the tail is measured rather than assumed (block E).",
+    "Every population figure is weighted by PSTV15. Unweighted counts appear only where the question is about the sample itself.")),
+  "Table M.2. The six decisions that define the cohort. Each is a place where a different reasonable choice would give a different number.")
+```
+
+## M.3 The True ACSC list
+
+```{r tbl-m3}
+am <- as.data.table(A$acsc)[, .(codes = .N), by = .(disease_group, acsc_type)][order(-codes)]
+tbl(am[, .(`Disease group` = disease_group, `ACSC type` = acsc_type, `ICD-10 codes` = codes)],
+    paste0("Table M.3. The ", A$n_true_codes, " codes of the True ACSC list, by disease group and type. The list is curated, not a published international list applied unchanged, so this table is the definition."))
+```
+
+```{r fig-m3}
+#| fig-width: 11
+#| fig-height: 6.5
+ggplot(am, aes(reorder(disease_group, codes), codes, fill = acsc_type)) +
+  geom_col(width = .7) + coord_flip() +
+  scale_fill_manual(values = TYPE_COLS, name = NULL) +
+  labs(title = "Figure M.3. How the condition list is distributed across disease groups",
+       subtitle = paste0(A$n_true_codes, " three-character ICD-10 codes on the curated True ACSC list"),
+       x = NULL, y = "number of ICD-10 codes") +
+  theme_arc(legend = "top")
+```
+
+A list with many codes in one group is not the same as a group with much spending. The Pareto in
+block F is the corrective: the two orderings are not the same, and the difference is itself a
+finding about where a preventable-admission programme would have to work.
+
+## M.4 Cost, weighting and the national projection
+
+```{r tbl-m4}
+dn <- as.data.table(A$denom)
+tbl(dn[, .(Year = yr, `Sample members` = ri(as.numeric(n)),
+           `Weighted membership` = ri(as.numeric(wpop)),
+           `Implied weight` = rb(as.numeric(wpop)/as.numeric(n), 1))],
+    "Table M.4. The denominator behind every rate in this report, and the average projection factor per year.")
+```
+
+Two properties of this weighting matter later. It varies by household, so the effective weight
+behind any one figure is not the average in this table; and its upper tail is long, which is why
+block Q measures how much of the weighted total rests on the few heaviest rows.
+
+## M.5 Variables and how each was derived
+
+```{r tbl-m5}
+tbl(data.frame(
+  Variable = c("Cost", "Episode", "Length of stay", "Death", "ACSC type", "Disease group",
+               "Severity", "Membership segment", "Subsidy status", "Ward class",
+               "Ownership", "Age", "Island group", "Catastrophic"),
+  Derivation = c("FKL48, verified and paid, in rupiah, weighted for national figures",
+    "One claim row in fkrtl with FKL10 = 2",
+    "Discharge date minus admission date, in days; a same-day stay counts as 1 for bed-day rates",
+    "Discharge status recorded as death",
+    "Assigned per ICD-10 code on the True ACSC list: acute, chronic, vaccine-preventable or other",
+    "Assigned per ICD-10 code on the same list",
+    "Read from the terminal word of the INA-CBG group label: RINGAN, SEDANG or BERAT",
+    "PSTV05 membership class, labelled PBI APBN, PBI APBD, PPU, PBPU, BP",
+    "PBI against non-PBI, that is subsidised against contributory",
+    "The ward class on the claim, I, II or III",
+    "Government against private, from the facility register",
+    "Age at admission, in completed years",
+    "Province mapped to Sumatera, Jawa, Bali-Nusa Tenggara, Kalimantan, Sulawesi, Maluku-Papua",
+    "An episode above the 90th percentile of episode cost")),
+  "Table M.5. Every variable used, and the field it comes from. Nothing in this report is derived from a variable not listed here.")
+```
+
+## M.6 The statistics, and what each one is sensitive to
+
+```{r tbl-m6}
+tbl(data.frame(
+  Measure = c("Gini coefficient", "Top decile share", "Top percentile share", "Lorenz curve",
+              "Pareto ordering", "Between and within decomposition", "Shift-share",
+              "Kitagawa decomposition", "Spearman rank correlation"),
+  `What it measures` = c("Inequality of cost across episodes, 0 = every episode identical, 1 = one episode holds everything",
+    "Share of total spending held by the most expensive tenth of episodes",
+    "The same for the most expensive hundredth",
+    "Cumulative share of spending against cumulative share of episodes",
+    "Conditions ranked by spending, cumulated",
+    "How much of the total inequality lies between strata and how much inside them",
+    "Splitting a change in spending into a volume part and a unit-cost part",
+    "Splitting a gap in cost per admission into an age-composition part and a within-age part",
+    "Whether the ranking of conditions holds from year to year"),
+  `Sensitive to` = c("The upper tail, and to whether the unit is the admission or the person",
+    "The same, more bluntly",
+    "Extreme values almost entirely",
+    "Little; it shows the whole distribution rather than summarising it",
+    "The choice of grouping level, condition against ICD-10 code",
+    "The number of strata; more strata mechanically raise the between share",
+    "The choice of base year",
+    "The width of the age bands",
+    "The number of conditions common to both years"),
+  check.names = FALSE),
+  "Table M.6. Each measure with the assumption that would break it. Block E tests the first three against fourteen alternative specifications.")
+```
+
+## M.7 Disclosure control
+
+```{r tbl-m7}
+tbl(data.frame(
+  Rule = c("No row-level data leaves the analysis folder",
+           "No identifying column in any output",
+           "Minimum cell size",
+           "Maximum output size",
+           "Geography published",
+           "Assertion, not intention"),
+  Applied = c("The working bundle holds row-level admission records with a person identifier, a household identifier and an exact date of birth. The bundle deposited on the card has that table removed.",
+    "Every emitted table is checked for a person, household, date-of-birth, national-identity or name column before it is written.",
+    "Any cell built on fewer than 10 raw episodes is blanked, not rounded.",
+    "No emitted table may exceed 5,000 rows, which forbids a table that is row-level in disguise.",
+    "Province and island group. Nothing below province is published.",
+    "These rules run as assertions inside the engine: a violation stops the run rather than producing a file.")),
+  "Table M.7. The disclosure rules, and where each is enforced.")
+```
+
+## M.8 What the deposited bundle cannot rebuild, and why
+
+```{r tbl-m8}
+tbl(data.frame(
+  Analysis = c("Every table and figure in this report",
+               "The person-level concentration in block P",
+               "The participant flow in block F0",
+               "The fourteen specifications in block E",
+               "A patient-level care pathway", "A household-level financial burden",
+               "Anything below province"),
+  `Rebuilds from the card bundle` = c("Yes", "Yes, from the stored aggregates",
+    "Yes, from the stored counts", "Yes, from the stored table",
+    "No", "No", "No"),
+  Reason = c("The card carries the de-identified aggregate bundle and the engine that made it, and the depth tables this document reads.",
+    "The person-level Gini and repeat-admission tables are stored as aggregates; the person identifiers behind them are not.",
+    "The counts are stored; the rows they count are not.",
+    "The fourteen recomputations are stored as a table; recomputing a fifteenth needs the row-level data.",
+    "Requires the person identifier, which is deliberately absent.",
+    "Requires the household identifier, which is deliberately absent.",
+    "Requires the district code, which is deliberately absent."),
+  check.names = FALSE),
+  "Table M.8. The honest boundary of the deposited bundle. A reader who wants to recompute this report can; a reader who wants to go below it cannot, by design.")
+```
+
+The distinction matters for how the reproducibility claim on this card should be read. The claim
+is that every published number can be re-derived from code that is deposited beside it, and the
+extraction that reaches the source database is quoted verbatim in the provenance block. The claim
+is not that a reader holds the individual records, and it should not be.

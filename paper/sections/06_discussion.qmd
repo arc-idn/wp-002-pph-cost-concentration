@@ -1,0 +1,65 @@
+# Discussion
+
+## Principal findings
+
+Preventable inpatient spending in JKN is large, concentrated and driven by admission volume. Preventable admissions took `r P(hl$cost_share_of_inpatient_latest)` of inpatient spending in `r Y(8)`. The costliest tenth of admissions absorbed `r P(hl$top10_share)` of preventable spending. Admission volume drove `r P(DN2$growth_pct_from_volume,0)` of spending growth since `r Y(1)`. Concentration changed little across years and followed clinical conditions more closely than provinces, with `r P(DN2$gini_between_group_pct,0)` of the Gini coefficient between disease groups vs `r P(DN2$gini_between_prov_pct,0)` between provinces. Coronary heart disease, gastroenteritis and stroke led spending both overall and in `r Y(8)`. Cardiovascular conditions combined a large volume with a high cost per admission.
+
+The main finding held under most alternative definitions. The Gini coefficient moved by more than `r Dd("thr_gini")` only when the analysis excluded the costliest decile, restricted the cohort to acute conditions or used patients as the unit in place of admissions. Aggregating by patient is most informative for programme design because the Gini coefficient rose from `r N(DN$episode_gini,2)` to `r N(DN$person_gini,2)`, so repeat admissions concentrate preventable spending among the same people.
+
+## Comparison with other studies
+
+A study using the 2023 National Health Insurance Sample Data found `r N(EXT$solikha_pph_million_2023,2)` million preventable hospitalisations in 2023, or `r N(EXT$solikha_rate_per10k_2023,1)` per 10,000 enrolees, with similar rates for acute and chronic conditions [@solikha2026]. The present analysis found `r N(yv(ya,"epi_w",2023)/1e6,2)` million admissions in 2023, at `r N(yv(ya,"rate100k",2023)/10,1)` per 10,000 members. The two figures are of the same order. The difference is consistent with different lists of conditions and denominators. The earlier study reported rates by district and sociodemographic group. The present analysis adds the distribution of cost.
+
+Preventable inpatient spending is concentrated much like health expenditure overall, although the spending measured differs. In the United States, a small proportion of the population accounted for a large share of total expenditure [@berk2001]. A systematic review of high-cost patients found the costliest 10, 5 and 1 per cent of patients accounted for `r P(EXT$wammes_top10,0)`, `r P(EXT$wammes_top5,0)` and `r P(EXT$wammes_top1,0)` of costs within a year [@wammes2018]. The same review attributed high utilisation mainly to chronic and mental illness. The present analysis found lower shares of `r P(DN$person_top10)` for the costliest 10 per cent of patients and `r P(pcn$top1[pcn$unit=="Person"])` for the costliest 1 per cent. The shares cover only the patients' preventable inpatient spending, so the shares are not comparable with figures for all health spending. The finding that chronic conditions account for most of the spending agrees with the review.
+
+International evidence supports using the admission rate as an indicator of primary care, with a qualification for Indonesia. Most studies in a systematic review found lower rates of avoidable hospitalisation where access to primary care was greater, with a caution about the need for adjustment factors [@rosano2013]. In Indonesia, lower rates of preventable hospitalisation can reflect limited access to hospital care rather than better primary care [@solikha2026]. The wide spread in provincial rates, from `r Ni(min(bpv$rate100k))` to `r Ni(max(bpv$rate100k))` admissions per 100,000 members, therefore should not be used to rank primary-care quality. Differences in definitions also change the share of admissions counted as preventable [@purdy2009].
+
+## Interpretation of the expectations
+
+The findings largely met the framework's expectations and qualified two. The costliest tenth absorbed far more than a tenth of spending. Concentration changed little across years and was highest in `r gyr$yr[which.max(gyr$gini)]`, a pandemic year. Growth came mainly from the number of admissions. Concentration followed clinical groups more closely than provinces. Patient-level aggregation raised concentration, as expected. The evidence partly met the expectation about sensitivity because the Gini coefficient also moved when the cohort included only acute conditions. The evidence met the expectation about age composition for five of the six island groups, with Kalimantan the exception.
+
+Spending growth from more admissions provides no evidence about primary care. The number of admissions rose faster than membership. Rising admissions for conditions meant to be managed in primary care are consistent with weaker primary care, greater hospital access after JKN expansion, coding changes or a rising burden of disease. Claims cannot distinguish among the explanations. The unit-cost share of growth combines tariffs and case mix, so the small share alone cannot show how much a tariff change could achieve.
+
+The observation code Z03 affects how the leading category is interpreted. About half of spending in the coronary category carries Z03, an administrative code for observation when a suspected disease is ruled out. Z03 reflects real spending on observation admissions and does not indicate a burden of coronary disease. The finding that the cardiovascular group contributes most to concentration therefore applies to the group as recorded in claims. The clinical share would be smaller if observation admissions were separated.
+
+## Limitations
+
+The analysis has seven main limitations.
+
+- The episode is an inpatient claim and not a unique person. A patient with several preventable admissions is counted several times. Repeated counting suits spending analysis because every admission has a cost, but the count cannot measure prevalence among people.
+- The admission diagnosis defines the cohort. The definition uses a single diagnosis field. Coding can vary by hospital and over time, so the volume of some conditions may be overstated or understated.
+- Z03 leads all ICD-10 codes, at `r P(A$z03$share_of_total)` of preventable spending. The analysis retains the administrative observation code because Z03 represents real spending. The analysis reports a separate ranking without Z03.
+- The period is `r Y(1)` to `r Y(8)` and not 2015 to 2024. Every inpatient record lacks an admission diagnosis in 2015 and 2016, so preventable admissions cannot be identified in either year.
+- Cost is the verified amount (FKL48). The amount excludes payments outside the claim, so the figures show the JKN payer's burden and cannot measure the total household burden.
+- The sample is a one per cent household sample, so rates for small provinces carry material sampling uncertainty and extreme ranks warrant caution. The analysis reports no confidence intervals.
+- Claims record neither clinical stage nor care before admission. Cost per admission is a proxy for severity and is confounded by the INA-CBG case mix and local coding practice. Preventability refers to the potential to avoid an admission. Not every preventable admission could have been avoided in every patient, so the figures set an upper bound on spending open to prevention and cannot promise savings.
+
+## Implications for JKN
+
+The results identify where preventable spending is concentrated and the measures needed to address the spending. An effective primary-care intervention would have the most spending to address for the leading conditions, for the chronic cardiovascular group and for patients with repeat admissions. The analysis does not estimate how much an intervention would avert. Programme monitoring should report the preventable-admission rate, cost and the spending share of the costliest decile together because the headline measures changed little over time while admission volume changed substantially. Monitoring should also report spending with and without the observation code Z03 so coding practice does not drive the ranking of conditions.
+
+The claims alone cannot support the study design a purchaser needs to estimate avertable spending. The first step is to link each inpatient claim to the same patient's earlier outpatient claims. Linking claims gives an observed care pathway for an admission on the list. Designs could then estimate effects by comparing areas exposed and unexposed to a change in primary-care policy or by using access to services as an instrument. For each of the four designs, @tbl-causal states what the design would identify and require.
+
+```{r}
+#| label: tbl-causal
+#| tbl-cap: "Four designs that would move the work from description to causal inference, with what each would identify and require."
+# Describe the designs that could answer the causal question.
+tbl(data.frame(
+  Design = c("Link the inpatient claim to the same patient's earlier outpatient claims",
+             "Difference-in-differences around a primary-care policy change",
+             "Instrumental variable based on distance or facility supply",
+             "Cluster-randomised trial of an ambulatory care intervention"),
+  `What the design would identify` = c(
+    "Whether an admission was preceded by contact with primary care, and at what interval. The link turns list membership into an observed care pathway.",
+    "Whether preventable admissions fell in areas exposed to the change, relative to areas not exposed, net of common trends.",
+    "Whether variation in access that is plausibly unrelated to underlying illness changes the admission rate.",
+    "Whether the intervention causes fewer preventable admissions, with the assignment mechanism known."),
+  `What the design requires` = c(
+    "The patient identifier joined across outpatient and inpatient claims, and the summary tables deliberately do not carry the identifier.",
+    "A dated, geographically staggered policy with a credible comparison group, and pre-period trends that can be shown rather than assumed.",
+    "An instrument that moves access without moving illness, a strong and testable claim in itself.",
+    "Field implementation, ethical approval and a follow-up long enough for admissions to accumulate."),
+  Feasibility = c("High. The outpatient claims are in the same sample.", "Medium. Depends on identifying a suitable policy.",
+                  "Low to medium. Instruments in this setting are contestable.", "Low within the claims data. The design is a separate study."),
+  check.names = FALSE))
+```

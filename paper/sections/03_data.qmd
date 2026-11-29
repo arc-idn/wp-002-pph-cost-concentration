@@ -1,0 +1,174 @@
+# Data
+
+## Source and sampling frame
+
+The BPJS Kesehatan Sample Data are an administrative claims sample of JKN members. The analysis used a one per cent random household sample. The sample keeps whole families together, so person-level and household-level statistics are meaningful. The household sample supports trends over time and rates relative to the membership denominator. A sample of episodes would support neither. A study of preventable hospitalisation in Indonesia used the related National Health Insurance Sample Data for 2023 [@solikha2026]. @tbl-source gives the common source specification for all subsequent figures.
+
+```{r}
+#| label: tbl-source
+#| tbl-cap: "Source, sampling frame and unit of analysis. Source: BPJS Kesehatan Sample Data."
+# State the source and sampling frame once, from the denominator table.
+dn <- as.data.table(A$denom)
+tbl(data.frame(
+  Item = c("Data", "Claims file", "Sampling frame", "Sample size", "Weight variable", "Period analysed", "Unit of analysis", "Cost variable"),
+  Specification = c("BPJS Kesehatan Sample Data (JKN administrative claims), regular membership sample",
+    "Secondary and tertiary care claims (FKRTL)",
+    "One per cent random sample of households, not of individuals",
+    paste0(ri(as.numeric(dn$n[nrow(dn)])), " members in ", dn$yr[nrow(dn)]),
+    "PSTV15, the weight that projects the sample to national membership",
+    paste0(min(A$years), " to ", max(A$years), ", ", length(A$years), " years"),
+    "One inpatient episode (FKL10 = 2)",
+    "FKL48, the amount verified and paid")))
+```
+
+## Cohort definition
+
+A preventable admission is an inpatient claim whose admission diagnosis appears on a curated list of conditions. The list contains `r Ni(hl$n_true_codes)` three-character codes from the International Classification of Diseases (ICD-10). The unit of analysis is the inpatient episode, one claim row with FKL10 equal to 2, so outpatient contacts are excluded because a preventable hospitalisation is by definition an admission. The cohort uses the admission diagnosis (FKL15A) over the discharge diagnosis because the question concerns the reason for admission. @tbl-cohort-rules lists the six decisions defining the cohort. A different reasonable choice at any step would change the result. The sensitivity analysis in the Results tests the choices that can vary.
+
+```{r}
+#| label: tbl-cohort-rules
+#| tbl-cap: "The six decisions that define the cohort. Source: BPJS Kesehatan Sample Data."
+# List the cohort rules in the order they are applied.
+tbl(data.frame(
+  Step = c("Setting", "Diagnosis field", "Condition list", "Period", "Cost filter", "Weighting"),
+  Rule = c("Inpatient claims only (FKL10 = 2). Outpatient contacts are excluded.",
+    "The admission diagnosis (FKL15A), truncated to three ICD-10 characters.",
+    paste0("Membership of the curated list of ", A$n_true_codes, " three-character codes."),
+    paste0(min(A$years), " to ", max(A$years), ". The admission diagnosis is empty on every inpatient row in 2015 and 2016, so no preventable admission can be identified in those two years."),
+    "No cost filter. Zero-cost and very high-cost episodes are retained, and the effect of removing the costliest admissions is measured in the sensitivity analysis.",
+    "Every population figure is weighted by PSTV15. Unweighted counts appear only where the question concerns the sample itself.")))
+```
+
+## Period covered
+
+The analysis covers `r Ni(length(A$years))` years from `r Y(1)` to `r Y(8)` within the 2015 to 2024 period. A direct check of the source data found no admission diagnosis on any inpatient row in 2015 and 2016. The diagnosis field was empty on all `r Ni(SRCCHK$rows_2015)` rows in 2015 and all `r Ni(SRCCHK$rows_2016)` rows in 2016. Preventable admissions therefore cannot be identified in either year. The gap limits source coverage and gives no evidence on whether preventable hospitalisation occurred in 2015 and 2016.
+
+## List of conditions
+
+The study uses a curated list instead of applying an international list unchanged, so the list forms part of the definition. Definitions of ambulatory care sensitive conditions vary by country and study, changing the proportion of admissions counted as preventable [@purdy2009; @alfradique2009]. The distribution of codes across disease groups and four condition types (acute, chronic, vaccine-preventable and other) appears in @tbl-acsc-groups and @fig-acsc-groups. Code counts and spending measure different things for each group. The Results show how the ranking by spending differs from the ranking by code count. The Appendix maps every code to a condition, a group and a type.
+
+```{r}
+#| label: tbl-acsc-groups
+#| tbl-cap: "Codes on the list of preventable conditions, by disease group and condition type. Source: curated list of ICD-10 codes."
+# Count the codes of the list by disease group and type.
+am <- as.data.table(A$acsc)[, .(codes = .N), by = .(disease_group, acsc_type)][order(-codes)]
+tbl(am[, .(`Disease group` = disease_group, `Condition type` = acsc_type, `ICD-10 codes` = codes)])
+```
+
+```{r}
+#| label: fig-acsc-groups
+#| fig-cap: "Distribution of the codes on the list across disease groups, coloured by condition type. Source: curated list of ICD-10 codes."
+#| fig-height: 5.5
+# Draw the code counts with black axes.
+ggplot(am, aes(reorder(disease_group, codes), codes, fill = acsc_type)) +
+  geom_col(width = .7) + coord_flip() +
+  scale_fill_manual(values = TYPE_COLS, name = NULL) +
+  labs(x = NULL, y = "Number of ICD-10 codes") + th(10, "top")
+```
+
+## Weighting and denominator
+
+Every national figure is weighted with PSTV15, the household weight for projecting the sample to national membership. Membership grew from `r Ni(yv(A$denom,"wpop",min(A$years))/1e6)` million in `r Y(1)` to `r Ni(yv(A$denom,"wpop",max(A$years))/1e6)` million in `r Y(8)`, so a constant admission count would mean a falling rate. Rates per 100,000 members use the weighted membership of the same year as the denominator. @tbl-denominator gives the denominator and average projection factor for each year. Weights vary by household, and the effective weight for any one figure differs from the average.
+
+```{r}
+#| label: tbl-denominator
+#| tbl-cap: "Weighted membership and sample size by year, with the implied average weight. Source: BPJS Kesehatan Sample Data."
+# Report the denominator behind every rate.
+tbl(dn[, .(Year = yr, `Sample members` = ri(as.numeric(n)), `Weighted membership` = ri(as.numeric(wpop)),
+           `Implied weight` = rb(as.numeric(wpop) / as.numeric(n), 1))])
+```
+
+## Variables
+
+@tbl-variables lists each variable and the corresponding source field. Cost is FKL48, the verified and paid amount. The amount excludes payments outside the claim, including transport and out-of-pocket payments, so cost measures only the burden on the JKN payer. The last word of the Indonesian Case-Based Groups (INA-CBG) label gives the payment system's only severity measure.
+
+```{r}
+#| label: tbl-variables
+#| tbl-cap: "Variables and the claims field from which each variable was derived. Source: BPJS Kesehatan Sample Data."
+# List the derivation of each variable.
+tbl(data.frame(
+  Variable = c("Cost", "Episode", "Length of stay", "Death", "Condition type", "Disease group", "Severity", "Membership segment",
+               "Subsidy status", "Ward class", "Facility ownership", "Age", "Island group", "Catastrophic admission"),
+  Derivation = c("FKL48, verified and paid, in rupiah, weighted for national figures",
+    "One claim row with FKL10 = 2",
+    "Discharge date minus admission date, in days; a same-day stay counts as one day for bed-day rates",
+    "Discharge status recorded as death",
+    "Assigned per ICD-10 code on the list: acute, chronic, vaccine-preventable or other",
+    "Assigned per ICD-10 code on the same list",
+    "Read from the terminal word of the INA-CBG group label: RINGAN (mild), SEDANG (moderate) or BERAT (severe)",
+    "PSTV05 membership class: PBI national budget, PBI provincial budget, PPU, PBPU, non-worker",
+    "PBI (subsidised) vs non-PBI (contributory)",
+    "The ward class on the claim: I, II or III",
+    "Government or private, from the facility register",
+    "Age at admission, in completed years",
+    "Province mapped to Sumatera, Jawa, Bali-Nusa Tenggara, Kalimantan, Sulawesi or Maluku-Papua",
+    "An episode above the 90th percentile of episode cost")))
+```
+
+## Disclosure control
+
+The claims data contain row-level admission records with a person identifier, a household identifier and an exact date of birth. Individual records are withheld from publication. The paper's summary tables follow the rules in @tbl-disclosure. Automatic checks enforce the rules and stop table production if a rule is violated.
+
+```{r}
+#| label: tbl-disclosure
+#| tbl-cap: "Disclosure rules applied to every published summary table."
+# State the disclosure rules and where each is enforced.
+tbl(data.frame(
+  Rule = c("Row-level data", "Identifying columns", "Minimum cell size", "Maximum table size", "Geography"),
+  Applied = c("No row-level data is published.",
+    "Every table is checked for a person, household, date-of-birth, national-identity or name column before the table is written.",
+    paste0("Any cell built on fewer than ", DEF$min_cell, " raw episodes is blanked, not rounded."),
+    paste0("No table exceeds ", ri(DEF$max_rows), " rows, and the limit excludes a table that is row-level in disguise."),
+    "Province and island group. Nothing below province is published.")))
+```
+
+## Data checks
+
+The cohort check began by tracing raw rows to the admissions analysed. The sample held `r Ni(DN$n_rows)` inpatient claims on the list from `r Ni(DN$n_persons)` distinct persons in `r Ni(DN$n_households)` households. The claims projected to `r Ni(hl$total_epi_w)` admissions nationally. The cohort flow in @tbl-flow reports each step. Only the flow reports person and household counts, because the unit of analysis is the admission and the patient-level analysis in the Results depends on counting patients behind the admissions.
+
+```{r}
+#| label: tbl-flow
+#| tbl-cap: "From raw inpatient rows on the list to the analysis universe. Source: BPJS Kesehatan Sample Data."
+# Report the participant flow.
+ff <- dp("f0_flow")
+tbl(ff[, .(Step = step, Value = ri(value))])
+```
+
+The fields used in the analysis were almost complete in every year. The admission diagnosis, length of stay and case-mix group were present on every row. Cost was positive on all but a few rows, with at least `r P(min(dp("q_completeness")$cost_positive),3)` of rows showing a positive cost in every year (@tbl-completeness).
+
+```{r}
+#| label: tbl-completeness
+#| tbl-cap: "Completeness of the fields on which the analysis depends, by year. Source: BPJS Kesehatan Sample Data."
+# Report field completeness by year.
+qc <- dp("q_completeness")
+tbl(qc[, .(Year = yr, `Raw episodes` = ri(episodes), `Diagnosis present` = pct(dx_present), `Cost positive` = pct(cost_positive),
+           `Length of stay usable` = pct(los_usable), `Case-mix group present` = pct(inacbg_present))])
+```
+
+Little spending is in the residual category. The category of other conditions has no named type and held `r P(dp("q_unclassified")$share_cost[dp("q_unclassified")$acsc_type=="Other"],1)` of preventable spending (@tbl-unclassified).
+
+```{r}
+#| label: tbl-unclassified
+#| tbl-cap: "Spending in the residual category of other conditions, by condition type. Source: BPJS Kesehatan Sample Data."
+# Report the share of spending outside the named types.
+qu <- dp("q_unclassified")
+tbl(qu[, .(Type = acsc_type, Episodes = ri(episodes), `Spending (Rp billion)` = rb(cost_b, 0), `Share of spending` = pct(share_cost))])
+```
+
+The weights have a long upper tail. The most heavily weighted one per cent of rows accounts for `r P(DN$weight_top1_share)` of the total weight (@tbl-weight-tail and @tbl-weight-influence). Concentrated weights limit how finely estimates can be subdivided. Estimates based on a handful of heavily weighted records are less precise than the decimal places suggest.
+
+```{r}
+#| label: tbl-weight-tail
+#| tbl-cap: "Distribution of the survey weight across episodes. Source: BPJS Kesehatan Sample Data."
+# Report the percentiles of the weight.
+qw <- dp("q_weight_tail")
+tbl(qw[, .(Percentile = percentile, `Survey weight` = rb(weight, 2))])
+```
+
+```{r}
+#| label: tbl-weight-influence
+#| tbl-cap: "Share of the national projection that rests on the most heavily weighted rows. Source: BPJS Kesehatan Sample Data."
+# Report the weight held by the heaviest rows.
+qi <- dp("q_weight_influence")
+tbl(qi[, .(`Heaviest rows` = paste0("Top ", top_rows_pct, "%"), `Share of total weight` = pct(share_of_weight))])
+```

@@ -1,0 +1,435 @@
+# Appendix {.unnumbered}
+
+## A.1 Detailed tables cited in the Results {.unnumbered}
+
+The tables below accompany the Results and are cited there. Spending is the verified amount (FKL48) in Rp billion, weighted to national membership, and the source of every table is the BPJS Kesehatan Sample Data.
+
+```{r}
+#| label: tbl-pareto-icd
+#| tbl-cap: "The 25 ICD-10 codes with the largest preventable spending. Z03 is an observation code and does not confirm a coronary diagnosis. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report the ICD-10 code ranking.
+ip <- as.data.table(A$icd_par)[1:25, .(dx3, `ICD-10 code` = dx3, Condition = disease_name, Type = acsc_type, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+        Share = pct(cost_share), `Cumulative share` = pct(cum_cost_share), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1))]
+ip[dx3 == "Z03", Condition := "Coronary heart disease (includes the Z03 observation code, not a confirmed diagnosis)"]; ip[, dx3 := NULL]
+addXL("06_icd_pareto", A$icd_par); tbl(ip)
+```
+
+```{r}
+#| label: tbl-b3
+#| tbl-cap: "Preventable spending of the eight largest disease groups by year, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the group trajectories as a table.
+gyw <- dcast(gy[disease_group %in% top8], disease_group ~ yr, value.var = "cost_b"); nmw <- setdiff(names(gyw), "disease_group")
+gyw[, (nmw) := lapply(.SD, function(x) rb(x, 0)), .SDcols = nmw]; setnames(gyw, "disease_group", "Disease group")
+addXL("B_group_by_year", gy); tbl(gyw)
+```
+
+```{r}
+#| label: tbl-b4b
+#| tbl-cap: "Spearman rank correlation of condition spending with the first year, by year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the rank correlation by year.
+tbl(rsp[, .(Year = year, `Conditions in both years` = n_conditions, `Rank correlation with the first year` = rb(spearman_vs_first_year, 3))])
+```
+
+```{r}
+#| label: tbl-type-yr
+#| tbl-cap: "Preventable spending in Rp billion by condition type and year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report spending by type and year.
+tt2 <- dcast(typ, yr ~ acsc_type, value.var = "cost_b"); setnames(tt2, "yr", "Year")
+for (j in setdiff(names(tt2), "Year")) set(tt2, j = j, value = rb(tt2[[j]], 0))
+addXL("20_type_by_year", typ); tbl(tt2)
+```
+
+```{r}
+#| label: tbl-inacbg
+#| tbl-cap: "INA-CBG groups with the largest preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report the leading INA-CBG groups.
+bcb <- as.data.table(A$by_inacbg)[1:20, .(`INA-CBG group (FKL19A)` = str_trunc(inacbg, 52), Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+        `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1))]
+addXL("17_inacbg", A$by_inacbg); tbl(bcb)
+```
+
+```{r}
+#| label: tbl-prov
+#| tbl-cap: "The 20 provinces with the largest preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the leading provinces.
+tpv <- as.data.table(A$by_prov)[order(-cost_b)][1:20, .(Province = prov_nm, Island = island, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+        `Rate per 100,000` = rb(rate100k, 0), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1), `Case fatality (%)` = rb(cfr, 1))]
+addXL("16_provinces", A$by_prov); tbl(tpv)
+```
+
+```{r}
+#| label: tbl-r5
+#| tbl-cap: "Every province with the concentration measured inside the province, alongside the admission rate and the cost per admission. The last row holds admissions without a recorded province. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the concentration inside each province.
+addXL("R_province_concentration", rpc)
+tbl(rpc[, .(Province = prov_nm, `Island group` = island, `Spending (Rp billion)` = rb(cost_b, 0), `Gini inside the province` = rb(gini, 3), `Top 10% share` = pct(top10),
+            `Cost per admission (Rp million)` = rb(cost_per_epi, 2), `Admissions per 100,000` = ri(rate100k), `Spending per 100,000 (Rp million)` = rb(cost_per_100k_juta, 0),
+            `Chronic share of spending` = pct(pct_chronic), `Case fatality` = pct(cfr, 2))])
+```
+
+```{r}
+#| label: tbl-r7b
+#| tbl-cap: "Decomposition of the gap in cost per admission applied to membership segment and condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the Kitagawa decomposition for segment and type.
+ks <- rbind(dp("a_kitagawa_segment"), dp("a_kitagawa_type"))
+addXL("R_kitagawa_other", ks)
+tbl(ks[, .(Classification = stratifier, Group = grp, `Gap (Rp million)` = rb(total_gap_juta, 3), `From age composition (Rp million)` = rb(composition_juta, 3),
+           `From cost within age bands (Rp million)` = rb(rate_juta, 3), `Age composition share` = ifelse(is.na(pct_from_composition), "", pct(pct_from_composition, 0)))])
+```
+
+```{r}
+#| label: tbl-t1
+#| tbl-cap: "The cohort across every classification used. Shares are of the national weighted totals, and a cell built on fewer than 10 raw episodes is blank. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the cohort across all classifications.
+addXL("T1_characteristics", t1)
+tbl(t1[, .(Characteristic = variable, Level = level, `Admissions (weighted)` = ri(epi_w), `Share of admissions` = pct(pct_epi), `Spending (Rp billion)` = rb(cost_b, 0),
+           `Share of spending` = pct(pct_cost), `Cost per admission (Rp million)` = rb(cost_per_epi, 2), `Mean stay (days)` = rb(los_mean, 1), `Case fatality` = pct(cfr, 2))])
+```
+
+```{r}
+#| label: tbl-l-dist
+#| tbl-cap: "Preventable admissions and spending by length of stay. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report the distribution of stay.
+ld <- dp("l_dist")
+tbl(ld[, .(`Length of stay, days` = los_band, Admissions = ri(episodes), `Spending (Rp billion)` = rb(cost_b, 0))])
+```
+
+```{r}
+#| label: tbl-l-type
+#| tbl-cap: "Length of stay and cost per day by condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report stay by condition type.
+lt <- dp("l_by_type")
+tbl(lt[, .(Type = acsc_type, Admissions = ri(episodes), `Median days` = rb(median_los, 1), `Mean days` = rb(mean_los, 2), `Cost per day (Rp million)` = rb(cost_per_day, 3))])
+```
+
+```{r}
+#| label: tbl-l-group
+#| tbl-cap: "Length of stay by disease group, for groups with at least ten raw episodes. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report stay by disease group.
+lg <- dp("l_by_group")
+tbl(lg[1:16, .(`Disease group` = disease_group, Admissions = ri(episodes), `Median days` = rb(median_los, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+```{r}
+#| label: tbl-o-type
+#| tbl-cap: "In-hospital deaths and case fatality by condition type. Source: BPJS Kesehatan Sample Data."
+# Report outcome by condition type.
+ot <- dp("o_by_type")
+tbl(ot[, .(Type = acsc_type, Admissions = ri(episodes), Deaths = ri(deaths), `Case fatality` = pct(cfr), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+```{r}
+#| label: tbl-o-group
+#| tbl-cap: "Case fatality by disease group, ranked, for groups with at least ten raw episodes. Source: BPJS Kesehatan Sample Data."
+# Report outcome by disease group.
+og <- dp("o_by_group")
+tbl(og[1:16, .(`Disease group` = disease_group, Admissions = ri(episodes), `Case fatality` = pct(cfr))])
+```
+
+```{r}
+#| label: fig-o-group
+#| fig-cap: "In-hospital case fatality by disease group, in per cent of admissions. Source: BPJS Kesehatan Sample Data."
+#| fig-height: 5.5
+# Draw case fatality by disease group.
+ggplot(og[1:16], aes(reorder(str_trunc(disease_group, 42), cfr), cfr)) + geom_col(fill = RED, width = .68) + coord_flip() +
+  labs(x = NULL, y = "Per cent of admissions") + th(10, "none")
+```
+
+## A.2 Annual and classification tables in full {.unnumbered}
+
+The tables below (@tbl-gini-yr, @tbl-age-type, @tbl-sex, @tbl-kelas, @tbl-own and @tbl-prov-full) report the figures of the Results in full, because the amount of spending in each cell is the quantity that a payer budgets.
+
+```{r}
+#| label: tbl-gini-yr
+#| tbl-cap: "Gini coefficient by year and top shares read from the stored Lorenz curve, which exists for 2017, 2021 and 2024; other years are blank. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report concentration by year, reading the stored Lorenz curve directly.
+ly2 <- as.data.table(A$lorenz_yr)
+top_at <- function(y, q) {
+  d <- unique(ly2[yr == y][order(pop)], by = "pop"); if (nrow(d) < 2) return(NA_real_)
+  100 * (1 - approx(d$pop, d$cost, xout = 1 - q)$y)
+}
+fmt_top <- function(v) ifelse(is.na(v), "", pct(v))
+addXL("19_gini_by_year", gyr)
+tbl(gyr[, .(Year = yr, Gini = rb(gini, 3), `Share held by top 10%` = fmt_top(sapply(yr, top_at, q = 0.10)), `Share held by top 5%` = fmt_top(sapply(yr, top_at, q = 0.05)),
+            `Share held by top 1%` = fmt_top(sapply(yr, top_at, q = 0.01)))])
+```
+
+```{r}
+#| label: tbl-age-type
+#| tbl-cap: "Preventable spending in Rp billion by age group and condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report spending by age group and type.
+ta <- dcast(at, agegrp ~ acsc_type, value.var = "cost_b"); setnames(ta, "agegrp", "Age group")
+for (j in setdiff(names(ta), "Age group")) set(ta, j = j, value = rb(ta[[j]], 0))
+addXL("21_age_by_type", at); tbl(ta)
+```
+
+```{r}
+#| label: tbl-sex
+#| tbl-cap: "Preventable spending by sex. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report spending by sex.
+tbl(bsx[, .(Sex = sex_lab, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share))])
+```
+
+```{r}
+#| label: tbl-kelas
+#| tbl-cap: "Preventable spending by ward class. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report spending by ward class.
+tbl(kel[, .(`Ward class` = kelas_lab, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+```{r}
+#| label: tbl-own
+#| tbl-cap: "Preventable spending by facility ownership. Source: BPJS Kesehatan Sample Data, verified amount (FKL48)."
+# Report spending by facility ownership.
+tbl(bo[, .(Ownership = own, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share))])
+```
+
+```{r}
+#| label: tbl-prov-full
+#| tbl-cap: "Every province ranked by preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every province.
+bp <- as.data.table(A$by_prov)[order(-cost_b)]
+tbl(bp[, .(Province = prov_nm, Island = island, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+## A.3 The list of conditions in full {.unnumbered}
+
+Every result depends on the codes that count as preventable, and inclusion reflects judgement. A reader who disputes the inclusion of a group can count how many codes the group contributes and judge the sensitivity of the totals. The tables @tbl-acsc-type and @tbl-acsc-map list the codes, @tbl-cond-full, @tbl-icd-full, @tbl-icd-ex-full and @tbl-group-full rank conditions, codes and groups by spending, and @tbl-decile-full, @tbl-age-full, @tbl-inacbg-full, @tbl-hicost-full, @tbl-catcond-full and @tbl-quad-full give the remaining tables of the Results in full.
+
+```{r}
+#| label: tbl-acsc-type
+#| tbl-cap: "Codes on the list of preventable conditions by condition type. Source: curated list of ICD-10 codes."
+# Count the codes by condition type.
+am2 <- as.data.table(A$acsc_map)
+tbl(am2[, .(`Codes on the list` = .N), by = .(`Condition type` = acsc_type)][order(-`Codes on the list`)])
+```
+
+```{r}
+#| label: tbl-acsc-map
+#| tbl-cap: "The full mapping of every code on the list to a condition, a disease group and a condition type. Source: curated list of ICD-10 codes."
+# Report the full mapping of codes.
+addXL("28_acsc_list", am2)
+tbl(am2[, .(`ICD-10` = icd3, Condition = disease_name, `Disease group` = disease_group, Type = acsc_type)])
+```
+
+```{r}
+#| label: tbl-cond-full
+#| tbl-cap: "All conditions on the list, ordered by spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every condition.
+tbl(cd[order(-cost_b), .(Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Raw admissions` = ri(n_raw),
+                         `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Median stay (days)` = rb(los_med, 1), `Case fatality` = pct(cfr, 2),
+                         `Share of spending` = pct(cost_share, 2), `Cumulative share` = pct(cum_cost_share, 2), `Share of admissions` = pct(epi_share, 2))])
+```
+
+```{r}
+#| label: tbl-icd-full
+#| tbl-cap: "All three-character ICD-10 codes that carry spending, ordered by spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every ICD-10 code.
+ipf <- as.data.table(A$icd_par)[order(-cost_b)]
+tbl(ipf[, .(`ICD-10` = dx3, Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1),
+            `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share, 2), `Cumulative share` = pct(cum_cost_share, 2))])
+```
+
+```{r}
+#| label: tbl-icd-ex-full
+#| tbl-cap: "The same ranking with Z03 excluded, which shows how much of the cardiovascular total rests on an administrative observation code and not on a confirmed diagnosis. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every ICD-10 code without Z03.
+ie <- as.data.table(A$icd_par_ex)[order(-cost_b)]
+tbl(ie[, .(`ICD-10` = dx3, Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1),
+           `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share, 2), `Cumulative share` = pct(cum_cost_share, 2))])
+```
+
+```{r}
+#| label: tbl-group-full
+#| tbl-cap: "All disease groups. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every disease group.
+tbl(bg[order(-cost_b), .(`Disease group` = disease_group, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+                         `Deaths (weighted)` = ri(died), `Share of spending` = pct(cost_share, 2), `Case fatality` = pct(cfr, 2))])
+```
+
+```{r}
+#| label: tbl-decile-full
+#| tbl-cap: "The ten cost deciles, which underlie the Lorenz curve. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the deciles in full.
+tbl(ds[, .(`Cost decile` = decile, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+           `Share of spending` = pct(cost_share, 2), `Share of admissions` = pct(epi_share, 2))])
+```
+
+```{r}
+#| label: tbl-age-full
+#| tbl-cap: "All age groups. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every age group.
+tbl(bage[, .(`Age group` = agegrp, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+             `Deaths (weighted)` = ri(died), `Share of spending` = pct(cost_share, 2), `Case fatality` = pct(cfr, 2))])
+```
+
+```{r}
+#| label: tbl-inacbg-full
+#| tbl-cap: "The INA-CBG groups that carry the largest preventable spending. The group label is also the source of the severity level used in the Results. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every INA-CBG group in the summary.
+bi <- as.data.table(A$by_inacbg)[order(-cost_b)]
+tbl(bi[, .(`INA-CBG group` = inacbg, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+```{r}
+#| label: tbl-hicost-full
+#| tbl-cap: "All codes ranked by cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report every code by cost per admission.
+hcf <- hc[order(-cost_per_epi_juta)]
+tbl(hcf[, .(`ICD-10` = dx3, Condition = disease_name, `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Spending (Rp billion)` = rb(cost_b, 2),
+            `Admissions (weighted)` = ri(epi_w), `Admissions in the volume filter` = ri(epi_w_v))])
+```
+
+```{r}
+#| label: tbl-catcond-full
+#| tbl-cap: "The conditions that make up the catastrophic tail above the 90th cost percentile. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the conditions of the catastrophic tail.
+tbl(cc[order(-cost_b), .(Condition = disease_name, Type = acsc_type, `Spending (Rp billion)` = rb(cost_b, 2), `Admissions (weighted)` = ri(epi_w))])
+```
+
+```{r}
+#| label: tbl-quad-full
+#| tbl-cap: "All conditions with the two coordinates of the targeting map, volume and cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted."
+# Report the coordinates for every condition.
+qdf <- as.data.table(A$quad)[order(-cost_b)]
+tbl(qdf[, .(Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+            `Spending (Rp billion)` = rb(cost_b, 2), `Share of spending` = pct(cost_share, 2))])
+```
+
+## A.4 Method and cohort definition in one table {.unnumbered}
+
+@tbl-method-summary restates the source, the cohort definition and the weighting in one place.
+
+```{r}
+#| label: tbl-method-summary
+#| tbl-cap: "Method and cohort definition stated as a single reference table."
+# State the method and cohort definition in one table.
+vd <- data.frame(
+  Aspect = c("Source", "Unit of analysis", "Case definition", "Level of care", "Cost field", "Codes on the list", "Period", "Projection weight"),
+  Specification = c("BPJS Kesehatan Sample Data, regular membership (one per cent household sample)", "Inpatient episode", "Admission diagnosis (FKL15A) at three characters, on the list",
+                    "FKL10 = 2 (inpatient)", "FKL48 (verified and paid cost)", paste0(hl$n_true_codes, " curated three-character ICD-10 codes"),
+                    "2017 to 2024 (the admission diagnosis is empty on all inpatient rows in 2015 and 2016)", "PSTV15, projecting the sample to national membership"))
+addXL("00_method", vd); tbl(vd)
+```
+
+## A.5 What the summary tables can and cannot answer {.unnumbered}
+
+@tbl-boundary sets out the questions that the published summary tables can answer.
+
+```{r}
+#| label: tbl-boundary
+#| tbl-cap: "The boundary of what the published summary tables can answer. A reader can check every result from the tables, and a question that goes below the tables cannot be answered, by design."
+# State what the summary tables support.
+tbl(data.frame(
+  Analysis = c("Every table and figure in the paper", "The patient-level concentration", "The participant flow", "The alternative specifications",
+               "A patient-level care pathway", "A household-level financial burden", "Anything below province"),
+  `Can be computed from the summary tables` = c("Yes", "Yes, from the summary figures", "Yes, from the counts", "Yes, from the table of recomputations", "No", "No", "No"),
+  Reason = c("The de-identified summary tables hold everything that the tables and figures read.",
+             "The patient-level Gini coefficient and the repeat-admission table are held as summary figures; the person identifiers behind them are not.",
+             "The counts are available; the rows that the counts describe are not.",
+             "The recomputations are available as a table; a further specification would need the row-level data.",
+             "Requires the person identifier, and the identifier is deliberately absent.", "Requires the household identifier, and the identifier is deliberately absent.",
+             "Requires the district code, which is deliberately absent."),
+  check.names = FALSE))
+```
+
+## A.6 Code map {.unnumbered}
+
+The paper renders from the analysis folder in RStudio. The cost engine reads the claims database and writes the aggregate bundle, and the paper reads the bundle and the depth tables and nothing else. The paper does not contact the claims database. The inputs are listed in @tbl-provenance, @tbl-objects, @tbl-depth-tables and @tbl-scalars, and @tbl-steps gives the steps to reproduce the paper. The engine script is owned by another account, and a second copy of the engine with a conflict-copy name sits beside the engine in the folder and was left untouched.
+
+| File | Role | Reads | Writes |
+|---|---|---|---|
+| `report_pph_cost.qmd`, `sections/*.qmd` | Paper text, numbered exhibits and citations | Report objects and references | `report_pph_cost.html` |
+| `engine_pph_cost.R` | Extraction of the cohort from the claims database, weighting, and the aggregate bundle | Claims database (not used at render time) | `pph_cost_aggregates.rds` |
+| `engine_depth.R`, `engine_depth2.R` | Flow, leave-one-out, cohort profile, shift-share, decompositions, sensitivity, person-level, length of stay, severity, provinces, data quality | Working bundle | `depth/*.csv`, `depth/_depth_numbers.json`, `depth/_depth2_numbers.json` |
+| `make_card_bundle.R` | Removes the row-level table and asserts the removal | Working bundle | `pph_cost_aggregates_card.rds` |
+| `R/01_load.R` | Loads the bundle, drops the row-level table, labels categories, reads the depth tables | Bundle, `depth/` | Objects `A`, `DN`, `DN2` |
+| `R/02_setup.R`, `R/arc_style.R` | Chart palette, theme, table style | No research data | Presentation only |
+| `R/03_text_helpers.R` | Formats the numbers printed in the text and records every value | Analysis objects | `outputs/narrative_numbers.csv` |
+| `R/arc_report_quarto.css`, `R/_arc/arc-report.scss`, `R/paper.css`, `R/mobile_toc.html` | Page styling | No research data | Presentation only |
+| `_quarto.yml`, `R/apa.csl`, `references.bib` | Project and citation mechanics | Bibliographic records | Rendered references |
+| `export_for_deck.R` | Exports tables for the slide deck | Working bundle | `deck_data/*.csv` (not used by the paper) |
+
+```{r}
+#| label: tbl-provenance
+#| tbl-cap: "Everything the paper reads, with the fingerprint of the aggregate bundle."
+# Report the inputs of the paper.
+bs <- tryCatch(file.size(BUNDLE), error = function(e) NA)
+tbl(data.frame(Item = c("Aggregate bundle", "Bundle size", "Bundle fingerprint (md5)", "Objects in the bundle", "Depth tables", "Database contacted at render time"),
+               Value = c(BUNDLE, paste0(round(bs / 1e6, 1), " MB"), BUNDLE_MD5, length(A), length(list.files(DEPTH, pattern = "[.]csv$")), "none")))
+```
+
+```{r}
+#| label: tbl-objects
+#| tbl-cap: "Objects in the aggregate bundle that the paper reads. The row-level table is absent by design."
+# List the objects of the bundle.
+bn <- names(A)
+dims <- vapply(bn, function(n) { x <- A[[n]]
+  if (is.data.frame(x)) paste0(nrow(x), " rows x ", ncol(x), " columns") else if (is.list(x)) paste0("list of ", length(x)) else paste0(class(x)[1], ", length ", length(x)) }, "")
+tbl(data.frame(Object = bn, Shape = unname(dims)))
+```
+
+```{r}
+#| label: tbl-depth-tables
+#| tbl-cap: "The depth tables and the script that wrote each one."
+# List the depth tables.
+fs <- sort(list.files(DEPTH, pattern = "[.]csv$"))
+info <- rbindlist(lapply(fs, function(f) { d <- read.csv(file.path(DEPTH, f), stringsAsFactors = FALSE)
+  data.table(file = f, rows = nrow(d), cols = ncol(d), columns = paste(names(d), collapse = ", ")) }))
+info[, module := ifelse(grepl("^(f0|p_|l_|o_|q_)", file), "engine_depth.R", "engine_depth2.R")]
+tbl(info[, .(File = file, `Written by` = module, Rows = rows, Columns = cols, `Column names` = columns)])
+```
+
+```{r}
+#| label: tbl-scalars
+#| tbl-cap: "Every scalar from the depth number files that the text quotes."
+# List the scalars carried between modules.
+n1 <- unlist(DN); n2 <- unlist(DN2)
+tbl(data.frame(Number = c(names(n1), names(n2)), Value = c(rb(as.numeric(n1), 4), rb(as.numeric(n2), 4)),
+               Source = c(rep("_depth_numbers.json", length(n1)), rep("_depth2_numbers.json", length(n2)))))
+```
+
+```{r}
+#| label: tbl-steps
+#| tbl-cap: "Steps to reproduce the paper, and which steps need the claims database."
+# State the reproduction steps.
+tbl(data.frame(Step = as.character(1:5),
+  Action = c("Restore the R environment from the requirements file kept with the card.",
+             "Run engine_pph_cost.R on the claims database. The script writes the working aggregate bundle and is the only step that touches the database.",
+             "Run engine_depth.R and engine_depth2.R. The scripts read the working bundle and write the depth tables.",
+             "Run make_card_bundle.R. The script removes the row-level table, asserts the removal and writes the de-identified bundle.",
+             "Render the paper. The render reads the bundle and the depth tables and nothing else."),
+  `Needs the claims database` = c("No", "Yes", "No", "No", "No"), check.names = FALSE))
+```
+
+```{r}
+#| label: write-xlsx
+#| results: asis
+# Write the companion workbook of the tables behind the figures.
+xlpath <- file.path(OUT_DIR, "pph_cost_concentration_companion_tables.xlsx")
+XLc <- lapply(XL, function(df) { df <- as.data.frame(df); num <- sapply(df, is.numeric); df[num] <- lapply(df[num], function(v) round(v, 3)); df })
+writexl::write_xlsx(XLc, xlpath)
+cat(sprintf("The companion workbook `%s` holds %d sheets, one for each table that sits behind a figure.\n\n", xlpath, length(XLc)))
+```
+
+```{r}
+#| label: code-listing
+#| output: asis
+#| echo: false
+# The code-shown edition (render with ARC_SHOW_CODE=1 and -M echo:true -M code-fold:true) prints every script of the
+# analysis as a folded code block; the reader's edition prints nothing here.
+if (Sys.getenv("ARC_SHOW_CODE") == "1") {
+  scripts <- c("engine_pph_cost.R", "engine_depth.R", "engine_depth2.R", "make_card_bundle.R", "R/01_load.R", "R/02_setup.R", "R/03_text_helpers.R", "R/arc_style.R")
+  for (f in scripts) {
+    cat("<details><summary><code>", f, "</code></summary>\n\n```r\n", paste(readLines(f, warn = FALSE), collapse = "\n"), "\n```\n\n</details>\n\n", sep = "")
+  }
+}
+```
+
+```{r}
+#| label: analysis-session
+#| results: asis
+#| echo: false
+# Software versions of the render, printed in the code-shown edition only.
+if (Sys.getenv("ARC_SHOW_CODE") == "1") print(utils::sessionInfo())
+```

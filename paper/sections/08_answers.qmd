@@ -1,0 +1,19 @@
+# Answers to the research questions
+
+**Concentration over time.** Preventable inpatient spending was concentrated. The Gini coefficient for cost per admission was `r N(hl$gini,2)` over the period and stayed between `r N(min(gyr$gini),2)` and `r N(max(gyr$gini),2)` across years. Concentration did not worsen steadily.
+
+**Share of the costliest admissions.** The costliest 10, 5 and 1 per cent of admissions absorbed `r P(co$top10)`, `r P(co$top5)` and `r P(co$top1)` of preventable spending.
+
+**Leading conditions.** Coronary heart disease accounted for `r P(cnd("cost_share",1))` of spending, gastroenteritis for `r P(cnd("cost_share",2))` and stroke for `r P(cnd("cost_share",3))`. About half of the coronary category carried the observation code Z03. Rheumatic heart disease, intracerebral haemorrhage, myocardial infarction and chronic ischaemic heart disease carried the highest cost per admission.
+
+**Chronic and acute conditions.** Chronic conditions accounted for `r P(bty("cost_share","Chronic"))` of spending. Acute spending grew faster than chronic spending from `r Y(1)` to `r Y(8)`.
+
+**Priorities for prevention.** Coronary heart disease and stroke combined large volume with high cost per admission. Severe admissions made up `r P(sevv("pct_epi","Severe"))` of admissions and `r P(sevv("pct_cost","Severe"))` of spending. The map locates spending and gives no estimate of spending prevention would avert.
+
+**Source of growth.** The number of admissions accounted for `r P(DN2$growth_pct_from_volume,0)` of spending growth and cost per admission for `r P(DN2$growth_pct_from_price,0)`.
+
+**Location of the concentration.** Disease groups accounted for `r P(DN2$gini_between_group_pct,0)` of the Gini coefficient vs `r P(DN2$gini_between_prov_pct,0)` for provinces. Concentration recurred within each province.
+
+**Robustness of the headline.** For `r Ni(n_within)` of `r Ni(nrow(ok_sv))` variants, the Gini coefficient stayed within `r Dd("thr_gini")` of the published coefficient. The exceptions removed the costliest decile, restricted the cohort to acute conditions or switched the unit to patients.
+
+**Patient and admission.** The Gini coefficient was `r N(DN$person_gini,2)` per patient vs `r N(DN$episode_gini,2)` per admission because `r P(DN$pct_persons_multi)` of patients had repeat admissions, accounting for `r P(DN$pct_episodes_from_multi)` of admissions.

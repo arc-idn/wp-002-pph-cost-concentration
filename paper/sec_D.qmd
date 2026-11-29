@@ -1,0 +1,72 @@
+# D. Where the concentration comes from {#decomposition}
+
+A Gini coefficient says how unequal the distribution of cost across admissions is. It does not say
+why. This block splits the inequality into the part that lies between strata, where one category
+of admission simply costs more than another, and the part that lies inside them, where two
+admissions in the same category still differ. The split determines what could act on the
+concentration at all.
+
+## D.1 Between strata and within them
+
+```{r tbl-d1}
+gd <- dp("g_decomp")
+tbl(gd[, .(Stratifier = stratifier, `Strata` = k, `Total Gini` = rb(gini_total, 3),
+           `Between strata` = rb(between, 3), `Within strata` = rb(within, 3),
+           `Overlap` = rb(residual, 3), `Between as a share of total` = pct(pct_between))],
+    "Table D.1. The Gini decomposed against eight stratifiers. The between component is the inequality that would remain if every admission inside a stratum cost the same; the overlap is the part that neither term captures because the strata's distributions cross.")
+addXL("D_gini_decomposition", gd)
+```
+
+```{r fig-d1}
+#| fig-width: 11
+#| fig-height: 6
+d <- melt(gd[, .(stratifier, Between = between, Within = within, Overlap = residual)],
+          id.vars = "stratifier")
+d[, stratifier := factor(stratifier, levels = gd[order(pct_between), stratifier])]
+ggplot(d, aes(stratifier, value, fill = variable)) +
+  geom_col(position = position_dodge(width = .8), width = .74) + coord_flip() +
+  scale_fill_manual(values = c(Between = NAVY, Within = BLUE, Overlap = GREY), name = NULL) +
+  geom_hline(yintercept = 0, colour = "grey45") +
+  labs(title = "Figure D.1. What the concentration is made of, stratifier by stratifier",
+       subtitle = paste0("Total Gini ", rb(gd$gini_total[1], 3),
+                         "; components dodged rather than stacked because the overlap term can be negative"),
+       x = NULL, y = "contribution to the Gini") +
+  theme_arc(legend = "top")
+```
+
+## D.2 What the decomposition rules out
+
+Disease group carries `r pct(DN2$gini_between_group_pct, 0)` of the total inequality between its
+categories. Province carries `r pct(DN2$gini_between_prov_pct, 0)`. The gap between those two
+numbers is the finding: the concentration of preventable inpatient spending is overwhelmingly a
+clinical-mix phenomenon and only marginally a geographic one.
+
+That has a direct consequence for how the result is used. A programme that redistributed effort
+across provinces, leaving the case mix inside each province unchanged, would be working on the
+smaller of the two margins. A programme that changed which conditions reach an inpatient ward, in
+every province at once, would be working on the larger one. Block F identifies which conditions
+those are, and block R shows that provinces differ far more in how many preventable admissions
+they generate than in what one costs.
+
+```{r tbl-d2}
+tbl(gd[order(-pct_between), .(Stratifier = stratifier,
+      `Between as a share of total` = pct(pct_between),
+      Reading = c("Ownership splits the cohort into two groups whose cost levels differ sharply, so most of the measured inequality sits between them. With only two strata this is the least informative of the eight.",
+                  "Disease group is the substantive result: nearly half the inequality is between conditions rather than inside them.",
+                  "Age carries a quarter, consistent with the composition drift in block T1.",
+                  "Ward class carries about a sixth, which is a purchasing rather than a clinical margin.",
+                  "The acute against chronic split carries about a fifth, less than disease group, because it is a coarser cut of the same variation.",
+                  "Membership segment carries about a sixth, and block N shows the direction.",
+                  "Province carries a seventh despite there being 34 of them.",
+                  "Island group carries the least of all, which is the same finding as province stated more coarsely.")[
+      match(stratifier, c("Facility ownership","Disease group","Age group","Ward class","ACSC type","Membership segment","Province","Island group"))])],
+    "Table D.2. How to read each row of the decomposition. The number of strata matters: more strata mechanically raise the between share, which is why ownership sits at the top and province, with 34 categories, sits low.")
+```
+
+## D.3 The caution that belongs with this method
+
+A between and within split is not a causal statement, and the number of strata is not neutral: a
+stratifier with two categories and one with thirty-four are not comparable at face value. The
+comparison that survives that caution is the one between disease group, with 18 categories, and
+province, with 34. The stratifier with fewer categories carries three times the share. That
+direction cannot be produced by the counting artefact, because the artefact runs the other way.

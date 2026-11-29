@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this paper, its code or its tables, please cite the working paper as below."
+type: software
+title: "Concentration of preventable hospital cost in JKN, 2017 to 2024"
+version: "1"
+date-released: 2026-11-29
+url: "https://arcinstitute.or.id/working-papers/2/"
+repository-code: "https://github.com/arc-idn/wp-002-pph-cost-concentration"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - name: "ARC Research Center, Health Financing"
+abstract: "Hospital admissions for conditions that primary care could in principle prevent or manage absorb a large share of inpatient spending in Indonesia’s national health insurance scheme, Jaminan Kesehatan Nasional (JKN). How to reduce preventable spending depends on where spending is concentrated. The analysis measured how much preventable spending falls on a small share of admissions and identified the leading conditions and sources of spending growth. The analysis also examined whether concentration lies between conditions or between places."
+keywords:
+  - "cost concentration"
+  - "preventable hospitalisation"
+  - "catastrophic cost"
+  - "JKN"
+  - "equity"
+preferred-citation:
+  type: report
+  title: "Concentration of preventable hospital cost in JKN, 2017 to 2024"
+  authors:
+    - name: "ARC Research Center, Health Financing"
+  institution:
+    name: "ARC Institute"
+  collection-title: "ARC Working Papers"
+  number: "2"
+  volume: 1
+  issue: "1"
+  version: "1"
+  year: 2026
+  month: 11
+  date-published: 2026-11-29
+  url: "https://arcinstitute.or.id/working-papers/2/"
+  license: CC-BY-4.0

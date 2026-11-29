@@ -1,0 +1,53 @@
+# Methods
+
+## Outcome and cost
+
+The outcome was the cost of a preventable inpatient admission. Cost was the verified and paid amount (FKL48), weighted to national membership with PSTV15. A catastrophic admission cost more than the weighted 90th percentile of cost per admission (Rp `r N(A$cost_p90/1e6,1)` million). Billions are 10^9^ rupiah and trillions are 10^12^ rupiah. A rate is the weighted number of admissions per 100,000 weighted members of the same year.
+
+## Measures of concentration
+
+The Lorenz curve plots the cumulative spending share for each cumulative share of admissions, from cheapest to costliest, and the diagonal represents perfectly even spending [@lorenz1905]. The Gini coefficient summarises the distance between the curve and the diagonal, from zero when every admission costs the same to one when a single admission accounts for all spending [@gastwirth1972]. Purchasers can read the same distribution directly from spending shares for the costliest 1, 5, 10 and 20 per cent of admissions and for each cost decile. For each measure, @tbl-statistics lists the assumption that would change the measure most.
+
+```{r}
+#| label: tbl-statistics
+#| tbl-cap: "Measures used, what each measure shows and what each measure is sensitive to."
+# Describe each measure with the assumption that would change it.
+tbl(data.frame(
+  Measure = c("Gini coefficient", "Top decile share", "Top percentile share", "Lorenz curve", "Pareto ordering",
+              "Between and within decomposition", "Shift-share", "Kitagawa decomposition", "Spearman rank correlation"),
+  `What it shows` = c("Inequality of cost across admissions: 0 when every admission costs the same, 1 when one admission holds everything",
+    "Share of total spending held by the costliest tenth of admissions",
+    "Share of total spending held by the costliest hundredth of admissions",
+    "Cumulative share of spending by cumulative share of admissions",
+    "Conditions ranked by spending, with cumulative shares",
+    "How much of the total inequality lies between groups and how much lies inside groups",
+    "A change in spending split into a volume part and a unit-cost part",
+    "A gap in cost per admission split into an age-composition part and a within-age part",
+    "Whether the ranking of conditions holds from year to year"),
+  `Sensitive to` = c("The upper tail, and the choice of the admission or the patient as the unit",
+    "The upper tail, more bluntly",
+    "Extreme values almost entirely",
+    "Little, because the curve shows the whole distribution",
+    "The grouping level, condition or ICD-10 code",
+    "The number of groups, because more groups mechanically raise the between share",
+    "The choice of base year",
+    "The width of the age bands",
+    "The number of conditions common to both years"),
+  check.names = FALSE))
+```
+
+## Sources of concentration
+
+The analysis used three methods to locate concentration. A shift-share decomposition split the change in spending between the first and last years into contributions from the number of admissions, cost per admission and an interaction term. The analysis repeated the split within each disease group. The Gini decomposition split total inequality into differences between groups in a classification, differences within groups and an overlap term for crossing group cost distributions [@shorrocks1984]. The analysis repeated the decomposition for `r Ni(nrow(gdc))` classifications, namely disease group, condition type, province, membership segment, ward class, age group, facility ownership and island group. A Kitagawa decomposition split the gap in cost per admission between a subgroup and the national figure into contributions from the age composition of admitted patients and cost within age bands [@kitagawa1955].
+
+## Sensitivity of the headline
+
+The main Gini coefficient and top-decile share summarise the upper tail, and a defensible change in definition can shift such measures. The analysis therefore recomputed both measures under `r Ni(nrow(sv))` specifications, comprising the published specification and `r Ni(nrow(sv)-1)` variants, each changing one decision. Variants used weighted or unweighted data, capped costs at the 99th and 99.9th percentiles, or excluded deaths, long stays or the costliest decile. Other variants restricted the cohort to chronic or acute conditions, the first or last year, or government or private facilities, or changed the unit from admission to patient. The analysis also removed each disease group and each condition type in turn to test whether any single group or type drives the result. A change of more than `r Dd("thr_gini")` in the Gini coefficient was treated as material.
+
+## Patient-level concentration
+
+The analysis grouped admissions by patient using the person identifier in the claims data. The analysis summed each patient's spending before recomputing the concentration measures. Only the resulting summary figures are published.
+
+## Inference and limits
+
+All estimates are descriptive. The analysis reports weighted point estimates without confidence intervals. The one per cent household sample entails material sampling uncertainty for small provinces and small cells. Cells built on fewer than `r Dd("min_cell")` raw episodes are blank. The diagnosis list determines whether an admission counts as preventable without any observation of care the patient received or did not receive, so no result is a causal estimate.

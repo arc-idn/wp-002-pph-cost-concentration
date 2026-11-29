@@ -1,0 +1,72 @@
+# E. Whether the headline survives being measured differently {#sensitivity}
+
+The report leads on a Gini coefficient and a top-decile share. Both are summaries of a tail, and
+summaries of tails are the statistics most easily moved by a defensible change of definition. This
+block recomputes both under fourteen specifications and reports the range rather than defending
+the first one.
+
+## E.1 Fourteen specifications
+
+```{r tbl-e1}
+sv <- dp("s_sensitivity")
+tbl(sv[, .(Specification = specification, Gini = rb(gini, 3),
+           `Top 10% share` = pct(top10), `Top 1% share` = pct(top1),
+           `Change in Gini` = rb(gini_delta, 3),
+           `Change in top 10% share` = rb(top10_delta, 1))],
+    "Table E.1. The concentration recomputed under fourteen specifications. The first row is the published figure; every other row is a change of one decision at a time.")
+addXL("E_sensitivity", sv)
+```
+
+```{r fig-e1}
+#| fig-width: 12
+#| fig-height: 7
+d <- copy(sv)
+d[, specification := factor(specification, levels = rev(specification))]
+ggplot(d, aes(specification, gini)) +
+  geom_segment(aes(xend = specification, y = sv$gini[1], yend = gini), colour = "#cbd5e1", linewidth = 1.6) +
+  geom_point(aes(colour = abs(gini_delta) > 0.05), size = 3.2) + coord_flip() +
+  scale_colour_manual(values = c(`FALSE` = NAVY, `TRUE` = RED), guide = "none") +
+  geom_hline(yintercept = sv$gini[1], colour = RED, linetype = "22") +
+  labs(title = "Figure E.1. The Gini under fourteen specifications",
+       subtitle = paste0("Dashed line, the published figure of ", rb(sv$gini[1], 3),
+                         "; red points move it by more than 0.05"),
+       x = NULL, y = "Gini coefficient") +
+  theme_arc(base = 11)
+```
+
+## E.2 The two specifications that move it, and why
+
+Across all fourteen the Gini runs from `r rb(DN2$sens_gini_min, 3)` to `r rb(DN2$sens_gini_max, 3)`.
+Ten of the fourteen leave it within 0.05 of the published figure. Two do not, and they move it in
+opposite directions.
+
+Removing the catastrophic tail above the 90th percentile drops the Gini to
+`r rb(sv[grepl("catastrophic", specification), gini], 3)`. This is not a robustness failure; it is
+arithmetic. The top decile is where the concentration lives, so deleting it deletes the finding.
+The specification is reported because a reader is entitled to know how much of the headline rests
+on the tail, which is `r rb(100*(sv$gini[1]-sv[grepl("catastrophic", specification), gini])/sv$gini[1], 0)` per cent of it.
+
+Measuring per person rather than per admission raises the Gini to
+`r rb(sv[grepl("Per person", specification), gini], 3)`. This is the direction usually assumed to
+run the other way, and block P treats it as a result rather than a check.
+
+```{r tbl-e2}
+tbl(sv[order(-abs(gini_delta))][1:6, .(Specification = specification, Gini = rb(gini, 3),
+      `Change in Gini` = rb(gini_delta, 3),
+      Verdict = c("Arithmetic, not fragility: the tail is where the concentration is.",
+                  "A result in its own right, taken up in block P.",
+                  "Acute admissions are less concentrated than chronic ones, consistent with block H.",
+                  "Private facilities carry a flatter cost distribution than government ones.",
+                  "Top-coding at the 99th percentile removes the extreme values the Gini is built on.",
+                  "Deaths are expensive; removing them removes part of the tail.")[1:6])],
+    "Table E.2. The six specifications that move the Gini most, with what each one means.")
+```
+
+## E.3 What should therefore be reported
+
+The defensible statement is not the point estimate alone. It is that preventable inpatient
+spending is concentrated at a Gini of about `r rb(sv$gini[1], 2)` measured per admission and about
+`r rb(sv[grepl("Per person", specification), gini], 2)` measured per person, that the figure is
+insensitive to weighting, to the choice of year, to length-of-stay trimming and to top-coding at
+the 99.9th percentile, and that it is by construction sensitive to removing the top decile. Every
+figure in that sentence is in Table E.1.

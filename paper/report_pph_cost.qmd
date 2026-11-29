@@ -1,0 +1,53 @@
+---
+title: "Concentration of preventable hospital cost in JKN, 2017 to 2024"
+subtitle: "A claims analysis of concentration in preventable inpatient spending in Indonesia's national health insurance"
+author: "ARC Research Center, Health Financing"
+date: "2026-11-27"
+date-format: "[Edition 6,] D MMMM YYYY"
+pagetitle: "Concentration of preventable hospital cost in JKN | ARC Institute"
+---
+
+```{r}
+#| label: setup
+#| include: false
+# Render from this folder in RStudio. The paper reads the summary tables written by the cost engine (the working
+# aggregate file in this folder, or the de-identified copy in engine/) and the depth tables in depth/.
+stopifnot(file.exists("R/01_load.R"))
+source("R/01_load.R")
+source("R/02_setup.R")
+source("R/03_text_helpers.R")
+```
+
+{{< include sections/00_abstract.qmd >}}
+
+{{< include sections/01_introduction.qmd >}}
+
+{{< include sections/02_framework.qmd >}}
+
+{{< include sections/03_data.qmd >}}
+
+{{< include sections/04_methods.qmd >}}
+
+{{< include sections/05_results.qmd >}}
+
+{{< include sections/06_discussion.qmd >}}
+
+{{< include sections/07_data_required.qmd >}}
+
+{{< include sections/08_answers.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
+
+{{< include sections/09_appendix.qmd >}}
+
+{{< include sections/10_revision_history.qmd >}}
+
+```{r}
+#| label: save-number-register
+#| include: false
+# Save the object-derived values printed in the prose for editorial verification.
+write_numbers()
+```

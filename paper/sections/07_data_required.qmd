@@ -1,0 +1,9 @@
+# Data still required
+
+Estimating how much preventable spending primary care could avert requires knowing what care patients received before admission. The priority is to link each inpatient claim to the same patient's outpatient claims in the year before admission, including dates, diagnoses and medicines dispensed. The link would show whether an admission followed no primary-care contact, contact without continuing treatment or unsuccessful continuing treatment. The link would also allow counts of admissions by patient. The present summary tables support counts by patient only in aggregate.
+
+Separating clinical burden from coding practice requires information on the observation code Z03. Diagnoses and procedures accompanying Z03 admissions would allow the analysis to separate observation admissions from confirmed coronary disease and measure the code's effect on the ranking of conditions.
+
+Interpreting differences between provinces requires measures of access to primary care and to hospital beds. Facility supply, workforce, distance and medicine availability would show whether a low admission rate reflects strong primary care or limited access to hospitals. Estimates for small provinces also need larger samples or design-based uncertainty measures.
+
+Assessing whether admission growth reflects need requires data on the burden of disease and changes in coding and tariffs. Comparable clinical severity measures independent of the case-mix group would allow the severity gradient to be distinguished from the payment label. Data for 2015 and 2016, when the admission diagnosis was empty, would extend the series by two years.

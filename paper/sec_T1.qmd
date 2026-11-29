@@ -1,0 +1,76 @@
+# T1. Who is in the cohort {#characteristics}
+
+Before any concentration statistic, the composition of the cohort. A distribution can look
+concentrated because a few episodes are extreme, or because the cohort mixes populations whose
+costs differ by a factor of three. This block establishes which.
+
+## T1.1 The cohort in one table
+
+```{r tbl-t1}
+t1 <- dp("t1_characteristics")
+tbl(t1[, .(Characteristic = variable, Level = level,
+           `Episodes, weighted` = ri(epi_w), `Share of episodes` = pct(pct_epi),
+           `Spending (Rp bn)` = rb(cost_b, 0), `Share of spending` = pct(pct_cost),
+           `Cost per episode (Rp m)` = rb(cost_per_epi, 2),
+           `Mean stay (days)` = rb(los_mean, 1), `Case fatality` = pct(cfr, 2))],
+    "Table T1.1. The cohort across every stratifier used in this report. Shares are of the national weighted totals; a cell built on fewer than 10 raw episodes is blank.")
+addXL("T1_characteristics", t1)
+```
+
+```{r fig-t1-gap}
+#| fig-width: 12
+#| fig-height: 7.5
+d <- copy(t1)[!is.na(cost_per_epi)]
+d[, lab := paste0(substr(variable, 1, 14), ": ", level)]
+ggplot(d, aes(reorder(lab, cost_per_epi), cost_per_epi, fill = variable)) +
+  geom_col(width = .72) + coord_flip() +
+  scale_fill_manual(values = rep(COLS9, length.out = uniqueN(d$variable)), guide = "none") +
+  geom_hline(yintercept = hl$cost_per_epi_juta, colour = RED, linetype = "22") +
+  labs(title = "Figure T1.1. Cost per preventable admission across every stratifier",
+       subtitle = paste0("Dashed line, the national figure of Rp ", rb(hl$cost_per_epi_juta, 2), " million per admission"),
+       x = NULL, y = "Rp million per admission") +
+  theme_arc(base = 11)
+```
+
+The spread here is the first substantive result. Cost per admission is not a constant that a few
+outliers disturb; it varies systematically with severity, ward class and disease group before any
+tail is considered. Block D returns to this and measures how much of the total concentration that
+systematic variation accounts for.
+
+## T1.2 The cohort year by year
+
+```{r tbl-t1-yr}
+ty <- dp("t1_by_year")
+tbl(ty[, .(Year = yr, `Episodes, weighted` = ri(epi_w), `Spending (Rp bn)` = rb(cost_b, 0),
+           `Cost per episode (Rp m)` = rb(cost_per_epi, 2), `Mean stay (days)` = rb(los_mean, 2),
+           `Case fatality` = pct(cfr, 2), `Chronic share of spending` = pct(pct_chronic_cost),
+           `Female` = pct(pct_female), `Mean age` = rb(age_mean, 1))],
+    "Table T1.2. The same cohort, year by year. A composition that drifts would make a trend in the headline ambiguous.")
+addXL("T1_by_year", ty)
+```
+
+```{r fig-t1-yr}
+#| fig-width: 12
+#| fig-height: 6
+d <- melt(ty[, .(yr, `Mean age` = age_mean, `Mean stay, days` = los_mean,
+                 `Case fatality, %` = cfr, `Chronic share of spending, %` = pct_chronic_cost)],
+          id.vars = "yr")
+ggplot(d, aes(yr, value, colour = variable)) +
+  geom_line(linewidth = 1) + geom_point(size = 1.8) +
+  facet_wrap(~variable, scales = "free_y", nrow = 1) +
+  scale_colour_manual(values = COLS6, guide = "none") +
+  scale_x_continuous(breaks = ty$yr) +
+  labs(title = "Figure T1.2. Composition of the cohort over the period",
+       subtitle = "Each panel on its own scale; the question is whether the series move, not how large they are",
+       x = NULL, y = NULL) +
+  theme_arc(base = 11)
+```
+
+## T1.3 What the composition already implies
+
+The cohort ages slowly and its chronic share of spending rises. Both point the same way: the
+preventable-admission burden is drifting from an acute, short-stay, high-volume pattern toward a
+chronic, longer-stay, higher-cost one. That drift is a compositional fact, established here, and
+it is the reason block B separates a change in the number of admissions from a change in what an
+admission costs. Reading a rise in total spending as a rise in prices, without that separation,
+would misstate the driver by roughly a factor of nine, as block B shows.

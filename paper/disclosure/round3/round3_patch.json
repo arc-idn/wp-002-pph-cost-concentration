@@ -1,0 +1,5200 @@
+{
+"paper": 2,
+"figures": 54,
+"figure_edits": {
+"17": [
+[
+"e: none; fill: #FFFFFF;' />\n<rect x='183.96' y='",
+"' width='361.04' height='18.04' style='stroke-wi",
+"82.40",
+512
+],
+[
+": miter; fill: #95451C;' />\n<rect x='183.96' y='",
+"' width='328.76' height='18.04' style='stroke-wi",
+"106.14",
+128
+],
+[
+": miter; fill: #9C5022;' />\n<rect x='183.96' y='",
+"' width='222.52' height='18.04' style='stroke-wi",
+"129.86",
+512
+],
+[
+": miter; fill: #B07435;' />\n<rect x='183.96' y='",
+"' width='182.56' height='18.04' style='stroke-wi",
+"153.60",
+128
+],
+[
+": miter; fill: #B8813D;' />\n<rect x='183.96' y='",
+"' width='153.09' height='18.04' style='stroke-wi",
+"177.33",
+128
+],
+[
+": miter; fill: #BD8B42;' />\n<rect x='183.96' y='",
+"' width='149.38' height='18.04' style='stroke-wi",
+"201.06",
+128
+],
+[
+": miter; fill: #BE8C43;' />\n<rect x='183.96' y='",
+"' width='123.09' height='18.04' style='stroke-wi",
+"224.80",
+128
+],
+[
+": miter; fill: #C39548;' />\n<rect x='183.96' y='",
+"' width='120.74' height='18.04' style='stroke-wi",
+"248.53",
+128
+],
+[
+": miter; fill: #C39549;' />\n<rect x='183.96' y='",
+"' width='120.36' height='18.04' style='stroke-wi",
+"272.26",
+128
+],
+[
+": miter; fill: #C39549;' />\n<rect x='183.96' y='",
+"' width='115.61' height='18.04' style='stroke-wi",
+"296.00",
+128
+],
+[
+": miter; fill: #C4974A;' />\n<rect x='183.96' y='",
+"' width='105.41' height='18.04' style='stroke-wi",
+"319.73",
+128
+],
+[
+": miter; fill: #C69A4C;' />\n<rect x='183.96' y='",
+"' width='101.41' height='18.04' style='stroke-wi",
+"343.46",
+128
+],
+[
+"utt; stroke-linejoin: miter; fill: #C79C4D;' />\n",
+"<rect x='183.96' y='367.20' width='91.81' height",
+"",
+512
+],
+[
+"ct x='183.96' y='414.67' width='88.84' height='18.04' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C9A04F;' />\n",
+"' style='font-size: 8.54px;fill: #374151; font-family: \"Arial\";' textLength='16.62px' lengthAdjust='spacingAndGlyphs'>41.0</text>\n<text x='514.71' y='",
+"<text x='546.99' y='94.48",
+512
+],
+[
+"acingAndGlyphs'>41.0</text>\n<text x='514.71' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"118.21",
+128
+],
+[
+"' style='font-size: 8.54px;fill: #374151; font-family: \"Arial\";' textLength='16.62px' lengthAdjust='spacingAndGlyphs'>37.3</text>\n<text x='",
+"' style='font-size: 8.54px;fill: #374151; font-family: \"Arial\";' textLength='16.62px' lengthAdjust='spacingAndGlyphs'>25.3</text>\n<text x='368.51' y='",
+"408.47' y='141.94",
+512
+],
+[
+"acingAndGlyphs'>25.3</text>\n<text x='368.51' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"165.67",
+128
+],
+[
+"acingAndGlyphs'>20.7</text>\n<text x='339.04' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"189.40",
+128
+],
+[
+"acingAndGlyphs'>17.4</text>\n<text x='335.34' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"213.14",
+128
+],
+[
+"acingAndGlyphs'>17.0</text>\n<text x='309.05' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"236.87",
+128
+],
+[
+"acingAndGlyphs'>14.0</text>\n<text x='306.70' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"260.61",
+128
+],
+[
+"acingAndGlyphs'>13.7</text>\n<text x='306.32' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"284.34",
+128
+],
+[
+"acingAndGlyphs'>13.7</text>\n<text x='301.57' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"308.07",
+128
+],
+[
+"acingAndGlyphs'>13.1</text>\n<text x='291.37' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"331.81",
+128
+],
+[
+"acingAndGlyphs'>12.0</text>\n<text x='287.29' y='",
+"' style='font-size: 8.54px;fill: #374151; font-f",
+"355.54",
+128
+],
+[
+"px' lengthAdjust='spacingAndGlyphs'>11.5</text>\n",
+"<text x='277.77' y='379.28' style='font-size: 8.",
+"",
+512
+],
+[
+"' style='font-size: 9.00px; font-family: \"Arial\";' textLength='111.00px' lengthAdjust='spacingAndGlyphs'>I24, Coronary heart disease</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; font-family: \"Arial\";' textLength='43.50px' lengthAdjust='spacingAndGlyphs'>I60, Stroke</text>\n<text x='179.48' y=",
+"355.70",
+512
+],
+[
+"dGlyphs'>I60, Stroke</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"331.97",
+128
+],
+[
+"A07, Gastroenteritis</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"308.24",
+128
+],
+[
+"dGlyphs'>I61, Stroke</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"284.50",
+128
+],
+[
+"ral vascular disease</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"260.77",
+128
+],
+[
+"ronary heart disease</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"237.04",
+128
+],
+[
+"tritional deficiency</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"213.30",
+128
+],
+[
+"ronary heart disease</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"189.57",
+128
+],
+[
+"ronary heart disease</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"165.84",
+128
+],
+[
+"dGlyphs'>I62, Stroke</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"142.10",
+128
+],
+[
+"' style='font-size: 9.00px; font-family: \"Arial\";' textLength='111.00px' lengthAdjust='spacingAndGlyphs'>I23, Coronary heart disease</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; font-family: \"Arial\";' textLength='173.50px' lengthAdjust='spacingAndGlyphs'>I05, Acute rheumatic fever &amp; Rheu",
+"118.38",
+512
+],
+[
+"&amp; Rheumatic h...</text>\n<text x='179.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"94.64",
+128
+],
+[
+"ute rheumatic fever &amp; Rheumatic h...</text>\n",
+"<polyline points='181.47,423.69 183.96,423.69 ' ",
+"",
+512
+],
+[
+"e-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,376.22 183.96,376.22 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,328.75 183.96,328.75 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<po",
+"181.47,352.48 183.96,352.48",
+128
+],
+[
+"e-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,305.02 183.96,305.02 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,257.55 183.96,257.55 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<po",
+"181.47,281.28 183.96,281.28",
+128
+],
+[
+"e-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,233.82 183.96,233.82 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,186.35 183.96,186.35 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<po",
+"181.47,210.08 183.96,210.08",
+128
+],
+[
+"e-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,162.62 183.96,162.62 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,115.15 183.96,115.15 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<po",
+"181.47,138.88 183.96,138.88",
+128
+],
+[
+"15.15 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='181.47,91.42 183.96,91.42 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n",
+"<polyline points='183.96,437.93 630.07,437.93 ' style='stroke-width: 0.75; stroke-linecap: square;' />\n<polyline points='183.96,440.42 183.96,437.93 ' style='st",
+"",
+1024
+]
+],
+"22": [
+[
+"ity: 0.62;' />\n<circle cx='68.48' cy='137.42' r='2.99' style='stroke-width: 0.64; stroke: #3D7F86; stroke-opacity: 0.62; fill: #3D7F86; fill-opacity: 0.62;' />\n",
+"<circle cx='70.59' cy='174.26' r='2.46' style='stroke-width: 0.64; stroke: #3D7F86; stroke-opacity: 0.62; fill: #3D7F86; fill-opacity: 0.62;' />\n<text x='566.31",
+"",
+512
+]
+],
+"41": [
+[
+"' textLength='4.75px' lengthAdjust='spacingAndGlyphs'>5</text>\n<text x='407.87' y='118.73' text-anchor='middle' style='font-size: 8.54px; font-family: \"Arial\";'",
+"</text>\n<text x='238.54' y='118.73' text-anchor='middle' style='font-size: 8.54px; font-family: \"Arial\";'",
+">n&lt;10",
+128
+],
+[
+"style='font-size: 8.54px; font-family: \"Arial\";'",
+"</text>\n<text x='464.31' y='118.73' text-anchor=",
+">n&lt;10",
+128
+],
+[
+"style='font-size: 8.54px; font-family: \"Arial\";'",
+"</text>\n</g>\n<g clip-path='url(#cpMC4wMHw2NDguMD",
+">n&lt;10",
+128
+]
+],
+"53": [
+[
+"e: none; fill: #FFFFFF;' />\n<rect x='201.37' y='",
+"' width='408.28' height='15.11' style='stroke-wi",
+"56.19",
+128
+],
+[
+": miter; fill: #8F3B17;' />\n<rect x='201.37' y='",
+"' width='212.82' height='15.11' style='stroke-wi",
+"78.41",
+512
+],
+[
+"utt; stroke-linejoin: miter; fill: #8F3B17;' />\n",
+"<rect x='201.37' y='100.63' width='111.98' heigh",
+"",
+512
+],
+[
+" 9.00px; font-family: \"Arial\";' textLength='155.50px' lengthAdjust='spacingAndGlyphs'>Hypertension &amp; cardiovascular disease</text>\n<text x='176.48' y='89.19",
+"' text-anchor='end' style='font-size: 9.00px; font-family: \"Arial\";' textLength='89.50px' lengthAdjust='spacingAndGlyphs'>Urinary tract infections</text>\n<text ",
+"",
+512
+],
+[
+"'end' style='font-size: 9.00px; font-family: \"Arial\";' textLength='89.50px' lengthAdjust='spacingAndGlyphs'>Urinary tract infections</text>\n<text x='176.48' y='",
+"' text-anchor='end' style='font-size: 9.00px; font-family: \"Arial\";' textLength='170.50px' lengthAdjust='spacingAndGlyphs'>Symptoms, signs and abnormal clinical",
+"66.97",
+512
+],
+[
+"85.97 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n<polyline points='178.47,63.75 180.96,63.75 ' style='stroke-width: 0.64; stroke-linecap: butt;' />\n",
+"<polyline points='180.96,365.93 630.07,365.93 ' style='stroke-width: 0.75; stroke-linecap: square;' />\n<polyline points='201.37,368.42 201.37,365.93 ' style='st",
+"",
+512
+]
+]
+},
+"text_edits": [
+[
+"were present on every row. Cost was positive on ",
+" in every year (<a href=\"#tbl-completeness\" clas",
+"more than 99.9% of rows",
+256
+],
+[
+"gt_striped\" headers=\"Survey weight\">676.70</td>\n",
+"</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</",
+"",
+512
+],
+[
+"oup-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nTable 22. Preventable spending by disease group. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).",
+"\n</figcaption>\n<div aria-describedby=\"tbl-group-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<div class=\"cell-output-display\">\n<div id=\"ewtptmegiy\" style=\"pad",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"\"Cost per admission (Rp million)\">24.9</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality (%)\">4.8</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Disease group\">Mental health (avoidable)</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions\">21,073</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">138</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share\">0.1%</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">6.6</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality (%)\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Disease group\">Injuries</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions\">28,786</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">103</td>\n<td class=\"gt_row gt_right\" headers=\"Share\">0.1%</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">3.6</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality (%)\">",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Case fatality (%)\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Case fatality (%)\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Case fatality (%)\">",
+"</td>\n</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</d",
+"n&lt;10",
+128
+],
+[
+"matic fever and rheumatic heart disease, coded I",
+" Rp 41.0 and Rp 37.3 million per admission. At w",
+"06 and I05, cost",
+128
+],
+[
+"3 million per admission. At weighted volumes of ",
+" codes contribute little to total spending. Amon",
+"1,565 and 7,662 admissions, however, the two",
+128
+],
+[
+"arto-lightbox-gallery-17\" title=\"Figure 17. The ",
+" ICD-10 codes with the highest cost per preventa",
+"15",
+128
+],
+[
+"mong codes with a weighted volume of at least 50",
+" admissions, in Rp million. Source: BPJS Kesehat",
+" admissions and at least 10 sampled",
+128
+],
+[
+"a1-69ba-4598-a22c-09a6ac19f8ca\">\nFigure 17. The ",
+" ICD-10 codes with the highest cost per preventa",
+"15",
+128
+],
+[
+"with a weighted volume of at least 50 admissions",
+", in Rp million. Source: BPJS Kesehatan Sample D",
+" and at least 10 sampled admissions",
+128
+],
+[
+"with a weighted volume of at least 50 admissions",
+". Source: BPJS Kesehatan Sample Data, verified a",
+" and at least 10 sampled admissions",
+128
+],
+[
+"h>\n</tr>\n</thead>\n<tbody class=\"gt_table_body\">\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"ght\" headers=\"Spending (Rp billion)\">286.0</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+1024
+],
+[
+"ped\" headers=\"Spending (Rp billion)\">164.7</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"-gallery-22\" title=\"Figure 22. Targeting map of ",
+": weighted admission volume (logarithmic scale) ",
+"29 of the 30 conditions with the largest spending, one withheld to protect a small group",
+128
+],
+[
+"598-a22c-09a6ac19f8ca\">\nFigure 22. Targeting map",
+": weighted admission volume (logarithmic scale) ",
+" of 29 of the 30 conditions with the largest spending, one withheld to protect a small group",
+128
+],
+[
+"bl-i2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nTable 27. Severity inside each condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).",
+"\n</figcaption>\n<div aria-describedby=\"tbl-i2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<div class=\"cell-output-display\">\n<div id=\"kukkschwpc\" style=\"paddin",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"ding (Rp billion)\">338</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">5.45</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition type\">Other</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Severity\"",
+"withheld",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">5.93</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Condition type\">Vaccine-preventable</td>\n<td class=\"gt_row gt_left\" headers=\"Severity\">Not stat",
+"withheld",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"te and the cost per admission. The last row holds admissions without a recorded province. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-r5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<div class=\"cell-output-display\">\n<div id=\"rkudstkmwv\" style=\"paddin",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"s=\"Spending (Rp billion)\">15</td>\n<td class=\"gt_row gt_right\" headers=\"Gini inside the province\">0.313</td>\n<td class=\"gt_row gt_right\" headers=\"Top 10% share\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">5.11</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions per 100,000\"></td>\n<td cla",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</d",
+"n&lt;10",
+128
+],
+[
+"of the national weighted totals, and a cell built on fewer than 10 raw episodes is blank. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-t1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<div class=\"cell-output-display\">\n<div id=\"tgzbyymogh\" style=\"paddin",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"p million)\">6.57</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Mean stay (days)\">8.5</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Characteristic\">Disease group</td>\n<td class=\"gt_row gt_left\" headers=\"Level\">Injuries</td>\n<td",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</d",
+"n&lt;10",
+128
+],
+[
+"aw episodes. Source: BPJS Kesehatan Sample Data.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-o-grou",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one. Groups whose case fatality rests on fewer than 10 deaths are placed at the end.",
+128
+],
+[
+"right\" headers=\"Case fatality\">26.9%</td>\n</tr>\n",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" head",
+"",
+1024
+],
+[
+"ow gt_right\" headers=\"Case fatality\">14.0%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+1024
+],
+[
+"triped\" headers=\"Case fatality\">0.5%</td>\n</tr>\n",
+"</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</figure",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Disease group\">Musculoskeletal (avoidable)</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions\">2,168</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Disease group\">Mental health (avoidable)</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions\">21,073</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">n&lt;10</td>\n</tr>\n",
+128
+],
+[
+"lity by disease group, in per cent of admissions",
+". Source: BPJS Kesehatan Sample Data.\"><img role",
+"; groups whose case fatality rests on fewer than 10 deaths are not shown",
+128
+],
+[
+"lity by disease group, in per cent of admissions",
+". Source: BPJS Kesehatan Sample Data.\n</figcapti",
+"; groups whose case fatality rests on fewer than 10 deaths are not shown",
+128
+],
+[
+" Kesehatan Sample Data, verified amount (FKL48).",
+"\n</figcaption>\n<div aria-describedby=\"tbl-age-ty",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"td>\n<td class=\"gt_row gt_right\" headers=\"Acute\">5,591</td>\n<td class=\"gt_row gt_right\" headers=\"Chronic\">3,378</td>\n<td class=\"gt_row gt_right\" headers=\"Other\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Vaccine-preventable\">99</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_center gt_striped\" headers=\"Age group\">15-2",
+"n&lt;10",
+128
+],
+[
+"triped\" headers=\"Acute\">13,343</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Chronic\">36,479</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Other\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Vaccine-preventable\">127</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_center\" headers=\"Age group\">60-6",
+"n&lt;10",
+128
+],
+[
+"td>\n<td class=\"gt_row gt_right\" headers=\"Other\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Vacci",
+"n&lt;10",
+128
+],
+[
+"ost per admission (Rp million)\">4.95</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">2.0</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.92%</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">90.92%</td>\n<td class=\"gt_row gt",
+"n&lt;10",
+128
+],
+[
+"ost per admission (Rp million)\">5.80</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">1.0</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.58%</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">95.13%</td>\n<td class=\"gt_row gt",
+"n&lt;10",
+128
+],
+[
+"riped\" headers=\"Share of admissions\">0.37%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"ost per admission (Rp million)\">5.44</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">2.0</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.19%</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">99.17%</td>\n<td class=\"gt_row gt",
+"n&lt;10",
+128
+],
+[
+"illion)\">13.67</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Median stay (days)\">3.0</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.09%</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cumulative share\">99.48%</td",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ost per admission (Rp million)\">2.52</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">3.0</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.02%</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">99.85%</td>\n<td class=\"gt_row gt",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ost per admission (Rp million)\">6.39</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">3.0</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.01%</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">99.95%</td>\n<td class=\"gt_row gt",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Raw admissions\">&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of admissions\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Obesity</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Raw admissions\">&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Median stay (days)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cumulative share\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of admissions\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Condition\">Alcohol-related diseases</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Raw admissions\">&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of admissions\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Mental and behavioural disorders due to use of alcohol or opioids</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Raw admissions\">&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Median stay (days)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cumulative share\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of admissions\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pityriasis rosea</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Raw admissions\">&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of admissions\">n&lt;10</td>\n</tr>\n",
+"</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</figure>\n</div>\n</div>\n<div class=\"cell\" data-layout-align=\"center\">\n<div id=\"tbl-icd-full\" class=\"cell quarto-float quarto-figure quarto-figure-center anchored\" data-layout-align=\"center\">\n<figure class=\"quarto-float quarto-float-tbl figure\">\n<figcaption class=\"quarto-float-caption-top quarto-float-caption quarto-float-tbl\" id=\"tbl-icd-full-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nTable 73. All three-character ICD-10 codes that carry spending, ordered by spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Raw admissions\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Median stay (days)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Case fatality\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cumulative share\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of admissions\">withheld</td>\n</tr>\n",
+128
+],
+[
+" Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-icd-fu",
+" Codes with fewer than 10 sampled admissions are shown as n<10 and placed at the end, with a further code withheld in six conditions so that no condition total reveals one; the cumulative share is not shown because its steps would place them.",
+128
+],
+[
+"eight: bold\" scope=\"col\">Share of spending</th>\n",
+"</tr>\n</thead>\n<tbody class=\"gt_table_body\">\n<tr",
+"",
+512
+],
+[
+"_right\" headers=\"Share of spending\">11.43%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">4.63%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">4.56%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">4.14%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">4.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">3.96%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">3.73%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">3.51%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">3.25%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">2.77%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">2.76%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">2.72%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">2.63%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">2.06%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">2.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.82%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.74%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.56%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.56%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.40%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.34%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.22%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.17%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.14%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.11%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.95%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.93%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.82%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.79%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.76%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.74%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.74%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.72%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.70%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.61%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.61%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.60%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.59%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.56%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.55%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.54%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.51%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.49%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.49%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.48%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.48%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.44%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.41%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.41%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.40%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.39%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.38%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.34%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.33%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.31%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.30%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.30%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.28%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.25%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.23%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.22%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.22%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.21%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.20%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.20%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.19%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.18%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.18%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.15%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.15%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.14%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.13%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.11%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.11%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"n)\">3.6</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">3.70</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">S10</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Superficial in",
+"",
+4096
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">4.81</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">I00</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic",
+"",
+8192
+],
+[
+"n)\">3.1</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">5.10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L00</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/ski",
+"",
+8192
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"n)\">2.4</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">5.60</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A69</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Dental conditions</td>\n<td class=\"gt_",
+"",
+4096
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">3.07</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A53</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Syphillis</td>\n<td class=\"gt_row gt_l",
+"",
+16384
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">I08</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic heart diseases</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L70</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L63</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">J17</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Influenza and pneumonia</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">E61</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">H67</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Ear nose and throat infections</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">E51</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">H03</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Hordeolum and chalazion; Other inflammation of eyelid; Other disorders of eyelid; Disorders of lacrimal system; Conjunctivitis; Other disorders of conjunctiva; Disorders of sclera</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A56</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">B69</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cysticercosis</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A64</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">N74</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Pelvic inflammatory disease</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L94</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">I07</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic heart diseases</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">E45</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">B85</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pediculosis and phthiriasis</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L25</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">E66</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Obesity</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">D57</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Iron-deficiency anemia</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L24</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">F10</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Alcohol-related diseases</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L65</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L29</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">A33</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Tetanus neonatorum congenital rubella</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Vaccine-preventable",
+128
+],
+[
+"<td class=\"gt_row gt_right gt_striped\" headers=\"",
+"</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</",
+"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">J11</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Influenza and pneumonia</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">D60</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Iron-deficiency anemia</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">H15</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Hordeolum and chalazion; Other inflammation of eyelid; Other disorders of eyelid; Disorders of lacrimal system; Conjunctivitis; Other disorders of conjunctiva; Disorders of sclera</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">J05</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Ear nose and throat infections</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">N77</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Pelvic inflammatory disease</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">withheld</td>\n",
+128
+],
+[
+" Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-icd-ex",
+" Codes with fewer than 10 sampled admissions are shown as n<10 and placed at the end, with a further code withheld in six conditions so that no condition total reveals one; the cumulative share is not shown because its steps would place them.",
+128
+],
+[
+"eight: bold\" scope=\"col\">Share of spending</th>\n",
+"</tr>\n</thead>\n<tbody class=\"gt_table_body\">\n<tr",
+"",
+512
+],
+[
+"t_right\" headers=\"Share of spending\">5.23%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">5.15%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">4.67%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">4.61%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">4.47%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">4.21%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">3.96%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">3.67%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">3.13%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">3.11%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">3.07%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">2.97%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">2.32%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">2.30%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">2.06%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.97%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.77%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.76%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.58%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.51%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.38%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.32%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.29%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.26%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.18%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">1.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">1.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.92%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.89%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.85%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.84%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.83%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.81%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.79%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.69%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.68%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.68%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.66%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.63%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.62%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.61%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.57%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.56%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.56%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.54%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.54%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.50%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.46%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.46%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.46%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.44%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.43%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.38%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.38%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.35%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.34%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.33%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.31%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.28%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.26%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.25%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.25%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.24%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.23%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.23%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.21%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.21%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.21%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.20%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.20%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.19%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.19%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.19%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.17%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.16%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.15%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.14%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.14%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.14%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.13%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.13%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.12%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.11%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.11%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.10%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.09%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.08%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.07%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.06%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.05%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.04%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.03%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.02%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.01%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">3.70</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">S10</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Superficial injury of neck</td>\n<td c",
+"",
+4096
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+2048
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"n)\">3.4</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">4.81</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">I00</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Acute rheumati",
+"",
+8192
+],
+[
+"=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">5.10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L00</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td cl",
+"",
+8192
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">5.60</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">A69</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Dental conditi",
+"",
+4096
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+256
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+256
+],
+[
+"t_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"n)\">1.6</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">3.07</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">0.00%</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">A53</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Syphillis</td>",
+"",
+16384
+],
+[
+"striped\" headers=\"Share of spending\">0.00%</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">I08</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic heart diseases</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n",
+128
+],
+[
+"<td class=\"gt_row gt_right gt_striped\" headers=\"",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L70</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L63</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">J17</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Influenza and pneumonia</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">E61</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">H67</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Ear nose and throat infections</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">E51</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">H03</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Hordeolum and chalazion; Other inflammation of eyelid; Other disorders of eyelid; Disorders of lacrimal system; Conjunctivitis; Other disorders of conjunctiva; Disorders of sclera</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">A56</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">B69</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cysticercosis</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">A64</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">N74</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pelvic inflammatory disease</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L94</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">I07</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic heart diseases</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">E45</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">B85</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Pediculosis and phthiriasis</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L25</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">E66</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Obesity</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">D57</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Iron-deficiency anemia</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L24</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">F10</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Alcohol-related diseases</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L65</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L29</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">n&lt;10</td>\n",
+128
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"n&lt;10</td>\n",
+256
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"n&lt;10</td>\n",
+256
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</",
+"n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A33</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Tetanus neonatorum congenital rubella</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Vaccine-preventable</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">J11</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Influenza and pneumonia</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">D60</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Iron-deficiency anemia</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">H15</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Hordeolum and chalazion; Other inflammation of eyelid; Other disorders of eyelid; Disorders of lacrimal system; Conjunctivitis; Other disorders of conjunctiva; Disorders of sclera</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">J05</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Ear nose and throat infections</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">N77</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pelvic inflammatory disease</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n",
+256
+],
+[
+" Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-group-",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+">\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">6.57</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Deaths (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Share of spending\">0.09%</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Case fatality\">",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Deaths (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Deaths (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Deaths (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ow gt_right gt_striped\" headers=\"Case fatality\">",
+"</td>\n</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</d",
+"n&lt;10",
+128
+],
+[
+"-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nTable 79. All codes ranked by cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-hicost-full-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<div class=\"cell-output-display\">\n<div id=\"fnlwvavsgs\" styl",
+" Codes with fewer than 10 sampled admissions are shown as n<10 and placed at the end, with a further code withheld in six conditions so that no condition total reveals one.",
+128
+],
+[
+"h>\n</tr>\n</thead>\n<tbody class=\"gt_table_body\">\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"rs=\"Admissions in the volume filter\">7,662</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"issions in the volume filter\">14,300</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"missions in the volume filter\">1,110</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+2048
+],
+[
+"=\"Admissions in the volume filter\">107,031</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"missions in the volume filter\">5,198</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"s=\"Admissions in the volume filter\">64,737</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"missions in the volume filter\">2,422</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"ions in the volume filter\">2,894,365</td>\n</tr>\n",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" head",
+"",
+1024
+],
+[
+"missions in the volume filter\">9,311</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"=\"Admissions in the volume filter\">129,738</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"s=\"Admissions in the volume filter\">14,118</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"ions in the volume filter\">1,177,092</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+2048
+],
+[
+"missions in the volume filter\">6,817</td>\n</tr>\n",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" head",
+"",
+2048
+],
+[
+"s=\"Admissions in the volume filter\">24,434</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"issions in the volume filter\">25,200</td>\n</tr>\n",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" head",
+"",
+2048
+],
+[
+"ders=\"Admissions in the volume filter\">712</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+1024
+],
+[
+"ssions in the volume filter\">404,069</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"missions in the volume filter\">5,180</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"missions in the volume filter\">1,218</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"s=\"Admissions in the volume filter\">19,551</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"rs=\"Admissions in the volume filter\">4,850</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"missions in the volume filter\">1,178</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"missions in the volume filter\">3,605</td>\n</tr>\n",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" head",
+"",
+1024
+],
+[
+"rs=\"Admissions in the volume filter\">1,208</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"=\"Admissions in the volume filter\">195,241</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"w gt_right\" headers=\"Admissions (weighted)\">4,494</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">4,494</td>\n</tr>\n<tr class=\"even\">\n",
+"<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">B05</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Other vaccine preventable diseases</td",
+"",
+2048
+],
+[
+"missions in the volume filter\">6,572</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"=\"Admissions in the volume filter\">371,179</td>\n",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_lef",
+"",
+1024
+],
+[
+"ions in the volume filter\">1,436,013</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"s=\"Admissions in the volume filter\">20,495</td>\n",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left",
+"",
+2048
+],
+[
+"w gt_right\" headers=\"Admissions (weighted)\">1,312</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">1,312</td>\n</tr>\n<tr class=\"even\">\n",
+"<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">B01</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Other vaccine preventable diseases</td",
+"",
+2048
+],
+[
+"ssions in the volume filter\">985,660</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"e filter\">2,275,474</td>\n</tr>\n<tr class=\"odd\">\n",
+"<td class=\"gt_row gt_left\" headers=\"ICD-10\">A05<",
+"",
+2048
+],
+[
+"issions in the volume filter\">13,421</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">I08</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic heart diseases</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">A56</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">I07</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Acute rheumatic fever &amp; Rheumatic heart diseases</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L70</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">B69</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cysticercosis</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">H67</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Ear nose and throat infections</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">B85</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pediculosis and phthiriasis</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L25</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">E61</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L94</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">H03</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Hordeolum and chalazion; Other inflammation of eyelid; Other disorders of eyelid; Disorders of lacrimal system; Conjunctivitis; Other disorders of conjunctiva; Disorders of sclera</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L64</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">J17</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Influenza and pneumonia</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L65</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">E66</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Obesity</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L68</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L63</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">D57</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Iron-deficiency anemia</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L29</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">F11</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Mental and behavioural disorders due to use of alcohol or opioids</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L24</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Dermatitis/Eczema</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">L88</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L66</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Cellulitis/skin infection</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">N74</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Pelvic inflammatory disease</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A57</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">L42</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pityriasis rosea</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">F10</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Alcohol-related diseases</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A64</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Other sexually transmitted infections (sifilis stadium awal, gonore)</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A34</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Tetanus neonatorum congenital rubella</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">E45</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">E50</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">n&lt;10</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">n&lt;10</td>\n</tr>\n",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Admissions in the volume filter\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Admis",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Admis",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Admissions in the volume filter\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Admissions in the volume filter\">",
+"</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</",
+"n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">A33</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Tetanus neonatorum congenital rubella</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">withheld</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"ICD-10\">J11</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Condition\">Influenza and pneumonia</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions in the volume filter\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">D60</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Iron-deficiency anemia</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">H15</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Hordeolum and chalazion; Other inflammation of eyelid; Other disorders of eyelid; Disorders of lacrimal system; Conjunctivitis; Other disorders of conjunctiva; Disorders of sclera</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">J05</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Ear nose and throat infections</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">withheld</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"ICD-10\">N77</td>\n<td class=\"gt_row gt_left\" headers=\"Condition\">Pelvic inflammatory disease</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions in the volume filter\">withheld</td>\n",
+128
+],
+[
+" conditions with the two coordinates of the targeting map, volume and cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.",
+"\n</figcaption>\n<div aria-describedby=\"tbl-quad-full-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<div class=\"cell-output-display\">\n<div id=\"ompfpyqlde\" style=",
+" Counts under 10 are shown as <10 and values derived from them as n<10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"d\" headers=\"Share of spending\">0.49%</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"tion\">Cysticercosis</td>\n<td class=\"gt_row gt_left gt_striped\" headers=\"Type\">Acute</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Cost per admission (Rp million)\">",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"iped\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ght gt_striped\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"t_right gt_striped\" headers=\"Share of spending\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Admissions (weighted)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Cost ",
+"n&lt;10",
+128
+],
+[
+"ight\" headers=\"Cost per admission (Rp million)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Spend",
+"n&lt;10",
+128
+],
+[
+"t_row gt_right\" headers=\"Spending (Rp billion)\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Share",
+"n&lt;10",
+128
+],
+[
+"s=\"gt_row gt_right\" headers=\"Share of spending\">",
+"</tr>\n</tbody>\n</table>\n\n</div>\n</div>\n</div>\n</",
+"n&lt;10</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Condition\">Nutritional deficiency</td>\n<td class=\"gt_row gt_left\" headers=\"Type\">Chronic</td>\n<td class=\"gt_row gt_right\" headers=\"Admissions (weighted)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Cost per admission (Rp million)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Spending (Rp billion)\">withheld</td>\n<td class=\"gt_row gt_right\" headers=\"Share of spending\">withheld</td>\n",
+128
+]
+]
+}

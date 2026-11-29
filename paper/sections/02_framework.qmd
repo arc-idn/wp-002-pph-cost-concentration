@@ -1,0 +1,15 @@
+# Conceptual framework and hypotheses
+
+The framework links primary-care use to hospital admissions and then to how costs are distributed across admissions. Admissions for ambulatory care sensitive conditions can follow from weak primary care, a high underlying disease burden, easy hospital access or hospital coding practices. The literature treats the preventable-admission rate as an indicator of primary-care performance only after adjustment for such factors [@rosano2013; @purdy2009]. A high provincial rate, for example, is equally consistent with weak primary care, high disease prevalence and good access to hospital beds. A multilevel analysis of 2023 JKN sample data drew the same conclusion for Indonesia, because lower preventable hospitalisation rates can reflect limited hospital access rather than better primary care [@solikha2026].
+
+The distribution of cost across admissions depends on the mix of conditions. Compared with frequent, inexpensive admissions for gastroenteritis, admissions for cardiac or cerebrovascular events are less frequent and several times more costly. A purchaser who pays per admission therefore sees a skewed distribution even when costs vary little within each condition. The unit price of care, admission volume and clinical case mix are three possible sources of concentration. Each source calls for a different purchasing response, so the analysis separates the three sources. The Lorenz curve and Gini coefficient describe the distribution of cost across admissions [@lorenz1905; @gastwirth1972]. Decompositions by population subgroup locate the source of inequality [@shorrocks1984; @kitagawa1955].
+
+The hypotheses guided interpretation and were not preregistered tests.
+
+1. The costliest tenth of admissions is expected to absorb far more than a tenth of spending, because a minority of admissions are for severe cardiovascular conditions.
+2. Concentration is expected to change little across years unless the case mix changes, with the pandemic years as the main possible exception.
+3. Spending growth is expected to come mainly from more admissions, because JKN membership and hospital use both expanded.
+4. Concentration is expected to follow clinical groups more closely than provinces, because the cost of an admission depends mainly on the condition treated.
+5. Aggregating admissions by patient is expected to raise concentration, because repeat admissions add spending for the same patients.
+6. The headline Gini coefficient is expected to move substantially only when the definition removes the costliest admissions or changes the unit of analysis.
+7. Differences in cost per admission between island groups are expected to reflect cost within age bands more than the age composition of admitted patients.

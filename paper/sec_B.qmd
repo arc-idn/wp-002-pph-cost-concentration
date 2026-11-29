@@ -1,0 +1,134 @@
+# B. Where the growth came from {#growth}
+
+Preventable inpatient spending more than doubled over the period. That statement is compatible
+with two entirely different worlds: one in which more people are admitted for conditions that
+should not require admission, and one in which the same admissions are simply paid more. The
+policy response differs completely between them, so the two are separated here rather than
+asserted.
+
+## B.1 Volume against unit cost
+
+```{r tbl-b1}
+ss <- dp("d_shiftshare")
+tbl(ss[, .(Component = component, `Rp billion` = rb(value, 0),
+           `Share of the change` = ifelse(is.na(pct_of_change), "", pct(pct_of_change)))],
+    "Table B.1. The change in preventable inpatient spending between the first and last year, split into the part attributable to more episodes and the part attributable to a higher cost per episode.")
+addXL("B_shiftshare", ss)
+```
+
+```{r fig-b1}
+#| fig-width: 10.5
+#| fig-height: 5.5
+d <- ss[3:6]
+lv <- sub(", Rp billion", "", d$component)
+d[, component := factor(lv, levels = rev(lv))]
+ggplot(d, aes(component, value, fill = component)) +
+  geom_col(width = .68) + coord_flip() +
+  geom_text(aes(label = rb(value, 0)), hjust = -0.08, size = 3.4, colour = "#374151") +
+  scale_fill_manual(values = c(GREY, AMBER, BLUE, NAVY), guide = "none") +
+  scale_y_continuous(expand = expansion(mult = c(0, .16))) +
+  labs(title = "Figure B.1. Almost all of the growth is more admissions, not dearer ones",
+       subtitle = paste0("Volume accounts for ", pct(DN2$growth_pct_from_volume, 0),
+                         " of the increase, cost per admission for ", pct(DN2$growth_pct_from_price, 0)),
+       x = NULL, y = "Rp billion") +
+  theme_arc()
+```
+
+`r pct(DN2$growth_pct_from_volume, 0)` of the increase is volume and `r pct(DN2$growth_pct_from_price, 0)`
+is unit cost, with the remainder in the interaction of the two. This is the most consequential
+number in the report for a purchaser. A tariff-side response addresses less than a tenth of the
+growth. What grew is the number of admissions for conditions that ambulatory care is supposed to
+prevent.
+
+## B.2 The same decomposition inside each disease group
+
+```{r tbl-b2}
+gd <- dp("d_group_decomp")
+tbl(gd[, .(`Disease group` = disease_group, `Change (Rp bn)` = rb(change_b, 0),
+           `From volume (Rp bn)` = rb(volume_b, 0), `From unit cost (Rp bn)` = rb(price_b, 0),
+           `Interaction (Rp bn)` = rb(inter_b, 0),
+           `Unit cost share of the change` = ifelse(is.na(pct_from_price), "", pct(pct_from_price)))],
+    "Table B.2. Growth decomposed within each disease group. A group whose growth is mostly unit cost is a purchasing question; one whose growth is volume is a prevention question.")
+addXL("B_group_decomp", gd)
+```
+
+```{r fig-b2}
+#| fig-width: 12
+#| fig-height: 7
+d <- melt(gd[1:12, .(disease_group, Volume = volume_b, `Unit cost` = price_b, Interaction = inter_b)],
+          id.vars = "disease_group")
+ord <- gd[1:12][order(change_b), disease_group]
+d[, disease_group := factor(disease_group, levels = ord)]
+ggplot(d, aes(disease_group, value, fill = variable)) +
+  geom_col(position = position_dodge(width = .78), width = .74) + coord_flip() +
+  scale_fill_manual(values = c(Volume = NAVY, `Unit cost` = AMBER, Interaction = GREY), name = NULL) +
+  geom_hline(yintercept = 0, colour = "grey45") +
+  labs(title = "Figure B.2. Volume dominates the growth in every large disease group",
+       subtitle = "Components dodged rather than stacked, because they can take opposite signs",
+       x = NULL, y = "Rp billion") +
+  theme_arc(legend = "top")
+```
+
+No large group is an exception. The unit-cost share of the change stays in single or low double
+digits throughout, which means the finding in B.1 is not an average concealing one group that
+behaves differently.
+
+## B.3 Group trajectories
+
+```{r fig-b3}
+#| fig-width: 12
+#| fig-height: 7
+gy <- dp("d_group_yr")
+top <- gd[1:8, disease_group]
+ggplot(gy[disease_group %in% top], aes(yr, cost_b, colour = disease_group)) +
+  geom_line(linewidth = .95) + geom_point(size = 1.6) +
+  scale_colour_manual(values = COLS9, name = NULL) +
+  scale_x_continuous(breaks = sort(unique(gy$yr))) +
+  labs(title = "Figure B.3. Spending trajectory of the eight largest disease groups",
+       subtitle = "Rp billion per year, weighted to national membership",
+       x = NULL, y = "Rp billion") +
+  theme_arc(legend = "top")
+```
+
+```{r tbl-b3}
+w <- dcast(gy[disease_group %in% top], disease_group ~ yr, value.var = "cost_b")
+num <- setdiff(names(w), "disease_group")
+w[, (num) := lapply(.SD, function(x) rb(x, 0)), .SDcols = num]
+setnames(w, "disease_group", "Disease group")
+tbl(w, "Table B.3. The same trajectories as a table, Rp billion per year.")
+addXL("B_group_yr", gy)
+```
+
+## B.4 Does the ranking of conditions hold from year to year
+
+```{r tbl-b4}
+rs <- dp("d_rank_stability")
+setnames(rs, sub("^X", "", names(rs)))
+setnames(rs, "disease_name", "Condition")
+tbl(rs, "Table B.4. Rank by spending, per year, for the fifteen conditions leading in the latest year. A stable ranking means the Pareto in block F is a durable structure rather than a snapshot.")
+```
+
+```{r tbl-b4b}
+sp <- dp("d_rank_spearman")
+tbl(sp[, .(Year = year, `Conditions in both years` = n_conditions,
+           `Rank correlation with the first year` = rb(spearman_vs_first_year, 3))],
+    "Table B.4b. Spearman rank correlation of condition spending against the first year.")
+```
+
+```{r fig-b4}
+#| fig-width: 10
+#| fig-height: 5
+ggplot(sp, aes(year, spearman_vs_first_year)) +
+  geom_line(colour = NAVY, linewidth = 1) + geom_point(colour = NAVY, size = 2.2) +
+  scale_y_continuous(limits = c(0, 1)) +
+  scale_x_continuous(breaks = sp$year) +
+  labs(title = "Figure B.4. The ranking of conditions barely moves across the period",
+       subtitle = "Spearman rank correlation of condition spending against the first year",
+       x = NULL, y = "rank correlation") +
+  theme_arc()
+```
+
+The rank correlation with the first year never falls below
+`r rb(min(sp$spearman_vs_first_year), 2)`. The conditions that dominate preventable spending in
+the last year are very largely the ones that dominated it in the first. Whatever changed over the
+period, it was not which conditions matter.

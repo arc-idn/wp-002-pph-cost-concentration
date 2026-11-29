@@ -1,0 +1,102 @@
+# I. Severity, as the payment system records it {#severity}
+
+Every INA-CBG group label ends in one of three words: RINGAN, SEDANG or BERAT, mild, moderate or
+severe. That word is the severity level the payment system itself assigns, and it is the only
+severity measure available in this data. It is read here because it separates two claims that
+otherwise look identical: that preventable admissions are expensive because they are severe, and
+that they are expensive because they are paid at a high rate.
+
+## I.1 The severity distribution and what it costs
+
+```{r tbl-i1}
+sv1 <- dp("i_severity")
+tbl(sv1[, .(Severity = severity, `Episodes, weighted` = ri(epi_w),
+            `Share of episodes` = pct(pct_epi), `Spending (Rp bn)` = rb(cost_b, 0),
+            `Share of spending` = pct(pct_cost), `Cost per episode (Rp m)` = rb(cost_per_epi, 2),
+            `Mean stay (days)` = rb(los_mean, 2), `Case fatality` = pct(cfr, 2))],
+    "Table I.1. Preventable admissions by the severity level recorded in the INA-CBG group. Not stated covers episodes whose group label carries no severity word.")
+addXL("I_severity", sv1)
+```
+
+```{r fig-i1}
+#| fig-width: 11
+#| fig-height: 6
+d <- melt(sv1[, .(severity, `Share of episodes` = pct_epi, `Share of spending` = pct_cost)],
+          id.vars = "severity")
+d[, severity := factor(severity, levels = c("Mild","Moderate","Severe","Not stated"))]
+ggplot(d, aes(severity, value, fill = variable)) +
+  geom_col(position = position_dodge(width = .78), width = .72) +
+  geom_text(aes(label = pct(value, 0)), position = position_dodge(width = .78),
+            vjust = -0.5, size = 3.2, colour = "#374151") +
+  scale_fill_manual(values = c(`Share of episodes` = BLUE, `Share of spending` = NAVY), name = NULL) +
+  scale_y_continuous(expand = expansion(mult = c(0, .14))) +
+  labs(title = "Figure I.1. Severe admissions are a small share of episodes and a large share of spending",
+       subtitle = paste0("Severe cases are ", pct(sv1[severity=="Severe", pct_epi], 1),
+                         " of episodes and ", pct(sv1[severity=="Severe", pct_cost], 1), " of spending"),
+       x = NULL, y = "per cent") +
+  theme_arc(legend = "top")
+```
+
+Severe episodes are `r pct(sv1[severity=="Severe", pct_epi], 1)` of preventable admissions and
+`r pct(sv1[severity=="Severe", pct_cost], 1)` of preventable spending, at
+`r rb(sv1[severity=="Severe", cost_per_epi]/sv1[severity=="Mild", cost_per_epi], 1)` times the cost
+of a mild one and with a case fatality
+`r rb(sv1[severity=="Severe", cfr]/sv1[severity=="Mild", cfr], 1)` times as high. The severity
+gradient is real and it is steep, which means the concentration measured in block C is not only a
+payment artefact: the expensive admissions are also the ones the system records as clinically
+severe and the ones patients are most likely to die in.
+
+## I.2 Severity within acute and chronic conditions
+
+```{r tbl-i2}
+sv2 <- dp("i_severity_type")
+tbl(sv2[, .(`ACSC type` = acsc_type, Severity = severity, `Episodes, weighted` = ri(epi_w),
+            `Spending (Rp bn)` = rb(cost_b, 0), `Cost per episode (Rp m)` = rb(cost_per_epi, 2),
+            `Case fatality` = pct(cfr, 2))],
+    "Table I.2. Severity inside each ACSC type. The question is whether chronic conditions cost more because they are more often severe, or at the same severity.")
+addXL("I_severity_type", sv2)
+```
+
+```{r fig-i2}
+#| fig-width: 11.5
+#| fig-height: 6
+d <- sv2[!is.na(cost_per_epi) & severity != "Not stated"]
+d[, severity := factor(severity, levels = c("Mild","Moderate","Severe"))]
+ggplot(d, aes(severity, cost_per_epi, fill = acsc_type)) +
+  geom_col(position = position_dodge(width = .8), width = .74) +
+  scale_fill_manual(values = TYPE_COLS, name = NULL) +
+  labs(title = "Figure I.2. Cost per admission by severity, within each condition type",
+       subtitle = "Bars dodged so that the severity gradient can be compared across types at the same level",
+       x = NULL, y = "Rp million per admission") +
+  theme_arc(legend = "top")
+```
+
+## I.3 Severity over time
+
+```{r tbl-i3}
+sv3 <- dp("i_severity_yr")
+w <- dcast(sv3, severity ~ yr, value.var = "pct_cost")
+num <- setdiff(names(w), "severity")
+w[, (num) := lapply(.SD, function(x) pct(x, 1)), .SDcols = num]
+setnames(w, "severity", "Severity")
+tbl(w, "Table I.3. Share of preventable spending by severity, per year. A rising severe share would mean admissions are arriving sicker.")
+addXL("I_severity_yr", sv3)
+```
+
+```{r fig-i3}
+#| fig-width: 11
+#| fig-height: 6
+ggplot(sv3[severity != "Not stated"], aes(yr, pct_cost, colour = severity)) +
+  geom_line(linewidth = 1) + geom_point(size = 1.9) +
+  scale_colour_manual(values = c(Mild = BLUE, Moderate = AMBER, Severe = RED), name = NULL) +
+  scale_x_continuous(breaks = sort(unique(sv3$yr))) +
+  labs(title = "Figure I.3. Share of preventable spending by recorded severity, over the period",
+       subtitle = "A shift toward severe would mean prevention is failing later rather than more often",
+       x = NULL, y = "share of spending, per cent") +
+  theme_arc(legend = "top")
+```
+
+Read alongside block B, this closes one loop. Growth is overwhelmingly volume, and the severity
+mix does not move sharply across the period. The system is not admitting the same number of
+progressively sicker patients; it is admitting progressively more patients at broadly the same
+severity mix.
