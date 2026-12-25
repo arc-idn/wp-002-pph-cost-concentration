@@ -14,6 +14,6 @@ Name to be credited as co-author of the next version (if it differs from your Gi
 
 ## Checklist
 
-- [ ] No microdata, no file derived from individual records, and no table with a cell under 10 people
+- [ ] No microdata and no file derived from individual records
 - [ ] No passwords, tokens, hostnames or personal paths
 - [ ] The text and code licences in `CONTRIBUTING.md` apply to this contribution

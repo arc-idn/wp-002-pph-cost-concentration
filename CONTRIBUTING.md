@@ -7,7 +7,7 @@ contributions take the place of peer review. The paper page is https://arcinstit
 
 - **Report an error or ask a question.** Open an issue and name the section, table or figure, what you found and,
   where possible, the evidence (a number from the paper, a line of code, a source). The issue templates guide you.
-- **Propose a change.** Open a pull request with the correction to the text (`paper/`) or to the code (`code/`).
+- **Propose a change.** Open a pull request with the correction to the text or to the code (both in `paper/`).
 - **Review on invitation.** ARC may invite a reviewer to join as a collaborator. A collaborator can push branches to
   this repository; every change still arrives through a pull request.
 
@@ -35,13 +35,12 @@ contains the contribution.
 The paper changes by versions. When the editors decide that the merged changes make a new version, they tag a release
 `vK` on this repository with the PDF of version K attached and the release notes as the change note. The ARC website
 then shows version K of the paper, with the authors of the pull requests merged since the previous release as
-co-authors. Version 1 is the release `v1`.
+co-authors.
 
 ## What may not enter the repository
 
-- **Data.** No microdata, no file derived from individual records, and no table with a cell under 10 people or a
-  cell that could be recovered by subtraction from other published numbers. A pull request that adds such a file is
-  closed and its branch deleted. If an analysis needs new data, describe it in an issue.
+- **Data.** No microdata and no file derived from individual records. A pull request that adds such a file is closed
+  and its branch deleted. If an analysis needs new data, describe it in an issue.
 - **Credentials.** No passwords, tokens, hostnames or personal paths. The code reads them from environment variables
   (`.env.example`); keep your own values in `.Renviron` or `.env`, which git ignores.
 

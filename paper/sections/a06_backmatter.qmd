@@ -1,0 +1,23 @@
+# Contributors {#sec-contributors .unnumbered}
+
+The paper lists ARC Research Center, Health Financing as the group author.
+
+# Declaration of interests {#sec-interests .unnumbered}
+
+The authors declare no competing interests.
+
+# Data sharing {#sec-data-sharing .unnumbered}
+
+The analysis code is openly available at https://github.com/arc-idn/wp-002-pph-cost-concentration (MIT licence for code, CC BY 4.0 for text). BPJS Kesehatan makes de-identified claims data available to approved researchers.
+
+# Acknowledgments {#sec-acknowledgments .unnumbered}
+
+The authors thank BPJS Kesehatan and the Indonesian Ministry of Health for making the JKN claims research sample accessible.
+
+# Ethical considerations {#sec-ethics .unnumbered}
+
+The study used de-identified administrative data from the BPJS Kesehatan research sample under an open data agreement. Individual patients could not be identified.
+
+# Role of the funding source {#sec-funding .unnumbered}
+
+This research received no specific funding.

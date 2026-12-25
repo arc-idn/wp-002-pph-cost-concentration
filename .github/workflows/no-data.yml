@@ -1,0 +1,29 @@
+# This repository holds text and code only. Every push and pull request fails when a file of another kind is added: the
+# claims of the BPJS Kesehatan Sample Data, and every file derived from them, stay outside.
+name: No data in the repository
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  no-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Allow only the kinds of files that text and code need
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, sys
+          files = subprocess.run(['git', 'ls-files', '-z'], capture_output=True, check=True).stdout.decode().split('\0')
+          allowed = re.compile(r'''(README\.md|CONTRIBUTING\.md|CITATION\.cff|LICENSE|LICENSE-text|\.gitignore|\.env\.example
+            |\.github/[\w./-]+\.(yml|md)
+            |paper/_quarto\.yml|paper/references\.bib
+            |paper/(sections/)?[\w.-]+\.(qmd|R)
+            |paper/R/[\w.-]+\.(R|css|csl)|paper/R/mobile_toc\.html
+            |paper/style/[\w.-]+\.(css|scss|csl|ts|py)|paper/style/(_?title-[\w-]+|mobile_toc)\.html
+            |paper/style/fonts/(OFL\.txt|OpenSans-\w+\.ttf))''', re.X)
+          bad = [f for f in files if f and not allowed.fullmatch(f)]
+          print('\n'.join(['These files may not enter the repository:'] + bad) if bad else f'{len(files) - 1} files, text and code only')
+          sys.exit(bool(bad))
+          PY

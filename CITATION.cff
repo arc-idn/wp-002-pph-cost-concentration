@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this paper, its code or its tables, please cite the working paper as below."
+message: "If you use this paper or its code, please cite the working paper as below."
 type: software
 title: "Concentration of preventable hospital cost in JKN, 2017 to 2024"
-version: "1"
-date-released: 2026-11-29
+version: "8"
+date-released: 2026-12-25
+doi: 10.68948/arc-idn.rp.4btx38
 url: "https://arcinstitute.or.id/working-papers/2/"
 repository-code: "https://github.com/arc-idn/wp-002-pph-cost-concentration"
 license:
@@ -11,13 +12,17 @@ license:
   - MIT
 authors:
   - name: "ARC Research Center, Health Financing"
-abstract: "Hospital admissions for conditions that primary care could in principle prevent or manage absorb a large share of inpatient spending in Indonesia’s national health insurance scheme, Jaminan Kesehatan Nasional (JKN). How to reduce preventable spending depends on where spending is concentrated. The analysis measured how much preventable spending falls on a small share of admissions and identified the leading conditions and sources of spending growth. The analysis also examined whether concentration lies between conditions or between places."
+abstract: "Background. Conditions primary care could in principle prevent or manage account for substantial inpatient spending in Indonesia’s national health insurance scheme, Jaminan Kesehatan Nasional (JKN). Reducing preventable spending depends on where spending is concentrated. Methods. We analysed BPJS Kesehatan’s one per cent household sample of JKN claims (2,590,751 members in 2024) from 2017 to 2024, weighted to all members. Indonesia’s 281-code list of potentially preventable hospitalisations (INA-PPH) defined the cohort by main diagnosis, with admission diagnosis for comparison. Cost was the verified amount paid. Descriptive methods included Lorenz curves, Gini coefficients, top shares, condition rankings, spending growth decomposition and Gini decomposition across 8 classifications. Group comparisons were standardised for age and sex. Findings. Overall, 42.0 million weighted preventable admissions cost Rp 199.4 trillion. In 2024, the preventable share of JKN inpatient spending was 48.2% by main diagnosis vs 32.9% by admission diagnosis because many admission codes recorded symptoms or observation. The cost Gini coefficient was 0.55 per patient vs 0.42 per admission. The costliest tenth of admissions accounted for 36.2% of preventable spending vs 12.8% for the costliest 1 per cent. Chronic conditions accounted for 64.3%, led by coronary heart disease (12.8%). From 2017 to 2024, more admissions accounted for 87% of spending growth vs 6% from higher cost per admission. Differences between disease groups accounted for 56% of the Gini coefficient vs 16% between provinces. Gini estimates were 0.25 to 0.55 across 14 specifications. Interpretation. Spending concentrates in costly admissions, led by chronic cardiovascular conditions. Concentration persists under most alternative definitions and both diagnosis fields. Screening by admission diagnosis, which often records symptoms in place of disease, would have missed 43% of the preventable spending counted by main diagnosis in 2024. Claims cannot establish whether primary care would have prevented any admission or estimate spending primary care investment could avert."
 keywords:
+  - "ambulatory care sensitive conditions"
+  - "potentially preventable hospitalisation"
+  - "health expenditure"
   - "cost concentration"
-  - "preventable hospitalisation"
-  - "catastrophic cost"
+  - "Gini coefficient"
+  - "national health insurance"
+  - "claims data"
+  - "Indonesia"
   - "JKN"
-  - "equity"
 preferred-citation:
   type: report
   title: "Concentration of preventable hospital cost in JKN, 2017 to 2024"
@@ -29,9 +34,10 @@ preferred-citation:
   number: "2"
   volume: 1
   issue: "1"
-  version: "1"
+  version: "8"
   year: 2026
-  month: 11
-  date-published: 2026-11-29
+  month: 12
+  date-published: 2026-12-25
+  doi: 10.68948/arc-idn.rp.4btx38
   url: "https://arcinstitute.or.id/working-papers/2/"
   license: CC-BY-4.0

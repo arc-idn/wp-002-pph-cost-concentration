@@ -1,0 +1,23 @@
+# Introduction {#sec-introduction .unnumbered}
+
+National health insurance schemes pay for hospital care that primary care could in principle have prevented. A New York City study used the concept of ambulatory care sensitive conditions (ACSCs) and found higher hospitalisation rates for ACSCs in low-income areas without timely outpatient care [@billings1993]. An admission for an ACSC is a potentially preventable hospitalisation (PPH). PPH rates are a widely used indicator of primary care performance. A systematic review found that most studies recorded lower PPH rates where access to primary care was greater [@rosano2013; @ansari2007].
+
+The PPH measure depends on the list of conditions. A study of hospital data in England identified `r Ni(EXT$purdy_n_acsc)` candidate conditions with many subcategories in the literature and showed that the definition changed the share of emergency admissions counted as preventable [@purdy2009]. Brazil drew up a national list to measure health system performance, illustrating how the definition can reflect the services in each health system [@alfradique2009]. Indonesia has little published evidence on preventable hospitalisation. A scoping review of primary care performance measurement found few indicators measured at the service delivery level [@solikha2025].
+
+Jaminan Kesehatan Nasional (JKN), the national health insurance scheme administered by BPJS Kesehatan, began in 2014 and rapidly became the world's largest single-payer scheme [@agustina2019]. JKN pays for a large volume of inpatient care each year. To reduce preventable spending, purchasers need to know where spending is concentrated. Spending spread evenly across many low-cost admissions calls for a different response from spending concentrated in a few very costly admissions. Likewise, concentration in a few conditions calls for a different response from concentration in a few provinces.
+
+Health expenditure is often concentrated. In the United States, a small proportion of the population has accounted for a large share of expenditure [@berk2001]. A systematic review of high-cost patients found that multiple chronic conditions largely explained service use [@wammes2018]. The concentration of spending on preventable admissions in JKN had yet to be measured.
+
+We measured the extent and sources of concentration in preventable inpatient spending in JKN claims from `r Y(1)` to `r Y(8)`. The analysis addressed nine research questions:
+
+1. How concentrated is preventable inpatient spending in JKN, and did concentration increase over time?
+2. What shares of preventable spending do the costliest 10, 5 and 1 per cent of admissions account for?
+3. Which conditions account for the most preventable spending, and which have catastrophic costs per admission despite few admissions?
+4. Is spending concentrated in chronic conditions amenable to primary care or in acute conditions?
+5. Where could prevention address the most spending, based on admission volume, cost per admission, severity and total spending?
+6. How much of spending growth came from more admissions vs higher payment per admission?
+7. How much concentration lies between conditions, between places or within each?
+8. How much does the main concentration estimate change under alternative specifications?
+9. Is concentration greater or smaller per patient vs per admission?
+
+The findings show where preventable inpatient spending is concentrated. The analysis is intended for JKN purchasers and programme managers who set primary care investment priorities, and for health financing researchers. Intervention effects and the amount of spending primary care could avert remain unestimated.

@@ -1,0 +1,1574 @@
+## Supplementary results {#sec-supp-results .unnumbered}
+
+The Results cite the accompanying tables below. Spending is the verified amount (FKL48) in Rp billion, weighted to national membership. Every table draws on the BPJS Kesehatan Sample Data.
+
+The tables below give the results in full, including concentration by year (@stab-gini-yr) and spending by age, sex, ward class, facility ownership and province (@stab-age-type, @stab-sex, @stab-kelas, @stab-own and @stab-prov-full).
+
+### Spending is large and concentrated, with little change in concentration over time {#sec-supp-q1 .unnumbered}
+
+Preventable inpatient spending reached Rp `r N(yv(ya,"cost_b",max(A$years))/1000,1)` trillion in `r Y(8)`, `r N(yv(ya,"cost_b",max(A$years))/yv(ya,"cost_b",min(A$years)),1)` times the Rp `r N(yv(ya,"cost_b",min(A$years))/1000,1)` trillion in `r Y(1)`. The Gini coefficient of cost per admission stayed between `r N(min(gyr$gini),2)` and `r N(max(gyr$gini),2)` throughout. Across the full period, the weighted total was `r N(hl$total_epi_w/1e6,1)` million preventable admissions, at an average cost of Rp `r N(hl$cost_per_epi_juta,2)` million per admission and a total cost of Rp `r N(hl$total_cost_t,1)` trillion (Figure [-@fig-growth]B and @stab-trend).
+
+
+::: {#stab-trend}
+
+```{r}
+# Report the annual series.
+addXL("01_annual_trend", ya)
+tbl(ya[, .(Year = yr, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1),
+           `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Rate per 100,000 members` = rb(rate100k, 0))])
+```
+
+Annual preventable spending, admissions and admission rate. Source: BPJS Kesehatan Sample Data, weighted to national membership.
+
+:::
+
+Admissions fell during the pandemic years and then rose faster than membership. Weighted admissions fell from `r Ni(yv(ya,"epi_w",2019))` in 2019 to `r Ni(yv(ya,"epi_w",2021))` in 2021 and reached `r Ni(yv(ya,"epi_w",2024))` in `r Y(8)`. The decline in 2020 and 2021 coincided with the COVID-19 pandemic. The data cannot establish what caused the decline (Figure [-@fig-growth]C). From `r Y(1)` to `r Y(8)`, weighted membership rose `r N(yv(A$denom,"wpop",2024)/yv(A$denom,"wpop",2017),2)`-fold and the admission rate rose `r N(yv(ya,"rate100k",2024)/yv(ya,"rate100k",2017),2)`-fold, from `r Ni(yv(ya,"rate100k",2017))` to `r Ni(yv(ya,"rate100k",2024))` per 100,000 members. Cost per admission rose more slowly, from Rp `r N(yv(ya,"cost_per_epi_juta",2017),2)` million to Rp `r N(yv(ya,"cost_per_epi_juta",2024),2)` million (Figure [-@fig-growth]D). From 2017 to 2021, hospital admissions grew about 15% less in the sample than in official statistics, so the observed increase is probably smaller than the actual increase [@arc2026pph].
+
+
+
+Preventable admissions accounted for more than two fifths of inpatient spending every year. The share of total inpatient spending was `r P(yv(sh,"cost_share",2017))` in `r Y(1)`, fell to `r P(min(sh$cost_share))` in `r sh$yr[which.min(sh$cost_share)]` and reached `r P(hl$cost_share_of_inpatient_latest)` in `r Y(8)`. Preventable admissions accounted for `r P(hl$epi_share_of_inpatient_latest)` of inpatient episodes in `r Y(8)`, so more than half of inpatient admissions were potentially preventable (@sfig-share-cost, @sfig-share-epi and @stab-share).
+
+::: {#sfig-share-cost}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the preventable share of inpatient spending.
+ggplot(sh, aes(yr, cost_share)) + geom_col(fill = NAVY, width = .68) +
+  geom_text(aes(label = pct(cost_share)), vjust = -0.4, size = 3, colour = "#374151") +
+  scale_x_continuous(breaks = sh$yr, labels = function(x) yrlab(x)) +
+  scale_y_continuous(expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = "Year (last two digits)", y = "Per cent of inpatient spending") + th(10, "none")
+```
+
+Annual share of all inpatient spending on potentially preventable admissions. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-share-epi}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the preventable share of inpatient episodes.
+ggplot(sh, aes(yr, epi_share)) + geom_line(colour = NAVY, linewidth = 1.1) + geom_point(colour = NAVY, size = 2.3) +
+  geom_text(aes(label = pct(epi_share)), vjust = -1, size = 3, colour = "#374151") +
+  scale_x_continuous(breaks = sh$yr, labels = function(x) yrlab(x)) +
+  scale_y_continuous(expand = expansion(mult = c(.02, .12))) + expand_limits(y = 0) +
+  labs(x = "Year (last two digits)", y = "Per cent of inpatient admissions") + th(10, "none")
+```
+
+Annual share of all inpatient admissions classed as potentially preventable. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+::: {#stab-share}
+
+```{r}
+# Report the preventable share by year.
+addXL("02_inpatient_share", sh)
+tbl(sh[, .(Year = yr, `Preventable spending (Rp billion)` = rb(pph_cost_b, 0), `All inpatient spending (Rp billion)` = rb(all_cost_b, 0),
+           `Share of spending` = pct(cost_share), `Share of admissions` = pct(epi_share))])
+```
+
+Shares of inpatient spending and admissions accounted for by preventable admissions. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+Counting by admission diagnosis gives a lower total in every year (@stab-fields-yr). @stab-entry lists the admission codes for patients whose main diagnosis was on the list and whose admission diagnosis was absent from the list.
+
+::: {#stab-entry}
+
+```{r}
+# Report the admission codes of claims that only the main diagnosis puts on the list, 2024 (aggregate table cross_adm of the engine).
+ICD <- c(R50 = "Fever of other and unknown origin", Z03 = "Medical observation for suspected diseases", R06 = "Abnormalities of breathing", R10 = "Abdominal and pelvic pain", Z09 = "Follow-up examination after treatment",
+         R11 = "Nausea and vomiting", R40 = "Somnolence, stupor and coma", Z00 = "General examination without complaint", G81 = "Hemiplegia", R07 = "Pain in throat and chest", D64 = "Other anaemias", Z04 = "Examination and observation for other reasons")
+x4 <- xa[yr == 2024][order(-cost_b)][, `:=`(sc = 100 * cost_b / sum(cost_b), sa = 100 * epi_w / sum(epi_w))]
+top <- x4[1:12]; stopifnot(all(top$adm_code %in% names(ICD)))
+KL <- c(symptom = "All symptoms and signs (R00 to R99)", contact = "All observation, check-ups and other contacts (Z00 to Z99)", disease = "All other diseases outside the list")
+ks <- x4[, .(epi_w = sum(epi_w), cost_b = sum(cost_b), sc = sum(sc), sa = sum(sa)), by = kind][match(names(KL), kind)]
+tbl(rbind(ks[, .(`Admission code` = KL[kind], `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Share of admissions` = pct(sa), `Share of spending` = pct(sc))],
+          top[, .(`Admission code` = paste0(adm_code, ", ", ICD[adm_code]), `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Share of admissions` = pct(sa), `Share of spending` = pct(sc))]))
+```
+
+Codes at admission of patients whose main diagnosis is on the list but whose admission diagnosis is not, 2024: all codes in three groups, then the twelve codes with the largest spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-fields-yr}
+
+```{r}
+# Report both diagnosis fields by year.
+fy <- merge(sh[, .(yr, a = pph_epi, b = pph_cost_b, c = epi_share, d = cost_share)], shb[, .(yr, e = pph_epi, f = pph_cost_b, g = epi_share, h = cost_share)], by = "yr")
+tbl(fy[, .(Year = yr, `Admissions, main diagnosis (million)` = rb(a / 1e6, 2), `Spending, main diagnosis (Rp trillion)` = rb(b / 1000, 1), `Share of spending, main diagnosis` = pct(d),
+           `Admissions, admission diagnosis (million)` = rb(e / 1e6, 2), `Spending, admission diagnosis (Rp trillion)` = rb(f / 1000, 1), `Share of spending, admission diagnosis` = pct(h))])
+```
+
+Preventable admissions and spending by main diagnosis and by admission diagnosis, by year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+Costs vary widely across admissions. The Gini coefficient of cost per admission was `r N(hl$gini,2)` over the full period, and the Lorenz curve lies well below the line of equal spending (Figure [-@fig-concentration]A). The coefficient was `r N(yv(gyr,"gini",2017),2)` in `r Y(1)`, peaked at `r N(max(gyr$gini),2)` in `r gyr$yr[which.max(gyr$gini)]` and was `r N(yv(gyr,"gini",2024),2)` in `r Y(8)` (Figure [-@fig-concentration]B). The Lorenz curves for 2017, 2021 and 2024 lie close together (@sfig-lorenz-yr). @stab-gini-yr gives the annual coefficients and top shares in full. Concentration did not increase steadily. The coefficient was highest in the year with the fewest admissions.
+
+
+
+::: {#sfig-lorenz-yr}
+
+```{r}
+#| fig-height: 5.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the Lorenz curves of three years.
+ly <- as.data.table(A$lorenz_yr); ly[, yr := factor(yr)]
+ggplot(ly, aes(pop, cost, colour = yr)) + geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = GREY) +
+  geom_line(linewidth = 1) + scale_colour_manual(values = c("2017" = BLUE, "2021" = GOLD, "2024" = NAVY), name = NULL) +
+  scale_x_continuous(labels = percent_format(accuracy = 1), expand = c(0, 0)) +
+  scale_y_continuous(labels = percent_format(accuracy = 1), expand = c(0, 0)) + coord_equal() +
+  labs(x = "Cumulative share of admissions", y = "Cumulative share of spending") + th(10, "top")
+```
+
+Lorenz curves of preventable spending for 2017, 2021 and 2024. Source: BPJS Kesehatan Sample Data, weighted, verified amount (FKL48).
+
+:::
+
+
+::: {#stab-gini-yr}
+
+```{r}
+# Report concentration by year: the Gini coefficient and the shares of the costliest admissions, each read on the Lorenz curve of the year.
+yc <- dp("t_year_conc"); stopifnot(all(abs(yc$gini - gyr$gini[match(yc$yr, gyr$yr)]) < 5e-4))
+addXL("19_gini_by_year", yc)
+tbl(yc[, .(Year = yr, Gini = rb(gini, 3), `Share held by top 10%` = pct(top10), `Share held by top 5%` = pct(top5), `Share held by top 1%` = pct(top1))])
+```
+
+Gini coefficient of cost per admission and spending shares of the costliest admissions, by year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+### The costliest tenth of admissions accounts for more than a third of spending {#sec-supp-q2 .unnumbered}
+
+The costliest tenth of preventable admissions accounted for `r P(co$top10)` of spending, the costliest 5 per cent for `r P(co$top5)` and the costliest 1 per cent for `r P(co$top1)`, vs `r P(co$bottom50)` for the cheapest half of admissions. Shares in `r Y(8)` were close to those for the full period, at `r P(cl$top10)` for the costliest tenth and `r P(cl$top1)` for the costliest 1 per cent (Figure [-@fig-concentration]C and @stab-conc).
+
+
+::: {#stab-conc}
+
+```{r}
+# Report the shares by cost percentile.
+tc <- data.table(Group = c("Top 1 per cent of admissions", "Top 5 per cent of admissions", "Top 10 per cent of admissions", "Top 20 per cent of admissions", "Bottom 50 per cent of admissions"),
+                 `Share 2017 to 2024` = pct(c(co$top1, co$top5, co$top10, co$top20, co$bottom50)),
+                 `Share 2024` = pct(c(cl$top1, cl$top5, cl$top10, cl$top20, cl$bottom50)))
+addXL("03_top_shares", tc); tbl(tc)
+```
+
+Share of preventable spending by admission cost percentile. Source: BPJS Kesehatan Sample Data, weighted, verified amount (FKL48).
+
+:::
+
+Admissions in the tenth cost decile averaged Rp `r N(ds$cost_per_epi_juta[10],1)` million vs Rp `r N(ds$cost_per_epi_juta[1],1)` million in the first decile, a ratio of `r N(ds$cost_per_epi_juta[10]/ds$cost_per_epi_juta[1],0)` to one. By definition, each decile has the same number of admissions (Figure [-@fig-concentration]D and @stab-decile).
+
+
+::: {#stab-decile}
+
+```{r}
+# Report the deciles.
+addXL("04_cost_deciles", ds)
+tbl(ds[, .(Decile = decile, `Share of admissions` = pct(epi_share), `Share of spending` = pct(cost_share),
+           `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Spending (Rp billion)` = rb(cost_b, 0))])
+```
+
+Spending and cost per admission by admission cost decile. Source: BPJS Kesehatan Sample Data, weighted, verified amount (FKL48).
+
+:::
+
+The share of spending on catastrophic admissions, defined as admissions costing more than Rp `r N(A$cost_p90/1e6,1)` million, varied by year. The share was `r P(yv(cat_p,"share_cost",2017))` in `r Y(1)`, reached `r P(max(cat_p$share_cost))` in `r cat_p$yr[which.max(cat_p$share_cost)]` and was `r P(yv(cat_p,"share_cost",2024))` in `r Y(8)`. Catastrophic admissions accounted for between `r P(min(cat_p$share_epi))` and `r P(max(cat_p$share_epi))` of admissions (@sfig-cat-profile and @stab-cat-profile). Coronary heart disease contributed Rp `r N(A$cat_cond$cost_b[1]/1000,1)` trillion and stroke Rp `r N(A$cat_cond$cost_b[2]/1000,1)` trillion to catastrophic spending, far more than any other condition (@stab-cat-cond).
+
+::: {#sfig-cat-profile}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the catastrophic share of spending by year.
+ggplot(cat_p, aes(yr)) + geom_col(aes(y = share_cost), fill = NAVY, width = .66) +
+  geom_text(aes(y = share_cost, label = pct(share_cost)), vjust = -0.4, size = 3, colour = "#374151") +
+  scale_x_continuous(breaks = A$years, labels = function(x) yrlab(x)) +
+  scale_y_continuous(expand = expansion(mult = c(0, .14))) + expand_limits(y = 0) +
+  labs(x = "Year (last two digits)", y = "Share of preventable spending") + th(10, "none")
+```
+
+Annual share of preventable spending on catastrophic admissions. A catastrophic admission costs more than the weighted 90th percentile of cost per admission. Source: BPJS Kesehatan Sample Data, weighted, verified amount (FKL48).
+
+:::
+
+::: {#stab-cat-profile}
+
+```{r}
+# Report the catastrophic admissions by year.
+addXL("25_catastrophic_profile", cat_p)
+tbl(cat_p[, .(Year = yr, `Share of admissions` = pct(share_epi), `Share of spending` = pct(share_cost), `Catastrophic admissions` = ri(n_cat))])
+```
+
+Annual shares of admissions and spending accounted for by catastrophic admissions. Source: BPJS Kesehatan Sample Data, weighted, verified amount (FKL48).
+
+:::
+
+::: {#stab-cat-cond}
+
+```{r}
+# Report the conditions in the catastrophic tail.
+cc <- as.data.table(A$cat_cond)
+addXL("09_catastrophic_conditions", cc)
+tbl(cc[, .(Condition = disease_name, Type = acsc_type, `Catastrophic spending (Rp billion)` = rb(cost_b, 0), `Admissions (weighted)` = ri(epi_w))])
+```
+
+Conditions with the most catastrophic preventable spending above the 90th cost percentile. Source: BPJS Kesehatan Sample Data, weighted, verified amount (FKL48).
+
+:::
+
+
+::: {#stab-decile-full}
+
+```{r}
+# Report the deciles in full.
+tbl(ds[, .(`Cost decile` = decile, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+           `Share of spending` = pct(cost_share, 2), `Share of admissions` = pct(epi_share, 2))])
+```
+
+The ten cost deciles underlying the Lorenz curve. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-catcond-full}
+
+```{r}
+# Report the conditions of the catastrophic tail.
+tbl(cc[order(-cost_b), .(Condition = disease_name, Type = acsc_type, `Spending (Rp billion)` = rb(cost_b, 2), `Admissions (weighted)` = ri(epi_w))])
+```
+
+Conditions among catastrophic admissions above the 90th cost percentile. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+### Coronary heart disease, stroke and diabetes lead spending, and few conditions have catastrophic costs per admission {#sec-supp-q3 .unnumbered}
+
+Coronary heart disease led preventable spending at `r P(cnd("cost_share",1))`, or Rp `r N(cnd("cost_b",1)/1000,1)` trillion, followed by stroke at `r P(cnd("cost_share",2))` and diabetes complications at `r P(cnd("cost_share",3))`. The five leading conditions accounted for `r P(cnd("cum_cost_share",5))` of spending and the twelve leading conditions for `r P(cnd("cum_cost_share",12))` (Figure [-@fig-conditions]A, @sfig-pareto-cum and @stab-pareto-cond). The three conditions ranked in the same order in `r Y(8)`, with coronary heart disease at `r P(c24$cost_share[1])`, stroke at `r P(c24$cost_share[2])` and diabetes complications at `r P(c24$cost_share[3])` (@sfig-cond-2024 and @stab-cond-2024).
+
+
+::: {#sfig-pareto-cum}
+
+```{r}
+#| fig-height: 5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the condition Pareto with the cumulative share.
+cd2 <- cd[1:20]; cd2[, rank := .I]
+ggplot(cd2, aes(rank)) + geom_col(aes(y = cost_share), fill = NAVY, width = .7) +
+  geom_line(aes(y = cum_cost_share), colour = RED, linewidth = 1) + geom_point(aes(y = cum_cost_share), colour = RED, size = 1.6) +
+  geom_hline(yintercept = 80, linetype = "dashed", colour = GREY) +
+  scale_x_continuous(breaks = 1:20) + scale_y_continuous(expand = expansion(mult = c(0, .05))) + expand_limits(y = 0) +
+  labs(x = "Condition rank", y = "Per cent of spending (bars: condition share; line: cumulative share)") + th(10, "none")
+```
+
+Conditions ranked by share of preventable spending (bars), with cumulative share (line). Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-pareto-cond}
+
+```{r}
+# Report the condition ranking.
+tcd <- cd[1:20, .(Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+                  `Share of spending` = pct(cost_share), `Cumulative share` = pct(cum_cost_share),
+                  `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1), `Case fatality (%)` = rb(cfr, 1))]
+addXL("05_condition_pareto", A$cond); tbl(tcd)
+```
+
+The 20 conditions with the largest preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+Rankings differ for individual ICD-10 codes and for conditions. `r A$icd_par$dx3[1]` (type 2 diabetes) ranked first at `r P(A$icd_par$cost_share[1])` of spending, followed by `r A$icd_par$dx3[2]` (pneumonia of unspecified organism) at `r P(A$icd_par$cost_share[2])` and `r A$icd_par$dx3[3]` (cerebral infarction) at `r P(A$icd_par$cost_share[3])` (@stab-pareto-icd). Coronary spending spans acute myocardial infarction (I21), chronic ischaemic heart disease (I25) and angina pectoris (I20). Coronary heart disease therefore ranks first among conditions, although none of the coronary codes ranks first individually.
+
+::: {#sfig-cond-2024}
+
+```{r}
+#| fig-height: 5.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the leading conditions of the last year.
+c12 <- c24[1:12]; c12[, dn := factor(disease_name, levels = rev(disease_name))]
+ggplot(c12, aes(dn, cost_b, fill = acsc_type)) + geom_col(width = .72) +
+  geom_text(aes(label = rb(cost_b, 0)), hjust = -0.12, size = 3, colour = "#374151") +
+  scale_fill_manual(values = TYPE_COLS, name = NULL) +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .16))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Spending in 2024, Rp billion") + th(10, "top")
+```
+
+The 12 conditions with the largest preventable spending in 2024, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-cond-2024}
+
+```{r}
+# Report the leading conditions of the last year.
+t24 <- c12[, .(Condition = disease_name, Type = acsc_type, `Spending 2024 (Rp billion)` = rb(cost_b, 0), `Share` = pct(cost_share),
+               `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1), `Case fatality (%)` = rb(cfr, 1))]
+addXL("07_conditions_2024", A$cond24); tbl(t24)
+```
+
+Preventable conditions with the largest spending in 2024. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+Spending by disease group shows a similar pattern. The hypertension and cardiovascular disease group accounted for `r P(bg$cost_share[1])` of spending, followed by respiratory conditions at `r P(bg$cost_share[2])` and gastrointestinal conditions at `r P(bg$cost_share[3])` (@sfig-group and @stab-group). Groups with many listed codes do not necessarily have high spending, so the spending ranking differs from the ranking by number of codes in @sfig-acsc-groups.
+
+::: {#sfig-group}
+
+```{r}
+#| fig-height: 6
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by disease group.
+bg14 <- bg[1:14]; bg14[, g := factor(disease_group, levels = rev(disease_group))]
+ggplot(bg14, aes(g, cost_b)) + geom_col(fill = NAVY, width = .74) +
+  geom_text(aes(label = rb(cost_b, 0)), hjust = -0.12, size = 3, colour = "#374151") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .16))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Spending, Rp billion") + th(10, "none")
+```
+
+The 14 disease groups with the largest preventable spending, in Rp billion, 2017 to 2024. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-group}
+
+```{r}
+# Report the disease groups.
+tg <- bg[1:18, .(`Disease group` = disease_group, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Share` = pct(cost_share),
+                 `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta, 1), `Case fatality, crude (%)` = rb(cfr, 1))]
+addXL("11_disease_groups", A$by_group); tbl(tg)
+```
+
+The 18 disease groups with the largest preventable spending. Cost per admission and case fatality are crude. @stab-o-group shows case fatality by disease group, standardised for age and sex. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+A different set of conditions had the highest cost per admission. Admissions for multiple valve diseases (I08) cost Rp `r N(hcd$cost_per_epi_juta[1],1)` million on average vs Rp `r N(hcd$cost_per_epi_juta[2],1)` million for respiratory failure (J96). Both codes contributed little to spending, with weighted volumes of `r Ni(hcd$epi_w[1])` and `r Ni(hcd$epi_w[2])` admissions, respectively. Among high-volume codes, costs per admission were Rp `r N(hc$cost_per_epi_juta[hc$dx3=="I25"],1)` million for I25 chronic ischaemic heart disease across `r Ni(hc$epi_w[hc$dx3=="I25"])` admissions, Rp `r N(hc$cost_per_epi_juta[hc$dx3=="I21"],1)` million for I21 myocardial infarction and Rp `r N(hc$cost_per_epi_juta[hc$dx3=="I61"],1)` million for I61 intracerebral haemorrhage (Figure [-@fig-conditions]B and @stab-hicost). Concentration reflects admission volume for gastroenteritis, at Rp `r N(cnd("cost_per_epi_juta",4),1)` million per admission, and high costs per admission for cardiovascular conditions.
+
+
+::: {#stab-hicost}
+
+```{r}
+# Report the highest-cost codes.
+thc <- hc18[, .(Code = dx3, Condition = disease_name, `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1),
+                `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1))]
+addXL("08_cost_per_admission", A$hicost); tbl(thc)
+```
+
+Preventable conditions with the highest cost per admission among codes with at least 30 sampled admissions. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+
+::: {#stab-pareto-icd}
+
+```{r}
+# Report the ICD-10 code ranking.
+ip <- as.data.table(A$icd_par)[1:25, .(dx3, `ICD-10 code` = dx3, Condition = disease_name, Type = acsc_type, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+        Share = pct(cost_share), `Cumulative share` = pct(cum_cost_share), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1))]
+ip[, dx3 := NULL]
+addXL("06_icd_pareto", A$icd_par); tbl(ip)
+```
+
+The 25 ICD-10 codes with the largest preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-cond-full}
+
+```{r}
+# Report every condition.
+tcf <- cd[order(-cost_b), .(Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Raw admissions` = ri(n_raw),
+                         `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Median stay (days)` = rb(los_med, 1), `Case fatality` = pct(cfr, 2),
+                         `Share of spending` = pct(cost_share, 2), `Cumulative share` = pct(cum_cost_share, 2), `Share of admissions` = pct(epi_share, 2))]
+vc <- setdiff(names(tcf), c("Condition", "Type"))
+tbl(tcf)
+```
+
+All conditions on the list, ordered by spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-icd-full}
+
+```{r}
+# Report every ICD-10 code.
+ipf <- as.data.table(A$icd_par)[order(-cost_b)]
+tif <- ipf[, .(`ICD-10` = dx3, Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1),
+            `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share, 2))]
+vc <- setdiff(names(tif), c("ICD-10", "Condition", "Type"))
+tbl(tif)
+```
+
+All three-character ICD-10 codes with spending, ranked by spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-group-full}
+
+```{r}
+# Report every disease group.
+tgf <- bg[order(-cost_b), .(`Disease group` = disease_group, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta, 2),
+                         `Deaths (weighted)` = ri(died), `Share of spending` = pct(cost_share, 2), `Case fatality, crude` = pct(cfr, 2))]
+tbl(tgf)
+```
+
+All disease groups, with crude cost per admission and case fatality; @stab-o-group gives the case fatality standardised for age and sex. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-hicost-full}
+
+```{r}
+# Report every code by cost per admission.
+hcf <- hc[order(-cost_per_epi_juta)]
+thf <- hcf[, .(`ICD-10` = dx3, Condition = disease_name, `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2), `Spending (Rp billion)` = rb(cost_b, 2),
+            `Admissions (weighted)` = ri(epi_w), `Admissions in the sample` = ri(n_raw))]
+vc <- setdiff(names(thf), c("ICD-10", "Condition"))
+tbl(thf)
+```
+
+Codes with at least 30 sampled admissions, ranked by cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+### Chronic conditions account for two thirds of spending, and spending on acute conditions grew faster {#sec-supp-q4 .unnumbered}
+
+Chronic conditions accounted for `r P(bty("cost_share","Chronic"))` of preventable spending and `r P(bty("epi_share","Chronic"))` of admissions, vs `r P(bty("cost_share","Acute"))` of spending and `r P(bty("epi_share","Acute"))` of admissions for acute conditions (Figure [-@fig-conditions]C and @stab-type). Standardised for age and sex, the cost per admission was Rp `r N(bty("cost_per_epi_juta","Chronic"),1)` million for chronic conditions vs Rp `r N(bty("cost_per_epi_juta","Acute"),1)` million for acute conditions, and in-hospital case fatality was `r P(bty("cfr","Chronic"))` vs `r P(bty("cfr","Acute"))`, respectively (@sfig-type-cpe and @sfig-type-cfr). Before standardisation, the gaps were wider, at Rp `r N(bty("cost_per_epi_juta_crude","Chronic"),1)` million vs Rp `r N(bty("cost_per_epi_juta_crude","Acute"),1)` million and `r P(bty("cfr_crude","Chronic"))` vs `r P(bty("cfr_crude","Acute"))`, because patients admitted for chronic conditions were older. Spending is concentrated mainly in chronic conditions, a target of continuing primary care management.
+
+
+::: {#stab-type}
+
+```{r}
+# Report spending by condition type.
+tt <- bt[, .(Type = acsc_type, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Share of spending` = pct(cost_share),
+             `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 1), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi_juta, 1),
+             `Case fatality, crude (%)` = rb(cfr_crude, 1), `Case fatality, standardised (%)` = adjf(cfr, 1))]
+addXL("10_condition_type", A$by_type); tbl(tt)
+```
+
+Preventable spending by condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+::: {#sfig-type-cpe}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw cost per admission by condition type.
+ggplot(bt[!is.na(cost_per_epi_juta)], aes(lab, cost_per_epi_juta, fill = acsc_type)) + geom_col(width = .62) +
+  geom_text(aes(label = rb(cost_per_epi_juta, 1)), vjust = -0.3, size = 3, colour = "#374151") +
+  scale_fill_manual(values = TYPE_COLS, guide = "none") + scale_y_continuous(expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = NULL, y = "Rp million per admission") + th(10, "none")
+```
+
+Cost per preventable admission by condition type, in Rp million, standardised for age and sex; the condition type Other has no standardised value and is not shown (crude values in @stab-type). Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-type-cfr}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw case fatality by condition type.
+ggplot(bt[!is.na(cfr)], aes(lab, cfr, fill = acsc_type)) + geom_col(width = .62) +
+  geom_text(aes(label = pct(cfr)), vjust = -0.3, size = 3, colour = "#374151") +
+  scale_fill_manual(values = TYPE_COLS, guide = "none") + scale_y_continuous(expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = NULL, y = "Case fatality (%)") + th(10, "none")
+```
+
+Case fatality in hospital among preventable admissions by condition type, in per cent, standardised for age and sex; the condition type Other has no standardised value and is not shown (crude values in @stab-type). Source: BPJS Kesehatan Sample Data.
+
+:::
+
+Chronic conditions accounted for most spending throughout, while spending on acute conditions grew faster. Spending on chronic conditions rose from Rp `r N(tv("Chronic",2017)/1000,1)` trillion in `r Y(1)` to Rp `r N(tv("Chronic",2024)/1000,1)` trillion in `r Y(8)` (`r N(tv("Chronic",2024)/tv("Chronic",2017),1)` times), vs an increase from Rp `r N(tv("Acute",2017)/1000,1)` trillion to Rp `r N(tv("Acute",2024)/1000,1)` trillion for acute conditions (`r N(tv("Acute",2024)/tv("Acute",2017),1)` times) (Figure [-@fig-conditions]D and @stab-type-yr). The share of spending on chronic conditions fell from `r P(t1y$pct_chronic_cost[1])` in `r Y(1)` to `r P(t1y$pct_chronic_cost[8])` in `r Y(8)`.
+
+
+
+::: {#stab-type-yr}
+
+```{r}
+# Report spending by type and year.
+tt2 <- dcast(typ, yr ~ acsc_type, value.var = "cost_b"); setnames(tt2, "yr", "Year")
+for (j in setdiff(names(tt2), "Year")) set(tt2, j = j, value = rb(tt2[[j]], 0))
+addXL("20_type_by_year", typ); tbl(tt2)
+```
+
+Annual preventable spending by condition type, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+### Volume, cost per admission, severity and length of stay identify prevention priorities {#sec-supp-q5 .unnumbered}
+
+The targeting map shows that coronary heart disease and stroke combine high admission volumes with high costs per admission. Coronary heart disease accounted for `r Ni(cnd("epi_w",1))` admissions at Rp `r N(cnd("cost_per_epi_juta",1),1)` million each and stroke for `r Ni(cnd("epi_w",2))` at Rp `r N(cnd("cost_per_epi_juta",2),1)` million each, vs `r Ni(cnd("epi_w",4))` at Rp `r N(cnd("cost_per_epi_juta",4),1)` million each for gastroenteritis (Figure [-@fig-priorities]A and @stab-quad). For high-volume conditions with a low cost per admission, prevention efforts would target many individually inexpensive admissions. Rare, costly conditions call for financial protection and timely referral. The map shows the distribution of admissions and spending. The map cannot rank prevention options by how much spending each might avert because the inpatient claims record neither earlier primary care nor intervention effects.
+
+
+::: {#stab-quad}
+
+```{r}
+# Report the coordinates of the targeting map.
+tq <- qd[1:20, .(Condition = disease_name, Type = acsc_type, `Admission volume` = ri(epi_w), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1),
+                 `Spending (Rp billion)` = rb(cost_b, 0), Share = pct(cost_share))]
+addXL("12_targeting_map", qd); tbl(tq)
+```
+
+Admission volume, cost per admission and spending for the 20 conditions with the largest spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+#### Severity recorded by the payment system {.unnumbered}
+
+Admissions classed as severe by the payment system made up a small share of admissions and a large share of spending. The final word in each INA-CBG label gives the assigned severity when a severity word is present. The severity words are RINGAN for mild, SEDANG for moderate and BERAT for severe. Severe admissions accounted for `r P(sevv("pct_epi","Severe"))` of preventable admissions and `r P(sevv("pct_cost","Severe"))` of spending. Standardised for age and sex, the cost per admission was `r N(sevv("cost_per_epi","Severe")/sevv("cost_per_epi","Mild"),1)` times as high and case fatality was `r N(sevv("cfr","Severe")/sevv("cfr","Mild"),1)` times as high for severe vs mild admissions (Figure [-@fig-priorities]B and @stab-i1). Group labels without a severity word, listed as not stated, accounted for `r P(sevv("pct_epi","Not stated"))` of admissions. The differences in length of stay and case fatality by recorded severity suggest that the label reflects more than payment. Recorded severity remains a payment label and does not provide an independent clinical measurement.
+
+
+::: {#stab-i1}
+
+```{r}
+# Report the severity distribution.
+addXL("I_severity", sv1)
+tbl(sv1[, .(Severity = severity, `Admissions (weighted)` = ri(epi_w), `Share of admissions` = pct(pct_epi), `Spending (Rp billion)` = rb(cost_b, 0),
+            `Share of spending` = pct(pct_cost), `Cost per admission, crude (Rp million)` = rb(cost_per_epi_crude, 2), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi, 2),
+            `Mean stay, crude (days)` = rb(los_mean_crude, 2), `Mean stay, standardised (days)` = adjf(los_mean, 2),
+            `Case fatality, crude` = pct(cfr_crude, 2), `Case fatality, standardised` = adjp(cfr, 2))])
+```
+
+Preventable admissions by severity recorded in the INA-CBG group. The Not stated category covers admissions with no severity term in the group label. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+Cost per admission varies by severity within both acute and chronic conditions. Standardised for age and sex, the cost per severe admission was Rp `r N(sevt[acsc_type=="Chronic" & severity=="Severe", cost_per_epi],1)` million for chronic vs Rp `r N(sevt[acsc_type=="Acute" & severity=="Severe", cost_per_epi],1)` million for acute conditions, and the cost per mild admission was Rp `r N(sevt[acsc_type=="Chronic" & severity=="Mild", cost_per_epi],1)` million for chronic vs Rp `r N(sevt[acsc_type=="Acute" & severity=="Mild", cost_per_epi],1)` million for acute conditions (Figure [-@fig-priorities]C and @stab-i2). Chronic admissions cost more at every recorded severity level, so the larger share of severe cases accounts for only part of the higher cost.
+
+
+::: {#stab-i2}
+
+```{r}
+# Report severity within condition type.
+addXL("I_severity_type", sv2)
+ti2 <- sv2[, .(`Condition type` = acsc_type, Severity = severity, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+            `Cost per admission, crude (Rp million)` = rb(cost_per_epi_crude, 2), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi, 2, cost_per_epi_crude),
+            `Case fatality, crude` = pct(cfr_crude, 2), `Case fatality, standardised` = adjp(cfr, 2, cfr_crude))]
+cf <- c("Case fatality, crude", "Case fatality, standardised")
+tbl(ti2)
+```
+
+Severity within each condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+The severity mix changed little over the period. The share of spending on severe admissions ranged from `r P(min(sevshare$pct_cost))` to `r P(max(sevshare$pct_cost))` and was highest in `r sevshare$yr[which.max(sevshare$pct_cost)]` (@sfig-i3 and @stab-i3). The number of admissions increased while the severity mix stayed broadly similar. The stable mix is consistent with the finding that growth came from admission volume.
+
+::: {#sfig-i3}
+
+```{r}
+#| fig-height: 5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw severity shares over time.
+sv3 <- sevy
+ggplot(sv3[severity != "Not stated"], aes(yr, pct_cost, colour = severity)) + geom_line(linewidth = 1) + geom_point(size = 1.9) +
+  scale_colour_manual(values = c(Mild = TINT, Moderate = NAVY, Severe = PURPLE), name = NULL) +
+  scale_x_continuous(breaks = sort(unique(sv3$yr)), labels = function(x) yrlab(x)) +
+  labs(x = "Year (last two digits)", y = "Share of spending, per cent") + th(10, "top")
+```
+
+Annual shares of preventable spending by recorded severity. The figure excludes admissions whose labels contain no severity word. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-i3}
+
+```{r}
+# Report severity shares by year.
+w <- dcast(sv3, severity ~ yr, value.var = "pct_cost"); nm <- setdiff(names(w), "severity")
+w[, (nm) := lapply(.SD, function(x) pct(x, 1)), .SDcols = nm]; setnames(w, "severity", "Severity")
+addXL("I_severity_yr", sv3); tbl(w)
+```
+
+Annual shares of preventable spending by recorded severity. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+#### Length of stay and cost per bed-day {.unnumbered}
+
+The median stay was `r N(DN$median_los,0)` days. Cost per admission was lowest for stays of 2 to 3 days, at Rp `r N(lcost[los_band=="2 to 3", cost_per_epi],1)` million, vs Rp `r N(lcost[los_band=="1 day", cost_per_epi],1)` million for stays of one day or 4 to 7 days. Longer stays cost more, up to Rp `r N(lcost[los_band=="over 30", cost_per_epi],1)` million for stays over 30 days. Cost per bed-day fell from Rp `r N(lcost[los_band=="1 day", cost_per_bedday_juta],1)` million for one-day stays to Rp `r N(lcost[los_band=="4 to 7", cost_per_bedday_juta],1)` million for stays of 4 to 7 days and stayed near that level for longer stays (Figure [-@fig-priorities]D and @stab-j6). More bed-days account for the high cost of the longest stays. Stays of 2 to 3 days accounted for `r P(lcost[los_band=="2 to 3", pct_epi])` of admissions and `r P(lcost[los_band=="2 to 3", pct_cost])` of spending. The national cost per bed-day was Rp `r N(DN2$cost_per_bedday_overall,2)` million. Disease groups rank differently by bed-days used than by admissions (@sfig-j4 and @stab-j4). Within each condition type, cost per bed-day was highest in class I wards and lowest in class III wards (Figure [-@fig-priorities]E and @stab-j5). The same pattern appears in acute and chronic conditions, making ward class relevant to purchasing for both. The tables show the full distribution of stays and report length of stay by condition type and disease group (@stab-l-dist, @stab-l-type and @stab-l-group).
+
+
+::: {#stab-j6}
+
+```{r}
+# Report cost by length of stay.
+addXL("J_los_cost", lc)
+tbl(lc[, .(`Length of stay` = los_band, `Admissions (weighted)` = ri(epi_w), `Share of admissions` = pct(pct_epi), `Spending (Rp billion)` = rb(cost_b, 0),
+           `Share of spending` = pct(pct_cost), `Cost per admission (Rp million)` = rb(cost_per_epi, 2), `Cost per bed-day (Rp million)` = rb(cost_per_bedday_juta, 3),
+           `Case fatality` = pct(cfr, 2))])
+```
+
+Preventable admissions grouped by length of stay. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-j4}
+
+```{r}
+#| fig-height: 6
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw length of stay against cost per bed-day.
+bd <- dp("b_bedday")
+ggplot(bd[!is.na(cost_per_bedday_juta)], aes(los_mean, cost_per_bedday_juta, size = cost_b)) + geom_point(colour = NAVY, alpha = .75) +
+  ggrepel::geom_text_repel(aes(label = disease_group), size = 2.8, colour = "#374151", max.overlaps = Inf, seed = 4, force = 5, box.padding = .4, max.time = 3) +
+  scale_size_continuous(range = c(2, 11), guide = "none") + geom_hline(yintercept = DN2$cost_per_bedday_overall, colour = RED, linetype = "22") +
+  labs(x = "Mean length of stay, days", y = "Rp million per bed-day") + th(10, "none")
+```
+
+Mean length of stay and cost per bed-day by disease group. Point size shows total spending and the dashed line marks national cost per bed-day in Rp million. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-j4}
+
+```{r}
+# Report spending per bed-day by disease group.
+addXL("J_bedday", bd)
+tbl(bd[, .(`Disease group` = disease_group, `Bed-days (weighted)` = ri(beddays_w), `Spending (Rp billion)` = rb(cost_b, 0),
+           `Cost per bed-day (Rp million)` = rb(cost_per_bedday_juta, 3), `Mean stay (days)` = rb(los_mean, 2))])
+```
+
+Spending per weighted bed-day by disease group. A group with a high cost per admission but low cost per bed-day is costly because stays are long. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+
+::: {#stab-j5}
+
+```{r}
+# Report cost per bed-day by type and ward class.
+addXL("J_bedday_type", bdt)
+tbl(bdt[, .(`Condition type` = acsc_type, `Ward class` = kelas_lab, `Bed-days (weighted)` = ri(beddays_w), `Spending (Rp billion)` = rb(cost_b, 0),
+            `Cost per bed-day, crude (Rp million)` = rb(cost_per_bedday_juta_crude, 3), `Cost per bed-day, standardised (Rp million)` = adjf(cost_per_bedday_juta, 3, cost_per_bedday_juta_crude),
+            `Mean stay, crude (days)` = rb(los_mean_crude, 2), `Mean stay, standardised (days)` = adjf(los_mean, 2, los_mean_crude))])
+```
+
+Cost per bed-day by condition type and ward class. Standardised cost per bed-day equals standardised cost per admission divided by standardised length of stay. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+#### In-hospital case fatality {.unnumbered}
+
+In-hospital case fatality was `r P(DN$cfr_overall)` across preventable admissions and was much higher among the costliest admissions. Case fatality was `r P(ocat$cfr[ocat$catastrophic=="Above the 90th cost percentile"])` for admissions above the 90th cost percentile vs `r P(ocat$cfr[ocat$catastrophic=="Below"])` for the remaining admissions, with median stays of `r N(ocat$median_los[ocat$catastrophic=="Above the 90th cost percentile"],0)` vs `r N(ocat$median_los[ocat$catastrophic=="Below"],0)` days, respectively (@stab-o-cat). The costliest admissions had the highest chance of death, so cost per admission partly reflects severity and cannot measure waste. Most in-hospital deaths occurred below the 90th percentile because admissions below the threshold were far more numerous. Deaths above the threshold accounted for `r P(100*ocat$episodes[2]*ocat$cfr[2]/sum(ocat$episodes*ocat$cfr))` of all in-hospital deaths. The Appendix gives case fatality by condition type and disease group (@stab-o-type, @stab-o-group and @sfig-o-group).
+
+::: {#stab-o-cat}
+
+```{r}
+# Report outcome above and below the catastrophic threshold.
+tbl(ocat[, .(Group = catastrophic, Admissions = ri(episodes), `Case fatality` = pct(cfr), `Median stay (days)` = rb(median_los, 1))])
+```
+
+Case fatality and length of stay above and below the 90th cost percentile. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+
+::: {#stab-l-dist}
+
+```{r}
+# Report the distribution of stay.
+ld <- dp("l_dist")
+tbl(ld[, .(`Length of stay, days` = los_band, Admissions = ri(episodes), `Spending (Rp billion)` = rb(cost_b, 0))])
+```
+
+Preventable admissions and spending by length of stay. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-l-type}
+
+```{r}
+# Report stay by condition type.
+lt <- dp("l_by_type")
+lt[, mean_los_adj := ADJ$type$los_adj[match(acsc_type, ADJ$type$acsc_type)]]
+# the stay table of the engine leaves out a few dozen weighted admissions of the admission table (36 acute, 56 chronic), so
+# its crude means agree with the standardisation's crude means to the third decimal, not exactly
+stopifnot(isTRUE(all.equal(lt$mean_los, ADJ$type$los_crude[match(lt$acsc_type, ADJ$type$acsc_type)], tolerance = 1e-3)))
+tbl(lt[, .(Type = acsc_type, Admissions = ri(episodes), `Median days` = rb(median_los, 1), `Mean days, crude` = rb(mean_los, 2),
+           `Mean days, standardised` = adjf(mean_los_adj, 2), `Cost per day (Rp million)` = rb(cost_per_day, 3))])
+```
+
+Length of stay and cost per day by condition type; median days and cost per day are crude. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+::: {#stab-l-group}
+
+```{r}
+# Report stay by disease group.
+lg <- dp("l_by_group")
+tbl(lg[1:16, .(`Disease group` = disease_group, Admissions = ri(episodes), `Median days` = rb(median_los, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+Length of stay by disease group. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-o-type}
+
+```{r}
+# Report outcome by condition type.
+ot <- dp("o_by_type"); ia <- match(ot$acsc_type, ADJ$type$acsc_type)
+tot <- ot[, .(Type = acsc_type, Admissions = ri(episodes), Deaths = ri(deaths), `Case fatality, crude` = pct(cfr), `Case fatality, standardised` = adjp(ADJ$type$cfr_adj[ia]),
+              `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta, 2), `Cost per admission, standardised (Rp million)` = adjf(ADJ$type$cost_adj[ia], 2))]
+tbl(tot)
+```
+
+In-hospital deaths and case fatality by condition type. Source: BPJS Kesehatan Sample Data. `r ADJ_NOTE`
+
+:::
+
+::: {#stab-o-group}
+
+```{r}
+# Report outcome by disease group.
+og <- dp("o_by_group"); stopifnot(all(og$disease_group %in% ADJ$group$disease_group))
+og[, cfr_adj := ADJ$group$cfr_adj[match(disease_group, ADJ$group$disease_group)]]
+og16 <- og[1:16][order(is.na(cfr_adj), -cfr_adj)]                 # the same 16 groups, ranked by the standardised case fatality
+tog <- og16[, .(`Disease group` = disease_group, Admissions = ri(episodes), `Case fatality, crude` = pct(cfr), `Case fatality, standardised` = adjp(cfr_adj))]
+tbl(tog)
+```
+
+The 16 disease groups with the highest crude case fatality, ranked by the standardised value. Source: BPJS Kesehatan Sample Data. `r ADJ_NOTE`
+
+:::
+
+::: {#sfig-o-group}
+
+```{r}
+#| fig-height: 5.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw case fatality by disease group, for the groups with a standardised value.
+ggplot(og16[!is.na(cfr_adj)], aes(reorder(disease_group, cfr_adj), cfr_adj)) + geom_col(fill = NAVY, width = .68) + coord_flip() +
+  labs(x = NULL, y = "Per cent of admissions") + th(10, "none")
+```
+
+Case fatality in hospital by disease group, in per cent of admissions, standardised for age and sex. The figure includes disease groups from @stab-o-group with a standardised value. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+::: {#stab-inacbg-full}
+
+```{r}
+# Report every INA-CBG group in the summary.
+bi <- as.data.table(A$by_inacbg)[order(-cost_b)]
+tbl(bi[, .(`INA-CBG group` = inacbg, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2))])
+```
+
+The INA-CBG groups with the largest preventable spending. Group labels also supply the severity levels used in the Results. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-quad-full}
+
+```{r}
+# Report the coordinates for every condition.
+qdf <- as.data.table(A$quad)[order(-cost_b)]
+tqf <- qdf[, .(Condition = disease_name, Type = acsc_type, `Admissions (weighted)` = ri(epi_w), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+            `Spending (Rp billion)` = rb(cost_b, 2), `Share of spending` = pct(cost_share, 2))]
+vc <- setdiff(names(tqf), c("Condition", "Type"))
+tbl(tqf)
+```
+
+Targeting map coordinates for all conditions, given as volume and cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+### Nearly all growth came from more admissions, with little from higher cost per admission {#sec-supp-q6 .unnumbered}
+
+Of the Rp `r N(ss$value[3]/1000,1)` trillion increase in preventable spending from `r Y(1)` to `r Y(8)`, `r P(DN2$growth_pct_from_volume,0)` came from the number of admissions, `r P(DN2$growth_pct_from_price,0)` from cost per admission and `r P(ss$pct_of_change[6],0)` from the interaction between volume and cost per admission (Figure [-@fig-growth]A and @stab-b1). Admission volume contributed about `r N(DN2$growth_pct_from_volume/DN2$growth_pct_from_price,0)` times as much to spending growth as cost per admission. Cost per admission combines tariffs and case mix, so the share attributable to cost per admission cannot by itself measure the effect of a tariff change. The decomposition shows that admission volume contributed more than cost per admission. Admissions increased for conditions that ambulatory care is expected to prevent.
+
+
+::: {#stab-b1}
+
+```{r}
+# Report the shift-share decomposition.
+addXL("B_shift_share", ss)
+tbl(ss[, .(Component = sub("Attributable to episode volume", "More admissions", sub("Attributable to cost per episode", "Higher cost per admission", sub(", Rp billion", "", component))), `Rp billion` = rb(value, 0), `Share of the change` = ifelse(is.na(pct_of_change), "", pct(pct_of_change)))])
+```
+
+Change in preventable spending from the first to the last year, split into contributions from more admissions and higher cost per admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+Admission volume also accounted for most growth in the large disease groups. Cost per admission accounted for at most `r P(max(dp("d_group_decomp")$pct_from_price[1:8]),0)` of the change in each of the eight largest groups. In the hypertension and cardiovascular disease group, admission volume accounted for Rp `r N(dp("d_group_decomp")$volume_b[1]/1000,1)` trillion of the Rp `r N(dp("d_group_decomp")$change_b[1]/1000,1)` trillion change (Figure [-@fig-growth]E, @stab-b2, @sfig-b3 and @stab-b3). In small groups with little spending, the shares attributable to cost per admission were larger and more variable and contributed little to the total.
+
+
+::: {#stab-b2}
+
+```{r}
+# Report the decomposition by disease group.
+addXL("B_group_decomposition", gdd)
+tbl(gdd[, .(`Disease group` = disease_group, `Change (Rp billion)` = rb(change_b, 0), `From volume (Rp billion)` = rb(volume_b, 0),
+            `From unit cost (Rp billion)` = rb(price_b, 0), `Interaction (Rp billion)` = rb(inter_b, 0),
+            `Unit-cost share of the change` = ifelse(is.na(pct_from_price), "", pct(pct_from_price)))])
+```
+
+Decomposition of preventable spending growth within each disease group. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#sfig-b3}
+
+```{r}
+#| fig-height: 5.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the trajectories of the largest groups.
+gy <- dp("d_group_yr"); top8 <- gdd[1:8, disease_group]
+ggplot(gy[disease_group %in% top8], aes(yr, cost_b, colour = str_trunc(disease_group, 40))) + geom_line(linewidth = .95) + geom_point(size = 1.6) +
+  scale_colour_manual(values = COLS9, name = NULL) + scale_x_continuous(breaks = sort(unique(gy$yr)), labels = function(x) yrlab(x)) +
+  labs(x = "Year (last two digits)", y = "Rp billion") + th(9, "bottom") + guides(colour = guide_legend(nrow = 4))
+```
+
+Annual preventable spending for the eight largest disease groups, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+The ranking of conditions by spending changed little over time. Rank correlation with the first year was at least `r N(min(rsp$spearman_vs_first_year),2)` in every later year, and coronary heart disease ranked first in the years shown (@stab-b4, @sfig-b4 and @stab-b4b). Largely the same conditions accounted for the most preventable spending in the first and last years.
+
+::: {#sfig-b4}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the rank stability.
+ggplot(rsp, aes(year, spearman_vs_first_year)) + geom_line(colour = NAVY, linewidth = 1) + geom_point(colour = NAVY, size = 2.2) +
+  scale_y_continuous(limits = c(0, 1)) + scale_x_continuous(breaks = rsp$year) + labs(x = "Year", y = "Rank correlation with 2017") + th(10, "none")
+```
+
+Spearman rank correlation with the first year's condition spending ranks, by year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-b4}
+
+```{r}
+# Report the ranks by year.
+rs <- dp("d_rank_stability"); setnames(rs, sub("^X", "", names(rs))); setnames(rs, "disease_name", "Condition")
+tbl(rs)
+```
+
+Annual spending ranks for the fifteen leading conditions in the latest year. The figure shows rank correlation with the first year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+The composition of the cohort changed little over the period. Mean age was `r N(t1y$age_mean[1],1)` years in `r Y(1)`, peaked at `r N(max(t1y$age_mean),1)` years and was `r N(t1y$age_mean[8],1)` years in `r Y(8)`. Mean length of stay fell from `r N(t1y$los_mean[1],1)` to `r N(t1y$los_mean[8],1)` days. Case fatality fell from `r P(t1y$cfr[1])` to `r P(t1y$cfr[8])`, and the share of admissions among females rose from `r P(t1y$pct_female[1])` to `r P(t1y$pct_female[8])` (@sfig-t1-yr and @stab-t1-yr). The absence of a visible change in cohort composition large enough to explain spending growth supports the role of admission volume.
+
+::: {#sfig-t1-yr}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the composition measures by year.
+d <- melt(t1y[, .(yr, `Mean age, years` = age_mean, `Mean stay, days` = los_mean, `Case fatality, %` = cfr, `Chronic share, %` = pct_chronic_cost)], id.vars = "yr")
+ggplot(d, aes(yr, value, colour = variable)) + geom_line(linewidth = 1) + geom_point(size = 1.8) + facet_wrap(~variable, scales = "free_y", nrow = 1) +
+  scale_colour_manual(values = rep(NAVY, 4), guide = "none") + scale_x_continuous(breaks = c(2017, 2020, 2024), labels = function(x) yrlab(x)) +
+  labs(x = "Year (last two digits)", y = NULL) + th(9, "none")
+```
+
+Annual composition of the preventable cohort, covering mean age, mean stay, case fatality and chronic share of spending. Each panel uses its own scale. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-t1-yr}
+
+```{r}
+# Report the composition by year.
+addXL("T1_by_year", t1y)
+tbl(t1y[, .(Year = yr, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission (Rp million)` = rb(cost_per_epi, 2),
+            `Mean stay (days)` = rb(los_mean, 2), `Case fatality` = pct(cfr, 2), `Chronic share of spending` = pct(pct_chronic_cost),
+            Female = pct(pct_female), `Mean age` = rb(age_mean, 1))])
+```
+
+Composition of the preventable cohort by year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+
+::: {#stab-b3}
+
+```{r}
+# Report the group trajectories as a table.
+gyw <- dcast(gy[disease_group %in% top8], disease_group ~ yr, value.var = "cost_b"); nmw <- setdiff(names(gyw), "disease_group")
+gyw[, (nmw) := lapply(.SD, function(x) rb(x, 0)), .SDcols = nmw]; setnames(gyw, "disease_group", "Disease group")
+addXL("B_group_by_year", gy); tbl(gyw)
+```
+
+Annual preventable spending for the eight largest disease groups, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-b4b}
+
+```{r}
+# Report the rank correlation by year.
+tbl(rsp[, .(Year = year, `Conditions in both years` = n_conditions, `Rank correlation with the first year` = rb(spearman_vs_first_year, 3))])
+```
+
+Spearman rank correlation with the first year's condition spending ranks, by year. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+### Spending concentration varies more by clinical group than by province {#sec-supp-q7 .unnumbered}
+
+Differences between disease groups accounted for `r P(gd("Disease group"),0)` of the Gini coefficient vs `r P(gd("Province"),0)` for differences between provinces, so the concentration of spending reflects clinical mix more closely than geography (@stab-d1 and Figure [-@fig-sources]A). The comparison is descriptive. Adding categories mechanically increases the share attributed to differences between categories. Facility ownership had two categories and accounted for `r P(gd("Facility ownership"),0)`, while age group accounted for `r P(gd("Age group"),0)`. Condition type accounted for `r P(gd("Condition type"),0)`, ward class for `r P(gd("Ward class"),0)`, membership segment for `r P(gd("Membership segment"),0)` and island group for `r P(gd("Island group"),0)`. The fairest comparison is between `r Ni(gdc$k[gdc$stratifier=="Disease group"])` disease groups and `r Ni(gdc$k[gdc$stratifier=="Province"])` province strata, covering `r Ni(nrow(as.data.table(A$by_prov)))` named provinces and one stratum without a recorded province. Disease groups account for `r N(gd("Disease group")/gd("Province"),1)` times the share attributed to province strata, even though the province classification has more categories.
+
+::: {#stab-d1}
+
+```{r}
+# Report the Gini decomposition.
+addXL("D_gini_decomposition", gdc)
+tbl(gdc[, .(Classification = stratifier, Groups = k, `Total Gini` = rb(gini_total, 3), `Between groups` = rb(between, 3), `Within groups` = rb(within, 3),
+            Overlap = rb(residual, 3), `Between share of total` = pct(pct_between))])
+```
+
+Decomposition of the Gini coefficient across eight classifications. The between component is the inequality that would remain if costs were equal within each group. The overlap is the inequality that neither component captures because the groups' cost distributions cross. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+
+Cost per admission varies by severity, ward class, disease group and the other classifications even before considering the costliest admissions (@sfig-t1-gap and @stab-t1).
+
+::: {#sfig-t1-gap}
+
+```{r}
+#| fig-height: 8
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw cost per admission across all classifications.
+t1 <- dp("t1_characteristics")
+d <- copy(t1)[!is.na(cost_per_epi)]; d[, lab := paste0(variable, ": ", level)]
+ggplot(d, aes(reorder(lab, cost_per_epi), cost_per_epi, fill = variable)) + geom_col(width = .72) + coord_flip() +
+  scale_fill_manual(values = rep(NAVY, uniqueN(d$variable)), guide = "none") +
+  geom_hline(yintercept = hl$cost_per_epi_juta, colour = RED, linetype = "22") +
+  labs(x = NULL, y = "Rp million per admission") + th(9, "none")
+```
+
+Cost per preventable admission across all classifications, in Rp million, crude, as in @stab-t1 (Table 1 gives the standardised values). The dashed line marks the national figure. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+#### Membership, age, sex and ward class {.unnumbered}
+
+```{r}
+# The text below names the segment with the highest standardised and the highest crude cost per admission; stop if that changes.
+stopifnot(identical(seg[order(-cost_per_epi_juta), seg_lab][1:2], c("Non-worker", "PPU, salaried")), seg[which.max(cost_per_epi_juta_crude), seg_lab] == "Non-worker",
+          identical(kit[abs(composition_juta) > abs(rate_juta), grp], "Bali and Nusa Tenggara"), kit[grp == "Bali and Nusa Tenggara", composition_juta * rate_juta > 0], kit[grp == "Kalimantan", composition_juta * rate_juta < 0])
+```
+
+Spending varied by membership segment, ward class, age and sex. Subsidised Penerima Bantuan Iuran (PBI) members accounted for `r P(bpb$cost_b[bpb$pbi=="PBI"]/sum(bpb$cost_b)*100)` of spending. The cost per admission, standardised for age and sex, was Rp `r N(bpb$cost_per_epi_juta[bpb$pbi=="PBI"],1)` million for PBI members vs Rp `r N(bpb$cost_per_epi_juta[bpb$pbi=="Non-PBI"],1)` million for non-PBI members, with Gini coefficients of `r N(bpb$gini[bpb$pbi=="PBI"],2)` vs `r N(bpb$gini[bpb$pbi=="Non-PBI"],2)`, respectively (@sfig-seg, @sfig-pbi and @stab-seg). Non-workers, the oldest membership segment, had the highest cost per admission at Rp `r N(seg$cost_per_epi_juta_crude[seg$seg_lab=="Non-worker"],1)` million before standardisation and Rp `r N(seg$cost_per_epi_juta[seg$seg_lab=="Non-worker"],1)` million after standardisation. Salaried workers followed at a standardised Rp `r N(seg$cost_per_epi_juta[seg$seg_lab=="PPU, salaried"],1)` million. Class III wards accounted for `r P(kel$cost_share[kel$kelas_lab=="Class III"])` of spending at a standardised cost of Rp `r N(kel$cost_per_epi_juta[kel$kelas_lab=="Class III"],1)` million per admission vs `r P(kel$cost_share[kel$kelas_lab=="Class I"])` at Rp `r N(kel$cost_per_epi_juta[kel$kelas_lab=="Class I"],1)` million for class I wards (@sfig-kelas). Ward class is a proxy for entitlement and cannot measure clinical need. People aged 45 to 59 accounted for the largest share of spending, at `r P(bage$cost_share[bage$agegrp=="45-59"])`. Case fatality rose from `r P(bage$cfr[1],1)` at the youngest ages to `r P(bage$cfr[nrow(bage)],1)` at 70 years and over (@sfig-age, @stab-age and @sfig-age-type). The Appendix gives the full tables (@stab-sex, @stab-kelas, @stab-own and @stab-age-type). Men accounted for `r P(bsx$cost_share[bsx$sex_lab=="Male"])` of spending, and the cost per admission, standardised for age, was Rp `r N(bsx$cost_per_epi_juta[bsx$sex_lab=="Male"],1)` million for men vs Rp `r N(bsx$cost_per_epi_juta[bsx$sex_lab=="Female"],1)` million for women (@sfig-sex).
+
+::: {#sfig-seg}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by membership segment.
+seg2 <- copy(seg); seg2[, seg_lab := factor(seg_lab, levels = seg_lab[order(cost_b)])]
+ggplot(seg2, aes(seg_lab, cost_b, fill = seg_lab)) + geom_col(width = .66) +
+  geom_text(aes(label = rb(cost_b, 0)), hjust = -0.12, size = 3, colour = "#374151") +
+  scale_fill_manual(values = rep(NAVY, nrow(seg2)), guide = "none") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .16))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Spending, Rp billion") + th(10, "none")
+```
+
+Preventable spending by membership segment, in Rp billion. PBI denotes members whose contributions are subsidised. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-seg}
+
+```{r}
+# Report spending by membership segment.
+addXL("13_segments", A$by_seg)
+tbl(seg[, .(Segment = seg_lab, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), Share = pct(cost_share),
+             `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 1), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi_juta, 1))])
+```
+
+Preventable spending by membership segment. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+::: {#sfig-pbi}
+
+```{r}
+#| fig-height: 4
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw cost per admission and Gini by subsidy status.
+p1 <- ggplot(bpb, aes(pbi, cost_per_epi_juta, fill = pbi)) + geom_col(width = .5) + geom_text(aes(label = rb(cost_per_epi_juta, 1)), vjust = -0.3, size = 3) +
+  scale_fill_manual(values = c("PBI" = BLUE, "Non-PBI" = NAVY), guide = "none") + scale_y_continuous(expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = NULL, y = "Cost per admission, Rp million") + th(10, "none")
+p2 <- ggplot(bpb, aes(pbi, gini, fill = pbi)) + geom_col(width = .5) + geom_text(aes(label = rb(gini, 2)), vjust = -0.3, size = 3) +
+  scale_fill_manual(values = c("PBI" = BLUE, "Non-PBI" = NAVY), guide = "none") + scale_y_continuous(expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = NULL, y = "Gini coefficient of admission cost") + th(10, "none")
+p1 | p2
+```
+
+Cost per admission, standardised for age and sex, and Gini coefficient of admission cost (crude) for subsidised (PBI) vs non-subsidised members; the crude cost per admission is in @stab-t1. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-kelas}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by ward class.
+kel2 <- copy(kel); kel2[, kelas_lab := factor(kelas_lab, levels = c("Class I", "Class II", "Class III", "Not recorded"))]
+ggplot(kel2[!is.na(kelas_lab)], aes(kelas_lab, cost_b, fill = kelas_lab)) + geom_col(width = .6) +
+  geom_text(aes(label = rb(cost_b, 0)), vjust = -0.3, size = 3, colour = "#374151") +
+  scale_fill_manual(values = rep(NAVY, 4), guide = "none") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = NULL, y = "Spending, Rp billion") + th(10, "none")
+```
+
+Preventable spending by ward class, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-age}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by age group.
+ba <- copy(bage); ba[, agegrp := factor(agegrp, levels = agegrp)]
+ggplot(ba, aes(agegrp, cost_b)) + geom_col(fill = NAVY, width = .72) + geom_text(aes(label = rb(cost_b, 0)), vjust = -0.3, size = 3, colour = "#374151") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = "Age group", y = "Spending, Rp billion") + th(10, "none")
+```
+
+Preventable spending by age group, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-age}
+
+```{r}
+# Report spending by age group.
+addXL("14_age", A$by_age)
+tbl(bage[, .(`Age group` = agegrp, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), Share = pct(cost_share),
+             `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1), `Case fatality (%)` = rb(cfr, 1))])
+```
+
+Preventable spending by age group. Shares use total preventable spending, including spending on admissions without a recorded age. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-sex}
+
+```{r}
+#| fig-height: 4
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by sex.
+ggplot(bsx, aes(sex_lab, cost_b, fill = sex_lab)) + geom_col(width = .5) + geom_text(aes(label = rb(cost_b, 0)), vjust = -0.3, size = 3, colour = "#374151") +
+  scale_fill_manual(values = c("Male" = NAVY, "Female" = NAVY), guide = "none") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .12))) + expand_limits(y = 0) +
+  labs(x = NULL, y = "Spending, Rp billion") + th(10, "none")
+```
+
+Preventable spending by sex, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-age-type}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by age group and condition type as a heat map.
+at <- as.data.table(A$age_type); at[, agegrp := factor(agegrp, levels = levels(ba$agegrp))]
+ggplot(at, aes(agegrp, acsc_type, fill = cost_b)) + geom_tile(colour = "white") +
+  geom_text(aes(label = rb(cost_b, 0), colour = cost_b > max(cost_b) * .45), size = 3) + scale_colour_manual(values = c("TRUE" = "white", "FALSE" = "black"), guide = "none") +
+  scale_fill_gradientn(colours = arc_palette("HFN-C-05", "seq"), labels = label_comma(), name = "Rp billion") +
+  labs(x = "Age group", y = NULL) + th(10, "right") + theme(legend.direction = "vertical")
+```
+
+Preventable spending by age group and condition type, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+#### Geography {.unnumbered}
+
+Provinces differ far more in preventable admission rates than in cost per admission. Java accounted for `r P(isl$cost_share[isl$island=="Java"])` of spending. The cost per admission, standardised for age and sex, was Rp `r N(isl$cost_per_epi_juta[isl$island=="Java"],1)` million in Java and ranged from Rp `r N(min(isl$cost_per_epi_juta),1)` million to Rp `r N(max(isl$cost_per_epi_juta),1)` million across island groups (@sfig-island, @sfig-island-cpe and @stab-island). Across provinces, the standardised admission rate for the eight years together ranged from `r Ni(min(bpv$rate100k))` to `r Ni(max(bpv$rate100k))` per 100,000 members, a ratio of `r N(max(bpv$rate100k)/min(bpv$rate100k),1)`, vs Rp `r N(min(bpv$cost_per_epi_juta),1)` million to Rp `r N(max(bpv$cost_per_epi_juta),1)` million for cost per admission, a ratio of `r N(max(bpv$cost_per_epi_juta)/min(bpv$cost_per_epi_juta),1)`. The coefficient of variation across provinces was `r N(cvv(bpv$rate100k),2)` for the admission rate vs `r N(cvv(bpv$cost_per_epi_juta),2)` for cost per admission (@sfig-prov-rate, @sfig-r6 and @stab-prov). Admission volume also varies more than cost per admission over time and across strata. @stab-prov-full lists all provinces, and @stab-inacbg lists the leading INA-CBG groups. Government facilities accounted for `r P(bo$cost_share[bo$own=="Government"])` of preventable spending vs `r P(bo$cost_share[bo$own=="Private"])` for private facilities (@sfig-own).
+
+::: {#sfig-island}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by island group.
+isl2 <- copy(isl); isl2[, island := factor(island, levels = island[order(cost_b)])]
+ggplot(isl2, aes(island, cost_b, fill = island)) + geom_col(width = .66) + geom_text(aes(label = rb(cost_b, 0)), hjust = -0.12, size = 3, colour = "#374151") +
+  scale_fill_manual(values = rep(NAVY, nrow(isl2)), guide = "none") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .16))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Spending, Rp billion") + th(10, "none")
+```
+
+Preventable spending by island group, in Rp billion, 2017 to 2024. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-island}
+
+```{r}
+# Report spending by island group.
+addXL("15_islands", A$by_island)
+tbl(isl[order(-cost_b), .(Island = as.character(island), Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), Share = pct(cost_share),
+                          `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 1), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi_juta, 1))])
+```
+
+Preventable spending by island group. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+::: {#sfig-island-cpe}
+
+```{r}
+#| fig-height: 4.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw cost per admission by island group.
+isl3 <- copy(isl); isl3[, island := factor(island, levels = island[order(cost_per_epi_juta)])]
+ggplot(isl3, aes(island, cost_per_epi_juta, fill = island)) + geom_col(width = .62) +
+  geom_text(aes(label = rb(cost_per_epi_juta, 1)), hjust = -0.15, size = 3, colour = "#374151") +
+  scale_fill_manual(values = rep(NAVY, nrow(isl3)), guide = "none") +
+  scale_y_continuous(expand = expansion(mult = c(0, .16))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Rp million per admission") + th(10, "none")
+```
+
+Cost per preventable admission by island group, in Rp million, standardised for age and sex (crude values in @stab-island). Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#sfig-prov-rate}
+
+```{r}
+#| fig-height: 6.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw provincial admission rates.
+bp25 <- bpv[order(-rate100k)][1:25]; bp25[, prov_nm := factor(prov_nm, levels = rev(prov_nm))]
+ggplot(bp25, aes(prov_nm, rate100k, fill = island)) + geom_col(width = .76) + geom_errorbar(aes(ymin = rate_lo, ymax = rate_hi), width = .3, colour = "#374151") +
+  geom_text(aes(y = rate_hi, label = rb(rate100k, 0)), hjust = -0.15, size = 3, colour = "#374151") +
+  scale_fill_manual(values = rep(NAVY, 6), guide = "none") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .14))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Preventable admissions 2017 to 2024 per 100,000 members") + th(10, "top")
+```
+
+The 25 provinces with the highest preventable admission rates, standardised for age and sex, with 95% intervals. Rates count admissions from 2017 to 2024 per 100,000 members in 2024; the crude rates are in @stab-prov-full. Source: BPJS Kesehatan Sample Data, weighted.
+
+:::
+
+::: {#sfig-own}
+
+```{r}
+#| fig-height: 3.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw spending by facility ownership.
+bo2 <- copy(bo); bo2[, own := factor(own, levels = own[order(cost_b)])]
+ggplot(bo2, aes(own, cost_b, fill = own)) + geom_col(width = .5) +
+  geom_text(aes(label = paste0(rb(cost_b, 0), " (", pct(cost_share), ")")), hjust = -0.1, size = 3, colour = "#374151") +
+  scale_fill_manual(values = c("Government" = NAVY, "Private" = NAVY), guide = "none") +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, .30))) + expand_limits(y = 0) + coord_flip() +
+  labs(x = NULL, y = "Spending, Rp billion") + th(10, "none")
+```
+
+Preventable spending by facility ownership, in Rp billion, with the share of spending in brackets. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+Spending is concentrated within each province. The Gini coefficient of cost per admission ranged from `r N(min(named$gini),2)` to `r N(max(named$gini),2)` among the named provinces. The national coefficient was `r N(hl$gini,2)`, and the coefficients for the closest half of provinces were within `r N(median(abs(named$gini-hl$gini)),2)` of the national figure (@stab-r5 and @sfig-r5). Differences between provinces explain only `r P(gd("Province"),0)` of total inequality and cannot account for the concentration within provinces. The national medians for the standardised admission rate and cost per admission classify provinces into four groups with different policy implications (@stab-r6 and @sfig-r6). Standardisation changes the classification of `r Ni(sum(rpq$quadrant != rpq$quadrant_crude))` provinces.
+
+::: {#sfig-r5}
+
+```{r}
+#| fig-height: 8
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the concentration inside each province.
+ggplot(rpc[!is.na(gini) & prov_nm != "Not recorded"], aes(reorder(prov_nm, gini), gini, fill = island)) + geom_col(width = .72) + coord_flip() +
+  scale_fill_manual(values = rep(NAVY, 9), guide = "none") + geom_hline(yintercept = hl$gini, colour = RED, linetype = "22") +
+  labs(x = NULL, y = "Gini coefficient inside the province") + th(9, "top")
+```
+
+Gini coefficient of cost per admission within each province. The dashed line marks the national figure. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#sfig-r6}
+
+```{r}
+#| fig-height: 6.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw provinces by rate and unit cost.
+q <- rpq; d <- q[!is.na(rate100k) & !is.na(cost_per_epi)]     # standardised rate and unit cost (R/02c_adjust.R)
+ggplot(d, aes(rate100k, cost_per_epi, size = cost_b, colour = quadrant)) +
+  geom_vline(xintercept = median(d$rate100k), colour = "grey60", linetype = "22") + geom_hline(yintercept = median(d$cost_per_epi), colour = "grey60", linetype = "22") +
+  geom_point(alpha = .8) + ggrepel::geom_text_repel(aes(label = prov_nm), size = 3, colour = "#374151", max.overlaps = 24, seed = 2, show.legend = FALSE) +
+  scale_size_continuous(range = c(2, 12), guide = "none") + scale_colour_manual(values = c(NAVY, BLUE, AMBER, GREY), name = NULL) +
+  labs(x = "Preventable admissions 2017 to 2024 per 100,000 members", y = "Rp million per admission") + th(10, "top") + guides(colour = guide_legend(nrow = 2))
+```
+
+Provinces by preventable admission rate (2017 to 2024 together) and cost per admission, both standardised for age and sex. Dashed lines mark the medians and point size shows total preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+Differences in cost within age bands account for most of the gap between each island group's cost per admission and the national cost. In `r Ni(sum(abs(kit$rate_juta)>abs(kit$composition_juta), na.rm=TRUE))` of the `r Ni(sum(!is.na(kit$rate_juta)))` island groups with estimates, the within-age term was larger in absolute value than the age-composition term (@sfig-r7 and @stab-r7). Bali and Nusa Tenggara was the exception, with an age-composition term of Rp `r N(kit$composition_juta[kit$grp=="Bali and Nusa Tenggara"],2)` million vs Rp `r N(kit$rate_juta[kit$grp=="Bali and Nusa Tenggara"],2)` million for the within-age term. In Kalimantan, the terms had opposite signs and the total gap was close to zero. Sulawesi and the group of Maluku and Papua spent Rp `r N(-kit$total_gap_juta[kit$grp=="Sulawesi"],2)` million and Rp `r N(-kit$total_gap_juta[kit$grp=="Maluku and Papua"],2)` million less per admission than the national figure, respectively, and age composition explained `r P(kit$pct_from_composition[kit$grp=="Sulawesi"],0)` and `r P(kit$pct_from_composition[kit$grp=="Maluku and Papua"],0)` of the respective gaps. The within-age difference shows that admissions for people of the same age cost less in Sulawesi and in Maluku and Papua. The decomposition cannot distinguish unobserved differences in treatment from unobserved differences in residual case mix and tariffs. The Appendix gives the same decomposition by membership segment and condition type (@stab-r7b).
+
+::: {#sfig-r7}
+
+```{r}
+#| fig-height: 5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the Kitagawa decomposition by island group.
+ki <- kit
+d <- melt(ki[, .(grp, `Age composition` = composition_juta, `Cost within age bands` = rate_juta)], id.vars = "grp")
+d[, grp := factor(grp, levels = ki[order(total_gap_juta), grp])]
+ggplot(d, aes(grp, value, fill = variable)) + geom_col(position = position_dodge(width = .8), width = .74) + coord_flip() +
+  scale_fill_manual(values = c(`Age composition` = AMBER, `Cost within age bands` = NAVY), name = NULL) + geom_hline(yintercept = 0, colour = "black") +
+  labs(x = NULL, y = "Rp million per admission, difference from the national figure") + th(10, "top")
+```
+
+Gap in cost per admission between each island group and the national figure, in Rp million, split into age composition and cost within age bands. The components appear side by side because they have opposite signs in Kalimantan. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-r7}
+
+```{r}
+# Report the island decomposition.
+addXL("R_kitagawa_island", ki)
+tbl(ki[, .(`Island group` = grp, `Gap from the national figure (Rp million)` = rb(total_gap_juta, 3), `From age composition (Rp million)` = rb(composition_juta, 3),
+           `From cost within age bands (Rp million)` = rb(rate_juta, 3), `Age composition share` = ifelse(is.na(pct_from_composition), "", pct(pct_from_composition, 0)))])
+```
+
+Gap in cost per preventable admission between each island group and the national figure, split into contributions from age mix and cost within age bands. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-r6}
+
+```{r}
+# Report the province quadrants.
+addXL("R_province_quadrant", q)
+tbl(q[, .(Province = prov_nm, `Island group` = island, `Admissions per 100,000, standardised` = ri(rate100k), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi, 2, rate100k),
+          `Spending (Rp billion)` = rb(cost_b, 0), Quadrant = fifelse(quadrant == "Not recorded", "", quadrant), `Quadrant, crude` = fifelse(quadrant_crude == "Not recorded", "", quadrant_crude))])
+```
+
+Provinces classified by the national medians of the age-sex standardised admission rate (2017 to 2024 together) and cost per admission; the last column gives the group of the crude values. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+
+::: {#stab-inacbg}
+
+```{r}
+# Report the leading INA-CBG groups.
+bcb <- as.data.table(A$by_inacbg)[1:20, .(`INA-CBG group (FKL19A)` = str_trunc(inacbg, 52), Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+        `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 1))]
+addXL("17_inacbg", A$by_inacbg); tbl(bcb)
+```
+
+INA-CBG groups with the largest preventable spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-prov}
+
+```{r}
+# Report the leading provinces.
+tpv <- as.data.table(A$by_prov)[order(-cost_b)][1:20, .(Province = prov_nm, Island = island, Admissions = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+        `Rate per 100,000, standardised` = rb(rate100k, 0), `Cost per admission, standardised (Rp million)` = rb(cost_per_epi_juta, 1), `Case fatality, standardised (%)` = rb(cfr, 1))]
+addXL("16_provinces", A$by_prov); tbl(tpv)
+```
+
+The 20 provinces with the largest preventable spending. Rate, cost per admission and case fatality are standardised for age and sex; the crude values are in @stab-prov-full. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-r5}
+
+```{r}
+# Report the concentration inside each province. The 48 sampled admissions without a recorded province are too few for a measure of concentration.
+addXL("R_province_concentration", rpc); norec <- rpc$prov_nm == "Not recorded"
+tr5 <- rpc[, .(Province = prov_nm, `Island group` = island, `Spending (Rp billion)` = rb(cost_b, 0), `Gini inside the province` = fifelse(norec, ADJ_NA, rb(gini, 3)), `Top 10% share` = fifelse(norec, ADJ_NA, pct(top10)),
+            `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi, 2), `Admissions per 100,000, standardised` = ri(rate100k), `Spending per 100,000 (Rp million)` = rb(cost_per_100k_juta, 0),
+            `Chronic share of spending` = pct(pct_chronic), `Case fatality, standardised` = adjp(cfr, 2))]
+tbl(tr5)
+```
+
+Concentration within each province, alongside admission rate and cost per admission. Cost, the rate for 2017 to 2024 combined, and case fatality are standardised for age and sex (crude values in @stab-prov-full). Other columns are crude. n/a: too few sampled admissions. Source: BPJS Kesehatan Sample Data, weighted.
+
+:::
+
+::: {#stab-r7b}
+
+```{r}
+# Report the Kitagawa decomposition for segment and type.
+ks <- rbind(dp("a_kitagawa_segment"), dp("a_kitagawa_type"))
+addXL("R_kitagawa_other", ks)
+tbl(ks[, .(Classification = stratifier, Group = grp, `Gap (Rp million)` = rb(total_gap_juta, 3), `From age composition (Rp million)` = rb(composition_juta, 3),
+           `From cost within age bands (Rp million)` = rb(rate_juta, 3), `Age composition share` = ifelse(is.na(pct_from_composition), "", pct(pct_from_composition, 0)))])
+```
+
+Decomposition of the gap in cost per admission by membership segment and condition type. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-t1}
+
+```{r}
+# Report the cohort across all classifications.
+addXL("T1_characteristics", t1)
+tt1 <- t1[, .(Characteristic = variable, Level = level, `Admissions (weighted)` = ri(epi_w), `Share of admissions` = pct(pct_epi), `Spending (Rp billion)` = rb(cost_b, 0),
+           `Share of spending` = pct(pct_cost), `Cost per admission, crude (Rp million)` = rb(cost_per_epi, 2), `Mean stay, crude (days)` = rb(los_mean, 1), `Case fatality, crude` = pct(cfr, 2))]
+setnames(tt1, "Case fatality, crude", "Case fatality")
+setnames(tt1, "Case fatality", "Case fatality, crude"); tbl(tt1)
+```
+
+The cohort across all classifications, with crude values; Table 1 gives the age-sex standardised cost per admission, stay and case fatality. Shares use national weighted totals. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-age-type}
+
+```{r}
+# Report spending by age group and type.
+ta <- dcast(at, agegrp ~ acsc_type, value.var = "cost_b"); setnames(ta, "agegrp", "Age group")
+for (j in setdiff(names(ta), "Age group")) set(ta, j = j, value = rb(ta[[j]], 0))
+addXL("21_age_by_type", at); tbl(ta)
+```
+
+Preventable spending by age group and condition type, in Rp billion. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-sex}
+
+```{r}
+# Report spending by sex.
+tbl(bsx[, .(Sex = sex_lab, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 2),
+            `Cost per admission, standardised for age (Rp million)` = adjf(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share))])
+```
+
+Preventable spending by sex. Cost per admission is directly standardised for age (10-year age bands) to the weighted age structure of all patients with a preventable admission. Source: BPJS Kesehatan Sample Data, verified amount (FKL48).
+
+:::
+
+::: {#stab-kelas}
+
+```{r}
+# Report spending by ward class.
+tbl(kel[, .(`Ward class` = kelas_lab, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 2),
+            `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi_juta, 2))])
+```
+
+Preventable spending by ward class. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+::: {#stab-own}
+
+```{r}
+# Report spending by facility ownership.
+tbl(bo[, .(Ownership = own, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0), `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 2),
+           `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi_juta, 2), `Share of spending` = pct(cost_share))])
+```
+
+Preventable spending by facility ownership. Source: BPJS Kesehatan Sample Data, verified amount (FKL48). `r ADJ_NOTE`
+
+:::
+
+::: {#stab-prov-full}
+
+```{r}
+# Report every province.
+bp <- as.data.table(A$by_prov)[order(-cost_b)]
+tpf <- bp[, .(Province = fifelse(is.na(prov_nm), "Not recorded", prov_nm), Island = island, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 0),
+           `Cost per admission, crude (Rp million)` = rb(cost_per_epi_juta_crude, 2), `Cost per admission, standardised (Rp million)` = adjf(cost_per_epi_juta, 2, cost_per_epi_juta_crude),
+           `Rate per 100,000, crude` = ri(rate100k_crude), `Rate per 100,000, standardised` = ri(rate100k), `95% interval` = fifelse(is.na(rate_lo), NA_character_, paste0(ri(rate_lo), " to ", ri(rate_hi))),
+           `Case fatality, crude` = pct(cfr_crude, 2), `Case fatality, standardised` = adjp(cfr, 2, cfr_crude))]
+tbl(tpf)
+```
+
+Every province ranked by preventable spending. Rates count admissions from 2017 to 2024 per 100,000 members in 2024 and carry 95% intervals. See Methods for the standardisation by age and sex. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-age-full}
+
+```{r}
+# Report every age group.
+tbl(bage[, .(`Age group` = agegrp, `Admissions (weighted)` = ri(epi_w), `Spending (Rp billion)` = rb(cost_b, 1), `Cost per admission (Rp million)` = rb(cost_per_epi_juta, 2),
+             `Deaths (weighted)` = ri(died), `Share of spending` = pct(cost_share, 2), `Case fatality` = pct(cfr, 2))])
+```
+
+All age groups. Shares use total preventable spending, including spending on admissions without a recorded age. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+### Concentration changes little unless the definition changes the tail, the unit of analysis or the condition type {#sec-supp-q8 .unnumbered}
+
+Across `r Ni(nrow(sv))` specifications, the Gini coefficient ranged from `r N(DN2$sens_gini_min,2)` to `r N(DN2$sens_gini_max,2)`, and `r Ni(n_within)` of the `r Ni(nrow(ok_sv))` variants stayed within `r Dd("thr_gini")` of the published coefficient of `r N(sv$gini[1],3)` (@stab-e1 and Figure [-@fig-sources]B). Three variants changed the coefficient by more than `r Dd("thr_gini")`. Excluding the costliest decile lowered the Gini coefficient to `r N(sv$gini[grepl("catastrophic", sv$specification)],3)`, a fall of `r N(100*(sv$gini[1]-sv$gini[grepl("catastrophic", sv$specification)])/sv$gini[1],0)` per cent. The fall follows directly from removing the costliest decile, where spending is concentrated. The size of the fall shows how much the published coefficient depends on the costliest decile. Measuring spending per patient raised the coefficient to `r N(sv$gini[grepl("Per person", sv$specification)],3)`, as detailed under the last research question. Restricting the cohort to acute conditions lowered the coefficient to `r N(sv$gini[grepl("Acute", sv$specification)],3)` because costs are less concentrated among acute admissions than among chronic admissions (@stab-e2).
+
+::: {#stab-e1}
+
+```{r}
+# Report the fourteen specifications.
+addXL("E_sensitivity", sv)
+tbl(sv[, .(Specification = specification, Gini = rb(gini, 3), `Top 10% share` = pct(top10), `Top 1% share` = pct(top1),
+           `Change in Gini` = rb(gini_delta, 3), `Change in top 10% share` = rb(top10_delta, 1))])
+```
+
+Concentration under the published specification and each variant. Each variant changes one decision. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+
+::: {#stab-e2}
+
+```{r}
+# Report the six largest movements.
+e2 <- sv[order(-abs(gini_delta))][1:6]
+why <- c("Excluding the catastrophic tail above the 90th percentile" = "Arithmetic and not fragility: the tail is where the concentration lies.",
+         "Per person rather than per admission" = "A result in its own right, taken up in the last section of the Results.",
+         "Acute conditions only" = "Acute admissions are less concentrated than chronic ones.",
+         "Private facilities only" = "Private facilities show a flatter cost distribution than government facilities.",
+         "Cost top-coded at the 99th percentile" = "Top-coding at the 99th percentile removes the extreme values on which the Gini coefficient is built.",
+         "Excluding admissions that ended in death" = "Deaths are costly, and removing deaths removes part of the tail.")
+stopifnot(all(e2$specification %in% names(why)))                  # each sentence belongs to its specification, whatever the order of the rows
+tbl(e2[, .(Specification = specification, Gini = rb(gini, 3), `Change in Gini` = rb(gini_delta, 3),
+           Meaning = why[specification])])
+```
+
+The six specifications with the largest changes in the Gini coefficient, with an interpretation of each. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+Removing disease groups in turn shows that the hypertension and cardiovascular disease group has the largest effect on the concentration estimate. Removing the group lowered the Gini coefficient by `r N(-loo_cv$gini_delta,3)` to `r N(loo_cv$gini_without,3)` and the spending share of the costliest tenth from `r P(sv$top10[1])` to `r P(loo_cv$top10_without)`, vs a change in the Gini coefficient of at most `r N(max(abs(loo_rest$gini_delta)),3)` for any other group (@stab-f0-loo, @sfig-f0-loo and @stab-f0-type). The leading group accounts for `r P(loo_cv$cost_dropped_pct)` of spending and affects the concentration estimate. The estimate does not depend on any other group. Removing chronic conditions lowered the coefficient to `r N(dp("f0_by_type_sens")$gini_without[dp("f0_by_type_sens")$dropped_type=="Chronic"],3)`, vs a rise to `r N(dp("f0_by_type_sens")$gini_without[dp("f0_by_type_sens")$dropped_type=="Acute"],3)` after removing acute conditions.
+
+::: {#stab-f0-loo}
+
+```{r}
+# Report the leave-one-group-out test.
+addXL("F0_leave_one_out", loo)
+tbl(loo[1:16, .(`Group removed` = dropped, `Admissions removed` = ri(episodes_dropped), `Spending removed (Rp billion)` = rb(cost_dropped_b, 0),
+                `Share of spending` = pct(cost_dropped_pct), `Gini without the group` = rb(gini_without, 3), `Change in Gini` = rb(gini_delta, 4),
+                `Top 10% share without the group` = pct(top10_without))])
+```
+
+Concentration after removing, one at a time, the 16 disease groups with the largest spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#sfig-f0-loo}
+
+```{r}
+#| fig-height: 5.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the change in the Gini coefficient.
+d <- loo[1:16]
+ggplot(d, aes(reorder(str_trunc(dropped, 42), gini_delta), gini_delta)) + geom_col(fill = NAVY, width = .68) + coord_flip() + geom_hline(yintercept = 0, colour = "black") +
+  labs(x = NULL, y = "Change in Gini coefficient") + th(10, "none")
+```
+
+Change in the Gini coefficient when one of the 16 disease groups with the largest spending is removed. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+::: {#stab-f0-type}
+
+```{r}
+# Report the leave-one-type-out test.
+ft <- dp("f0_by_type_sens")
+tbl(ft[, .(`Type removed` = dropped_type, `Share of spending` = pct(share_of_cost), `Gini without the type` = rb(gini_without, 3), `Top 10% share without the type` = pct(top10_without))])
+```
+
+The same test with each condition type removed in turn. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+
+### Spending is more concentrated per patient than per admission {#sec-supp-q9 .unnumbered}
+
+Spending is more concentrated per patient than per admission. The Gini coefficient was `r N(DN$episode_gini,3)` per admission vs `r N(DN$person_gini,3)` per patient, and the spending share of the costliest tenth was `r P(DN$episode_top10)` when ranked by admission vs `r P(DN$person_top10)` when ranked by patient (@stab-p-conc and Figure [-@fig-concentration]E). The increase reflects repeat admissions. Among the `r Ni(DN$n_persons)` sampled patients, `r P(pr$pct_persons[1])` had one preventable admission and `r P(DN$pct_persons_multi)` had more than one. Patients with more than one preventable admission accounted for `r P(DN$pct_episodes_from_multi)` of sampled admissions, including `r P(pr$pct_episodes[nrow(pr)])` of sampled admissions among the `r P(pr$pct_persons[nrow(pr)])` of patients with six or more (@sfig-p-repeat and @stab-p-repeat). A patient-level programme would therefore address a more concentrated distribution of spending than an admission-level programme. Analysing admissions separately understates the concentration of spending among patients. The analysis covers only preventable inpatient spending, so the patient-level figure cannot be compared with estimates for high-cost patients based on all health spending. A systematic review of high-cost patients found that the costliest 10 per cent of patients accounted for `r P(EXT$wammes_top10,0)` of costs [@wammes2018].
+
+::: {#sfig-p-repeat}
+
+```{r}
+#| fig-height: 5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the repeat-admission distribution.
+pl <- melt(pr[, .(k = episodes_per_person, Patients = pct_persons, Admissions = pct_episodes)], id.vars = "k")
+ggplot(pl, aes(factor(k, labels = c("1", "2", "3", "4", "5", "6 or more")), value, fill = variable)) + geom_col(position = "dodge", width = .7) +
+  scale_fill_manual(values = c(Patients = BLUE, Admissions = RED), name = NULL) + labs(x = "Admissions per patient", y = "Per cent") + th(10, "top")
+```
+
+Shares of patients and admissions by number of preventable admissions per patient. Unweighted sample counts. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+::: {#stab-p-repeat}
+
+```{r}
+# Report the repeat-admission distribution.
+tbl(pr[, .(`Admissions per patient` = ifelse(episodes_per_person == 6, "6 or more", as.character(episodes_per_person)), Patients = ri(persons),
+           `Share of patients` = pct(pct_persons), Admissions = ri(episodes), `Share of admissions` = pct(pct_episodes))])
+```
+
+Distribution of preventable admissions among patients with a preventable admission. Unweighted sample counts. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+::: {#stab-p-conc}
+
+```{r}
+# Report concentration by unit.
+tbl(pcn[, .(Unit = ifelse(unit == "Episode", "Admission", "Patient"), Gini = rb(gini, 3), `Top 1%` = pct(top1), `Top 5%` = pct(top5), `Top 10%` = pct(top10))])
+```
+
+Concentration across admissions, then across patients using each patient's total spending. Source: BPJS Kesehatan Sample Data, verified amount (FKL48), weighted.
+
+:::
+
+

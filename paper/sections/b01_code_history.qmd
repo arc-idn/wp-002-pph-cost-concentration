@@ -1,0 +1,26 @@
+# Checks and revision history {#sec-code .unnumbered}
+
+## Reproduction checks {#sec-checks .unnumbered}
+
+Using the main diagnosis, the program reproduces the companion report's 2024 totals of `r N(yv(ya,"epi_w",2024)/1e6,2)` million admissions and Rp `r N(yv(ya,"cost_b",2024)/1000,1)` trillion, or `r P(hl$epi_share_of_inpatient_latest)` of inpatient admissions and `r P(hl$cost_share_of_inpatient_latest)` of inpatient spending. A separate count using the admission diagnosis and the former list reproduces the totals of edition 12.
+
+## Revision history {#sec-revisions .unnumbered}
+
+| Edition | Date | What changed |
+|:----|:----------|:------------------------------------------------|
+| 1 to 3 | 21 June to 9 September 2026 | First edition, then a report with the sensitivity, decomposition, patient, length-of-stay, severity and geography analyses. |
+| 4 and 5 | 24 and 26 November 2026 | Wording for readers; no number changed. |
+| 6 and 7 | 27 and 30 November 2026 | Written as a research paper with research questions, a conceptual framework and a discussion. Statements on the sensitivity of the Gini coefficient, on age composition and on provinces corrected; no estimate changed. |
+| 8 to 10 | 30 November and 1 December 2026 | Cells with fewer than 10 sampled admissions or deaths withheld; no other value changed. |
+| 11 | 3 December 2026 | Research article with five figures and one table in the main text and a supplement. |
+| 12 | 4 December 2026 | Comparisons between groups standardised for age and sex. |
+| 13 | 25 December 2026 | New code list and diagnosis field. The 281 codes of INA-PPH, version 2, replace a list of 326 codes, and classification uses main diagnosis in place of admission diagnosis. Preventable admissions rise from 31.7 to `r N(hl$total_epi_w/1e6,1)` million, and the share of inpatient spending in 2024 rises from 37.5% to `r P(hl$cost_share_of_inpatient_latest)`. A table shows both diagnosis fields. The new list excludes the observation code Z03. Two errors were corrected. The between-group component of the Gini coefficient omitted the first group, which substantially overstated the facility ownership component. Papua and West Papua were switched in part of the member file. The date of admission determines the year. Tables now display small counts. The limitations describe the sample's gaps in coverage of young children and in growth, and its overrepresentation of older members. |
+| 14 | 25 December 2026 | Two independent readers, both AI models, checked every page. Two explanations for the sensitivity results appeared in each other's places, and the table now gives each explanation with the corresponding result. All spending shares for the costliest admissions now use the same method, with the same main results. The edition corrects statements on length of stay and on the sensitivity of the Gini coefficient. The notes now identify the standardised values and unweighted counts, and explain what three groups on the list contain. The edition removes one table about stored summary tables. |
+
+```{r}
+#| label: save-outputs
+#| include: false
+# Save the values printed in the prose and the tables behind the figures.
+write_numbers()
+writexl::write_xlsx(lapply(XL, function(df) { df <- as.data.frame(df); num <- sapply(df, is.numeric); df[num] <- lapply(df[num], function(v) round(v, 3)); df }), file.path(OUT_DIR, "pph_cost_concentration_companion_tables.xlsx"))
+```

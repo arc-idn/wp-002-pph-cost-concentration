@@ -1,5 +1,6 @@
 # Restricted data and anything derived from individual records never enter this repository
 data/
+data_local/
 *.rds
 *.RDS
 *.rda
@@ -13,9 +14,7 @@ data/
 *.sqlite
 *.xlsx
 *.xls
-# CSV files only inside outputs/, where every table passed the disclosure check
 *.csv
-!/outputs/**/*.csv
 # Credentials and local settings
 .env
 .env.*

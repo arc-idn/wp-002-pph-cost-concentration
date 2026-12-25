@@ -1,0 +1,181 @@
+# Results {#sec-results}
+
+```{r}
+#| label: results-values
+#| include: false
+# Derived values quoted in the text, each computed from the summary tables.
+co <- A$conc_overall; cl <- A$conc_latest
+ds <- as.data.table(A$dec_summary); cd <- as.data.table(A$cond); c24 <- as.data.table(A$cond24)
+bt <- as.data.table(A$by_type); bg <- as.data.table(A$by_group); hc <- as.data.table(A$hicost)
+hcd <- hc                                             # codes with at least 30 sampled admissions (engine)
+stopifnot(identical(cd$disease_name[1:4], c("Coronary heart disease", "Stroke", "Diabetes complications", "Gastroenteritis")), identical(c24$disease_name[1:3], cd$disease_name[1:3]),
+          identical(hcd$dx3[1:2], c("I08", "J96")), identical(A$icd_par$dx3[1:3], c("E11", "J18", "I63")), grepl("^Respiratory", bg$disease_group[2]), grepl("^Gastrointestinal", bg$disease_group[3]), sum(abs(sv$gini_delta) > DEF$thr_gini) == 3)   # the order that the text names
+bty <- function(col, type) bt[[col]][bt$acsc_type == type]
+tv <- function(type, yr, col = "cost_b") typ[[col]][typ$yr == yr & typ$acsc_type == type]
+cnd <- function(col, i) cd[[col]][i]
+named <- rpc[prov_nm != "Not recorded"]
+bpv <- as.data.table(A$by_prov)[!is.na(rate100k)]
+cvv <- function(x) sd(x) / mean(x)
+sevv <- function(col, s) sev[[col]][sev$severity == s]
+sevshare <- sevy[severity == "Severe"]
+ok_sv <- sv[-1]
+n_within <- sum(abs(ok_sv$gini_delta) <= DEF$thr_gini); n_out <- sum(abs(ok_sv$gini_delta) > DEF$thr_gini)
+out_sv <- ok_sv[abs(ok_sv$gini_delta) > DEF$thr_gini]
+loo_cv <- loo[loo$dropped == "Hypertension and cardiovascular"]
+loo_rest <- loo[loo$dropped != "Hypertension and cardiovascular"]
+gd <- function(s) gdc$pct_between[gdc$stratifier == s]
+seg <- as.data.table(A$by_seg); kel <- as.data.table(A$by_kelas); bage <- as.data.table(A$by_age); bage[, `:=`(cost_share = 100 * cost_b / sum(ya$cost_b), epi_share = 100 * epi_w / sum(ya$epi_w))]   # of all preventable admissions, with or without a recorded age
+ bsx <- as.data.table(A$by_sex)
+isl <- as.data.table(A$by_island); bo <- as.data.table(A$by_own); bpb <- as.data.table(A$by_pbi)
+pr <- dp("p_repeat"); cat_p <- as.data.table(A$cat_profile)
+
+# Objects of the exhibits that the main figures now draw as panels (R/05_collage.R) and that the supplementary tables still
+# use, made here for the panels.
+t1 <- dp("t1_characteristics")
+hc18 <- hc[1:15]; hc18[, lab := paste0(dx3, ", ", str_trunc(disease_name, 38))]; hc18[, lab := factor(lab, levels = rev(lab))]
+bt[, lab := factor(acsc_type, levels = acsc_type[order(-cost_b)])]
+qd <- as.data.table(A$quad)[order(-cost_b)][1:30]
+qlab <- qd[cost_b > quantile(cost_b, .55)]                  # labels as for all 30 conditions
+sv1 <- sev; sv2 <- sevt; lc <- lcost; bdt <- bdts; gdd <- dp("d_group_decomp"); pl2 <- dp("p_lorenz")
+```
+
+@tbl-population describes the `r N(hl$total_epi_w/1e6,1)` million weighted preventable admissions from `r Y(1)` to `r Y(8)` by age, sex, membership, subsidy status, ward class, facility ownership, island group and condition type.
+
+```{r}
+#| label: tbl-population
+#| tbl-cap: "Preventable inpatient admissions in JKN by characteristic, 2017 to 2024"
+# Table 1 | the population studied: the rows of the full characteristics table (in the supplementary results of question 7) for
+# every classification except the disease group, with the same values.
+# Cost per admission, stay and case fatality are the age-sex standardised values (t1s, R/02c_adjust.R): crude by age group, standardised
+# for age by sex, n/a where a group leaves more than a quarter of the standard empty; the crude values are in the full table.
+tp <- t1s[variable != "Disease group", .(Characteristic = variable, Level = level, `Admissions (weighted)` = ri(epi_w), `Share of admissions` = pct(pct_epi), `Spending (Rp billion)` = rb(cost_b, 0),
+           `Share of spending` = pct(pct_cost), `Cost per admission (Rp million)` = fifelse(is.na(cost_per_epi), ADJ_NA, rb(cost_per_epi, 2)),
+           `Mean stay (days)` = fifelse(is.na(los_mean), ADJ_NA, rb(los_mean, 1)), `Case fatality` = fifelse(is.na(cfr), ADJ_NA, pct(cfr, 2)))]
+tbl(tp)
+```
+
+*Note.* Shares use national weighted totals. Cost, stay and case fatality are standardised for age and sex (by age group: crude; by sex: for age only). n/a: too few age-sex strata.
+
+*Source:* BPJS Kesehatan Sample Data, 2017-2024.
+
+## Spending is large and concentration changes little by year {#sec-r-q1}
+
+Preventable inpatient spending reached Rp `r N(yv(ya,"cost_b",max(A$years))/1000,1)` trillion in `r Y(8)`, `r N(yv(ya,"cost_b",max(A$years))/yv(ya,"cost_b",min(A$years)),1)` times the Rp `r N(yv(ya,"cost_b",min(A$years))/1000,1)` trillion in `r Y(1)`. The Gini coefficient for cost per admission stayed between `r N(min(gyr$gini),2)` and `r N(max(gyr$gini),2)` throughout the period. Over the full period, `r N(hl$total_epi_w/1e6,1)` million weighted preventable admissions cost Rp `r N(hl$cost_per_epi_juta,2)` million per admission on average and Rp `r N(hl$total_cost_t,1)` trillion in total (@stab-trend).
+
+Costs vary widely across admissions. The Gini coefficient for cost per admission was `r N(hl$gini,2)` for the full period, and the Lorenz curve lies well below the line of equal spending (Figure [-@fig-concentration]A). The coefficient was `r N(yv(gyr,"gini",2017),2)` in `r Y(1)`, peaked at `r N(max(gyr$gini),2)` in `r gyr$yr[which.max(gyr$gini)]` and was `r N(yv(gyr,"gini",2024),2)` in `r Y(8)` (Figure [-@fig-concentration]B). The Lorenz curves for 2017, 2021 and 2024 lie close together (@sfig-lorenz-yr). @stab-gini-yr gives annual coefficients and top shares in full. Concentration did not increase steadily. The highest coefficient occurred in the year with the fewest admissions.
+
+Preventable admissions accounted for more than two fifths of inpatient spending every year. The share of total inpatient spending was `r P(yv(sh,"cost_share",2017))` in `r Y(1)`, fell to `r P(min(sh$cost_share))` in `r sh$yr[which.min(sh$cost_share)]` and reached `r P(hl$cost_share_of_inpatient_latest)` in `r Y(8)`. Preventable admissions accounted for `r P(hl$epi_share_of_inpatient_latest)` of inpatient episodes in `r Y(8)`, so more than half of inpatient admissions were potentially preventable (@sfig-share-cost, @sfig-share-epi and @stab-share).
+
+## Spending differs by diagnosis field, but concentration is similar {#sec-r-fields}
+
+The same list gives a lower spending total when applied to the admission diagnosis. In `r Y(8)`, preventable admissions accounted for `r P(hb$cost_share_of_inpatient_latest)` of inpatient spending by admission diagnosis vs `r P(hl$cost_share_of_inpatient_latest)` by main diagnosis. The costliest tenth of admissions accounted for similar shares of spending, at `r P(hb$top10_share)` vs `r P(hl$top10_share)`. Coronary heart disease and stroke led spending under both definitions (@tbl-fields).
+
+```{r}
+#| label: tbl-fields
+#| tbl-cap: "Preventable admissions counted by main diagnosis and by admission diagnosis. Both columns use the same claims file and the same list of conditions."
+# Table 2 | the two diagnosis fields side by side: bundle A (main diagnosis) and bundle B (admission diagnosis), both written by engine_pph_cost.R.
+tw <- function(x, s) { h <- x$hl; sh_ <- as.data.table(x$share)[yr == max(yr)]; cnd_ <- as.data.table(x$cond)$disease_name[1:3]
+  c(rb(h$total_epi_w / 1e6, 1), rb(h$total_cost_t, 1), pct(sh_$epi_share), pct(sh_$cost_share), rb(h$gini, 2), pct(h$top10_share), pct(h$top1_share), pct(h$chronic_cost_share), paste(cnd_, collapse = "; ")) }
+tbl(data.frame(Measure = c("Admissions, 2017 to 2024 (million, weighted)", "Spending, 2017 to 2024 (Rp trillion)", "Share of inpatient admissions, 2024", "Share of inpatient spending, 2024",
+  "Gini coefficient of cost per admission", "Spending share of the costliest tenth of admissions", "Spending share of the costliest 1% of admissions", "Spending share of chronic conditions", "Three leading conditions by spending"),
+  `Main diagnosis` = tw(A), `Admission diagnosis` = tw(B), check.names = FALSE))
+```
+
+*Source:* BPJS Kesehatan Sample Data, 2017-2024.
+
+The totals differ because the admission diagnosis often does not identify the disease. In `r Y(8)`, preventable spending by main diagnosis totalled Rp `r N((xv(2024,FALSE,TRUE)+xv(2024,TRUE,TRUE))/1000,1)` trillion, including Rp `r N(xv(2024,FALSE,TRUE)/1000,1)` trillion for patients whose admission code was outside the list. Symptoms or signs accounted for `r P(xk(2024,"symptom"),0)` of the Rp `r N(xv(2024,FALSE,TRUE)/1000,1)` trillion, most often fever, abnormal breathing or abdominal pain. Codes for observation, check-ups or other contacts accounted for `r P(xk(2024,"contact"),0)`, and other diseases accounted for `r P(xk(2024,"disease"),0)` (@stab-entry). Separately, Rp `r N(xv(2024,TRUE,FALSE)/1000,1)` trillion of spending was for admissions with an admission diagnosis on the list and a main diagnosis outside the list.
+
+
+```{r}
+#| label: fig-concentration
+#| fig-cap: "**Concentration of preventable inpatient spending across admissions, over time and per patient, 2017 to 2024.** (A) Spending Lorenz curve, 2017 to 2024. Dashed line marks equality. (B) Annual Gini coefficient. (C) Spending share for costliest admissions. (D) Spending by admission cost decile. (E) Lorenz curves by admission and patient. Source: BPJS Kesehatan sample."
+# Figure 1 | one composed figure built at render time by arc_collage() (R/05_collage.R).
+fig_concentration()
+```
+
+## The costliest tenth of admissions accounts for over a third of spending {#sec-r-q2}
+
+The costliest tenth of preventable admissions accounted for `r P(co$top10)` of spending, the costliest 5 per cent for `r P(co$top5)` and the costliest 1 per cent for `r P(co$top1)`, vs `r P(co$bottom50)` for the cheapest half of admissions. The shares in `r Y(8)` were similar to those for the full period, at `r P(cl$top10)` for the costliest tenth and `r P(cl$top1)` for the costliest 1 per cent (Figure [-@fig-concentration]C and @stab-conc).
+
+Cost per admission is much higher in the costliest decile. Admissions cost Rp `r N(ds$cost_per_epi_juta[10],1)` million on average in the tenth decile vs Rp `r N(ds$cost_per_epi_juta[1],1)` million in the first, a ratio of `r N(ds$cost_per_epi_juta[10]/ds$cost_per_epi_juta[1],0)` to one. Each decile contains the same number of admissions by definition (Figure [-@fig-concentration]D and @stab-decile).
+
+The spending share of catastrophic admissions, defined as admissions costing more than Rp `r N(A$cost_p90/1e6,1)` million, varied by year. The share was `r P(yv(cat_p,"share_cost",2017))` in `r Y(1)`, peaked at `r P(max(cat_p$share_cost))` in `r cat_p$yr[which.max(cat_p$share_cost)]` and was `r P(yv(cat_p,"share_cost",2024))` in `r Y(8)`. The share of admissions classed as catastrophic ranged from `r P(min(cat_p$share_epi))` to `r P(max(cat_p$share_epi))` (@sfig-cat-profile and @stab-cat-profile). Coronary heart disease contributed Rp `r N(A$cat_cond$cost_b[1]/1000,1)` trillion and stroke Rp `r N(A$cat_cond$cost_b[2]/1000,1)` trillion to catastrophic spending, far more than any other condition (@stab-cat-cond).
+
+## Coronary heart disease, stroke and diabetes lead spending, and a few conditions have catastrophic costs per admission {#sec-r-q3}
+
+Coronary heart disease led preventable spending at `r P(cnd("cost_share",1))`, or Rp `r N(cnd("cost_b",1)/1000,1)` trillion, followed by stroke at `r P(cnd("cost_share",2))` and diabetes complications at `r P(cnd("cost_share",3))`. The five leading conditions accounted for `r P(cnd("cum_cost_share",5))` of spending and the twelve leading conditions for `r P(cnd("cum_cost_share",12))` (Figure [-@fig-conditions]A, @sfig-pareto-cum and @stab-pareto-cond). The three conditions ranked in the same order in `r Y(8)`, with coronary heart disease at `r P(c24$cost_share[1])`, stroke at `r P(c24$cost_share[2])` and diabetes complications at `r P(c24$cost_share[3])` (@sfig-cond-2024 and @stab-cond-2024).
+
+Rankings differ for individual ICD-10 codes and for conditions. `r A$icd_par$dx3[1]` (type 2 diabetes) ranked first at `r P(A$icd_par$cost_share[1])` of spending, followed by `r A$icd_par$dx3[2]` (pneumonia of unspecified organism) at `r P(A$icd_par$cost_share[2])` and `r A$icd_par$dx3[3]` (cerebral infarction) at `r P(A$icd_par$cost_share[3])` (@stab-pareto-icd). Coronary spending spans acute myocardial infarction (I21), chronic ischaemic heart disease (I25) and angina pectoris (I20). Coronary heart disease therefore ranks first among conditions, although none of the coronary codes ranks first individually.
+
+A different set of conditions had the highest cost per admission. Admissions for multiple valve diseases (I08) cost Rp `r N(hcd$cost_per_epi_juta[1],1)` million on average vs Rp `r N(hcd$cost_per_epi_juta[2],1)` million for respiratory failure (J96). Both codes contributed little to spending, with weighted volumes of `r Ni(hcd$epi_w[1])` and `r Ni(hcd$epi_w[2])` admissions, respectively. Among high-volume codes, costs per admission were Rp `r N(hc$cost_per_epi_juta[hc$dx3=="I25"],1)` million for I25 chronic ischaemic heart disease across `r Ni(hc$epi_w[hc$dx3=="I25"])` admissions, Rp `r N(hc$cost_per_epi_juta[hc$dx3=="I21"],1)` million for I21 myocardial infarction and Rp `r N(hc$cost_per_epi_juta[hc$dx3=="I61"],1)` million for I61 intracerebral haemorrhage (Figure [-@fig-conditions]B and @stab-hicost). Concentration reflects admission volume for gastroenteritis, at Rp `r N(cnd("cost_per_epi_juta",4),1)` million per admission, and high costs per admission for cardiovascular conditions.
+
+```{r}
+#| label: fig-conditions
+#| fig-cap: "**Preventable inpatient spending by condition and condition type, 2017 to 2024.** (A) Highest-spending conditions, billion rupiah, coloured by type. (B) Highest cost per preventable admission by diagnosis, million rupiah. (C) Spending shares by condition type. (D) Annual spending by condition type, billion rupiah. Source: BPJS Kesehatan sample."
+# Figure 2 | one composed figure built at render time by arc_collage() (R/05_collage.R).
+fig_conditions()
+```
+
+## Chronic conditions account for two thirds of spending and acute spending grew faster {#sec-r-q4}
+
+Chronic conditions accounted for `r P(bty("cost_share","Chronic"))` of preventable spending and `r P(bty("epi_share","Chronic"))` of admissions, vs `r P(bty("cost_share","Acute"))` of spending and `r P(bty("epi_share","Acute"))` of admissions for acute conditions (Figure [-@fig-conditions]C and @stab-type). Standardised for age and sex, cost per admission was Rp `r N(bty("cost_per_epi_juta","Chronic"),1)` million for chronic conditions vs Rp `r N(bty("cost_per_epi_juta","Acute"),1)` million for acute conditions, and in-hospital case fatality was `r P(bty("cfr","Chronic"))` for chronic conditions vs `r P(bty("cfr","Acute"))` for acute conditions (@sfig-type-cpe and @sfig-type-cfr). Both gaps are narrower than the crude gaps because patients admitted for chronic conditions are older (@stab-type). Spending is concentrated in chronic conditions, a focus of ongoing primary care management.
+
+Chronic conditions accounted for most spending throughout the period. Chronic spending rose from Rp `r N(tv("Chronic",2017)/1000,1)` trillion in `r Y(1)` to Rp `r N(tv("Chronic",2024)/1000,1)` trillion in `r Y(8)`, a `r N(tv("Chronic",2024)/tv("Chronic",2017),1)`-fold increase, vs an increase from Rp `r N(tv("Acute",2017)/1000,1)` trillion to Rp `r N(tv("Acute",2024)/1000,1)` trillion for acute conditions, or `r N(tv("Acute",2024)/tv("Acute",2017),1)`-fold (Figure [-@fig-conditions]D and @stab-type-yr). As acute spending grew faster, the chronic share of spending fell from `r P(t1y$pct_chronic_cost[1])` in `r Y(1)` to `r P(t1y$pct_chronic_cost[8])` in `r Y(8)`.
+
+## Prevention priorities by volume, cost per admission, severity and length of stay {#sec-r-q5}
+
+Coronary heart disease and stroke combine high admission volumes with high costs per admission. Coronary heart disease accounted for `r Ni(cnd("epi_w",1))` admissions at Rp `r N(cnd("cost_per_epi_juta",1),1)` million each and stroke for `r Ni(cnd("epi_w",2))` at Rp `r N(cnd("cost_per_epi_juta",2),1)` million each, vs `r Ni(cnd("epi_w",4))` at Rp `r N(cnd("cost_per_epi_juta",4),1)` million each for gastroenteritis (Figure [-@fig-priorities]A and @stab-quad). For high-volume conditions with a low cost per admission, prevention efforts would target many individually inexpensive admissions. Rare, costly conditions call for financial protection and timely referral. The map shows the distribution of admissions and spending. The inpatient claims record neither earlier primary care nor intervention effects, so the map cannot rank prevention options by the spending each could avert.
+
+The payment system classified a small share of admissions as severe, and those admissions accounted for a large share of spending. The final word in each INA-CBG label gives the assigned severity. RINGAN means mild, SEDANG moderate and BERAT severe. Severe admissions accounted for `r P(sevv("pct_epi","Severe"))` of preventable admissions and `r P(sevv("pct_cost","Severe"))` of spending. Standardised for age and sex, severe admissions cost `r N(sevv("cost_per_epi","Severe")/sevv("cost_per_epi","Mild"),1)` times as much and had a case fatality `r N(sevv("cfr","Severe")/sevv("cfr","Mild"),1)` times as high as mild admissions (Figure [-@fig-priorities]B and @stab-i1). Admissions with no severity word in the label accounted for `r P(sevv("pct_epi","Not stated"))` of admissions and were classified as not stated. The gradients in length of stay and case fatality by recorded severity suggest that the label reflects more than payment. Recorded severity is a payment label, distinct from an independent clinical measure.
+
+Cost per admission increased with recorded severity for both acute and chronic conditions. Severe admissions cost Rp `r N(sevt[acsc_type=="Chronic" & severity=="Severe", cost_per_epi],1)` million for chronic vs Rp `r N(sevt[acsc_type=="Acute" & severity=="Severe", cost_per_epi],1)` million for acute conditions, and mild admissions cost Rp `r N(sevt[acsc_type=="Chronic" & severity=="Mild", cost_per_epi],1)` million for chronic vs Rp `r N(sevt[acsc_type=="Acute" & severity=="Mild", cost_per_epi],1)` million for acute conditions (Figure [-@fig-priorities]C and @stab-i2). Chronic admissions cost more at every recorded severity level, so the larger share of severe cases explains only part of the difference.
+
+The median stay was `r N(DN$median_los,0)` days. Cost per admission was lowest for stays of 2 to 3 days, at Rp `r N(lcost[los_band=="2 to 3", cost_per_epi],1)` million, vs Rp `r N(lcost[los_band=="1 day", cost_per_epi],1)` million for stays of one day or 4 to 7 days. Longer stays cost more, up to Rp `r N(lcost[los_band=="over 30", cost_per_epi],1)` million for stays over 30 days. Cost per bed-day fell from Rp `r N(lcost[los_band=="1 day", cost_per_bedday_juta],1)` million for one-day stays to Rp `r N(lcost[los_band=="4 to 7", cost_per_bedday_juta],1)` million for stays of 4 to 7 days and stayed near that level for longer stays (Figure [-@fig-priorities]D and @stab-j6). More bed-days account for the high cost of the longest stays. Stays of 2 to 3 days accounted for `r P(lcost[los_band=="2 to 3", pct_epi])` of admissions and `r P(lcost[los_band=="2 to 3", pct_cost])` of spending. The national cost per bed-day was Rp `r N(DN2$cost_per_bedday_overall,2)` million. Disease groups rank differently by bed-days of care than by admissions (@sfig-j4 and @stab-j4). Within each condition type, cost per bed-day was highest in class I wards and lowest in class III wards (Figure [-@fig-priorities]E and @stab-j5). The same pattern appears in acute and chronic conditions, making ward class relevant to purchasing for both. The tables give the full distribution of length of stay and results by condition type and disease group (@stab-l-dist, @stab-l-type and @stab-l-group).
+
+```{r}
+#| label: fig-priorities
+#| fig-cap: "**Admission volume, cost per admission, recorded severity and length of stay, 2017 to 2024.** (A) Points sized by spending. (B) Shares by severity. (C) Admission cost by severity and (E) bed-day cost by ward class, standardised for age and sex. (D) Crude costs by stay length. Costs in million rupiah. Source: BPJS Kesehatan."
+# Figure 3 | one composed figure built at render time by arc_collage() (R/05_collage.R).
+fig_priorities()
+```
+
+## More admissions account for nearly all growth, with little from higher cost per admission {#sec-r-q6}
+
+Of the Rp `r N(ss$value[3]/1000,1)` trillion increase in preventable spending from `r Y(1)` to `r Y(8)`, `r P(DN2$growth_pct_from_volume,0)` came from more admissions, `r P(DN2$growth_pct_from_price,0)` from higher cost per admission and `r P(ss$pct_of_change[6],0)` from the interaction (Figures [-@fig-growth]A and [-@fig-growth]B, and @stab-b1). Admission volume contributed about `r N(DN2$growth_pct_from_volume/DN2$growth_pct_from_price,0)` times as much to spending growth as the cost per admission. Cost per admission combines tariffs and case mix, so the share attributed to cost per admission cannot by itself measure the effect of a tariff change. The rise in admissions was for conditions that ambulatory care is expected to prevent.
+
+Admissions fell during the pandemic years and then grew faster than membership. Weighted admissions fell from `r Ni(yv(ya,"epi_w",2019))` in 2019 to `r Ni(yv(ya,"epi_w",2021))` in 2021 and reached `r Ni(yv(ya,"epi_w",2024))` in `r Y(8)`. The decline in 2020 and 2021 coincided with the COVID-19 pandemic. Claims cannot establish the cause (Figure [-@fig-growth]C). Weighted membership rose `r N(yv(A$denom,"wpop",2024)/yv(A$denom,"wpop",2017),2)`-fold from `r Y(1)` to `r Y(8)`, vs a `r N(yv(ya,"rate100k",2024)/yv(ya,"rate100k",2017),2)`-fold rise in the admission rate per 100,000 members, from `r Ni(yv(ya,"rate100k",2017))` to `r Ni(yv(ya,"rate100k",2024))`. Cost per admission rose more slowly, from Rp `r N(yv(ya,"cost_per_epi_juta",2017),2)` million to Rp `r N(yv(ya,"cost_per_epi_juta",2024),2)` million (Figure [-@fig-growth]D). Between 2017 and 2021, hospital admissions grew about 15% less in the sample than in official statistics, so the sample probably understates the increase [@arc2026pph].
+
+Admission volume also accounted for most growth in large disease groups. Cost per admission accounted for at most `r P(max(dp("d_group_decomp")$pct_from_price[1:8]),0)` of the change in each of the eight largest groups. For hypertension and cardiovascular disease, volume contributed Rp `r N(dp("d_group_decomp")$volume_b[1]/1000,1)` trillion of the Rp `r N(dp("d_group_decomp")$change_b[1]/1000,1)` trillion change (Figure [-@fig-growth]E, @stab-b2, @sfig-b3 and @stab-b3). In groups with little spending, the share attributed to cost per admission was larger and more variable. Spending in those groups contributed little to the overall change.
+
+```{r}
+#| label: fig-growth
+#| fig-cap: "**Sources of growth in preventable inpatient spending, 2017 to 2024.** (A) Spending change by volume, unit cost and interaction. (B) Annual spending, billion rupiah. (C) Annual preventable admissions. (D) Annual cost per admission, million rupiah. (E) Spending change components by disease group. Source: BPJS Kesehatan sample."
+# Figure 4 | one composed figure built at render time by arc_collage() (R/05_collage.R).
+fig_growth()
+```
+
+## Disease groups account for more inequality than provinces {#sec-r-q7}
+
+Differences between disease groups accounted for `r P(gd("Disease group"),0)` of the Gini coefficient vs `r P(gd("Province"),0)` for differences between provinces, so concentration varied more with the mix of conditions than with geography (@stab-d1 and Figure [-@fig-sources]A). The comparison is descriptive. Classifications with more categories tend to account for a larger share of inequality between categories. Facility ownership had two categories and accounted for `r P(gd("Facility ownership"),0)`, and age group accounted for `r P(gd("Age group"),0)`. Condition type accounted for `r P(gd("Condition type"),0)`, ward class for `r P(gd("Ward class"),0)`, membership segment for `r P(gd("Membership segment"),0)` and island group for `r P(gd("Island group"),0)`. The fairest comparison is between `r Ni(gdc$k[gdc$stratifier=="Disease group"])` disease groups and `r Ni(gdc$k[gdc$stratifier=="Province"])` province strata, covering `r Ni(nrow(as.data.table(A$by_prov)))` named provinces and one stratum without a recorded province. The disease group classification accounted for `r N(gd("Disease group")/gd("Province"),1)` times the share despite having fewer categories.
+
+Provinces differ far more in preventable admission rates than in cost per admission. Java accounted for `r P(isl$cost_share[isl$island=="Java"])` of spending. Standardised for age and sex, cost per admission was Rp `r N(isl$cost_per_epi_juta[isl$island=="Java"],1)` million in Java and ranged from Rp `r N(min(isl$cost_per_epi_juta),1)` million to Rp `r N(max(isl$cost_per_epi_juta),1)` million across island groups (@sfig-island, @sfig-island-cpe and @stab-island). Across provinces, the standardised admission rate per 100,000 members, for the eight years together, ranged from `r Ni(min(bpv$rate100k))` to `r Ni(max(bpv$rate100k))`, a ratio of `r N(max(bpv$rate100k)/min(bpv$rate100k),1)`, vs Rp `r N(min(bpv$cost_per_epi_juta),1)` million to Rp `r N(max(bpv$cost_per_epi_juta),1)` million in cost per admission, a ratio of `r N(max(bpv$cost_per_epi_juta)/min(bpv$cost_per_epi_juta),1)`. The coefficient of variation across provinces was `r N(cvv(bpv$rate100k),2)` for the admission rate vs `r N(cvv(bpv$cost_per_epi_juta),2)` for cost per admission (@sfig-prov-rate, @sfig-r6 and @stab-prov). Admission volume varied more than cost per admission, as in comparisons over time and across strata. @stab-prov-full lists all provinces and @stab-inacbg lists the leading INA-CBG groups. Government facilities accounted for `r P(bo$cost_share[bo$own=="Government"])` of preventable spending vs `r P(bo$cost_share[bo$own=="Private"])` for private facilities (@sfig-own).
+
+Spending is concentrated within provinces. The Gini coefficient for cost per admission ranged from `r N(min(named$gini),2)` to `r N(max(named$gini),2)` across the named provinces. The national coefficient was `r N(hl$gini,2)`, and the half of provinces closest to the national coefficient were within `r N(median(abs(named$gini-hl$gini)),2)` of that value (@stab-r5 and @sfig-r5). Differences between provinces explain only `r P(gd("Province"),0)` of total inequality and cannot account for the concentration within provinces. The national medians of the standardised admission rate and cost per admission divide provinces into four groups with different policy implications (@stab-r6 and @sfig-r6).
+
+## Concentration holds in most variants, with exceptions for the costliest decile, patients and acute conditions {#sec-r-q8}
+
+Across `r Ni(nrow(sv))` specifications, the Gini coefficient ranged from `r N(DN2$sens_gini_min,2)` to `r N(DN2$sens_gini_max,2)`, and `r Ni(n_within)` of the `r Ni(nrow(ok_sv))` variants were within `r Dd("thr_gini")` of the published coefficient of `r N(sv$gini[1],3)` (@stab-e1 and Figure [-@fig-sources]B). Three variants changed the coefficient by more than `r Dd("thr_gini")`. Excluding the costliest decile lowered the Gini coefficient to `r N(sv$gini[grepl("catastrophic", sv$specification)],3)`, a fall of `r N(100*(sv$gini[1]-sv$gini[grepl("catastrophic", sv$specification)])/sv$gini[1],0)` per cent. This arithmetic change shows how much the published coefficient depends on concentration in the costliest decile. Measuring per patient raised the coefficient to `r N(sv$gini[grepl("Per person", sv$specification)],3)`, as detailed for the last research question. Restricting the cohort to acute conditions lowered the coefficient to `r N(sv$gini[grepl("Acute", sv$specification)],3)` because spending is less concentrated across acute admissions than across chronic admissions (@stab-e2).
+
+Removing the hypertension and cardiovascular disease group changed concentration more than removing any other disease group. Excluding the group lowered the Gini coefficient by `r N(-loo_cv$gini_delta,3)` to `r N(loo_cv$gini_without,3)` and the top-decile share from `r P(sv$top10[1])` to `r P(loo_cv$top10_without)`, vs a Gini coefficient change of at most `r N(max(abs(loo_rest$gini_delta)),3)` for any other group (@stab-f0-loo, @sfig-f0-loo and @stab-f0-type). Hypertension and cardiovascular disease account for `r P(loo_cv$cost_dropped_pct)` of spending. The leading group affects the concentration estimate, and no other disease group drives the result. Removing chronic conditions lowered the coefficient to `r N(dp("f0_by_type_sens")$gini_without[dp("f0_by_type_sens")$dropped_type=="Chronic"],3)`, vs a rise to `r N(dp("f0_by_type_sens")$gini_without[dp("f0_by_type_sens")$dropped_type=="Acute"],3)` after removing acute conditions.
+
+## Spending is more concentrated per patient than per admission {#sec-r-q9}
+
+Spending is more concentrated across patients than across admissions. The Gini coefficient was `r N(DN$episode_gini,3)` per admission vs `r N(DN$person_gini,3)` per patient, and the spending share of the costliest tenth was `r P(DN$episode_top10)` when ranked by admission vs `r P(DN$person_top10)` when ranked by patient (@stab-p-conc and Figure [-@fig-concentration]E). The increase reflects repeat admissions. Of `r Ni(DN$n_persons)` sampled patients, `r P(pr$pct_persons[1])` had one preventable admission and `r P(DN$pct_persons_multi)` had more than one. Patients with more than one preventable admission accounted for `r P(DN$pct_episodes_from_multi)` of sampled admissions, including `r P(pr$pct_episodes[nrow(pr)])` of sampled admissions among the `r P(pr$pct_persons[nrow(pr)])` of patients with six or more (@sfig-p-repeat and @stab-p-repeat). A patient-level programme would therefore address a more concentrated distribution of spending than an admission-level programme. Analysing admissions separately understates the concentration of spending among patients. The per-patient estimate covers only preventable inpatient spending and cannot be compared with high-cost patient estimates for all health spending. In a systematic review of high-cost patients, the costliest 10 per cent of patients accounted for `r P(EXT$wammes_top10,0)` of costs [@wammes2018].
+
+```{r}
+#| label: fig-sources
+#| fig-cap: "**Concentration by group and sensitivity to the specification, 2017 to 2024.** (A) Between-group, within-group and overlap components of the Gini coefficient by classification. (B) Gini coefficients across specifications. The dashed line marks the published coefficient. Orange marks a change above 0.05. Source: BPJS Kesehatan sample."
+# Figure 5 | one composed figure built at render time by arc_collage() (R/05_collage.R).
+fig_sources()
+```
+

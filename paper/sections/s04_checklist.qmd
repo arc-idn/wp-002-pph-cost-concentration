@@ -1,0 +1,54 @@
+# Reporting checklist {#sec-checklist .unnumbered}
+
+**STROBE statement for observational studies, with the RECORD extension for studies using routinely collected health data.** Each item names the section that reports it, or says why it does not apply.
+
+| Item | Recommendation | Where reported | Status |
+|:---|:--------------------------|:-------------|:----------|
+| 1a | Title and abstract: Indicate the study's design with a commonly used term in the title or the abstract. | [Summary](#summary) | Reported |
+| 1b | Title and abstract: Provide in the abstract an informative and balanced summary of what was done and what was found. | [Summary](#summary) | Reported |
+| RECORD 1.1 | Title and abstract: The type of data used should be specified in the title or abstract. When possible, the name of the databases used should be included. | [Summary](#summary) | Reported |
+| RECORD 1.2 | Title and abstract: If applicable, the geographic region and timeframe within which the study took place should be reported in the title or abstract. | [Title](#title-block-header); [Summary](#summary) | Reported |
+| RECORD 1.3 | Title and abstract: If linkage between databases was conducted for the study, this should be clearly stated in the title or abstract. | None | Not applicable: no linkage across databases |
+| 2 | Background and rationale: Explain the scientific background and rationale for the investigation being reported. | [Introduction](#sec-introduction) | Reported |
+| 3 | Objectives: State specific objectives, including any prespecified hypotheses. | [Introduction](#sec-introduction) | Reported |
+| 4 | Study design: Present key elements of study design early in the paper. | [Methods: Study design and data](#sec-m-design) | Reported |
+| 5 | Setting: Describe the setting, locations, and relevant dates, including periods of recruitment, exposure, follow-up, and data collection. | [Methods: Study design and data](#sec-m-design) | Reported |
+| 6a | Participants: Cohort study: give the eligibility criteria, and the sources and methods of selection of participants; describe methods of follow-up. Cross-sectional study: give the eligibility criteria, and the sources and methods of selection of participants. | [Methods: Cohort and measures](#sec-m-cohort); [Flow](#stab-flow) | Reported |
+| 6b | Participants: Cohort study: for matched studies, give matching criteria and number of exposed and unexposed. | None | Not applicable: no matching |
+| RECORD 6.1 | Participants: The methods of study population selection (such as codes or algorithms used to identify subjects) should be listed in detail. If this is not possible, an explanation should be provided. | [Methods: Cohort and measures](#sec-m-cohort); [List of codes](#stab-acsc-map) | Reported |
+| RECORD 6.2 | Participants: Any validation studies of the codes or algorithms used to select the population should be referenced. If validation was conducted for this study and not published elsewhere, detailed methods and results should be provided. | [Strengths and limitations](#sec-d-limitations) | Partly reported: the limits of claim codes are discussed; the codes were not validated against clinical records |
+| RECORD 6.3 | Participants: If the study involved linkage of databases, consider use of a flow diagram or other graphical display to demonstrate the data linkage process, including the number of individuals with linked data at each stage. | None | Not applicable: no linkage across databases |
+| 7 | Variables: Clearly define all outcomes, exposures, predictors, potential confounders, and effect modifiers. Give diagnostic criteria, if applicable. | [Methods: Cohort and measures](#sec-m-cohort); [Variables](#stab-variables) | Reported |
+| RECORD 7.1 | Variables: A complete list of codes and algorithms used to classify exposures, outcomes, confounders, and effect modifiers should be provided. If these cannot be reported, an explanation should be provided. | [List of codes](#stab-acsc-map) | Reported |
+| 8 | Data sources and measurement: For each variable of interest, give sources of data and details of methods of assessment (measurement). Describe comparability of assessment methods if there is more than one group. | [Variables](#stab-variables) | Reported |
+| 9 | Bias: Describe any efforts to address potential sources of bias. | [Methods: Statistical analysis](#sec-m-analysis); [Strengths and limitations](#sec-d-limitations) | Reported |
+| 10 | Study size: Explain how the study size was arrived at. | [Flow](#stab-flow) | Reported |
+| 11 | Quantitative variables: Explain how quantitative variables were handled in the analyses. If applicable, describe which groupings were chosen and why. | [Methods: Statistical analysis](#sec-m-analysis) | Reported |
+| 12a | Statistical methods: Describe all statistical methods, including those used to control for confounding. | [Methods: Statistical analysis](#sec-m-analysis) | Reported |
+| 12b | Statistical methods: Describe any methods used to examine subgroups and interactions. | [Methods: Statistical analysis](#sec-m-analysis) | Partly reported: results are given by group; no interaction was tested |
+| 12c | Statistical methods: Explain how missing data were addressed. | [Supplementary Methods](#sec-supp-analysis) | Reported |
+| 12d | Statistical methods: Cohort study: if applicable, explain how loss to follow-up was addressed. Cross-sectional study: if applicable, describe analytical methods taking account of sampling strategy. | [Supplementary Methods](#sec-supp-analysis) | Partly reported: weights are used; estimates carry no interval except the provincial rates |
+| RECORD 12.1 | Data access and cleaning methods: Authors should describe the extent to which the investigators had access to the database population used to create the study population. | [Methods: Study design and data](#sec-m-design); [Data sharing](#sec-data-sharing) | Reported |
+| RECORD 12.2 | Data access and cleaning methods: Authors should provide information on the data cleaning methods used in the study. | [Methods: Cohort and measures](#sec-m-cohort); [Cohort rules](#stab-cohort-rules) | Reported |
+| RECORD 12.3 | Linkage: State whether the study included person-level, institutional-level, or other data linkage across two or more databases. The methods of linkage and methods of linkage quality evaluation should be provided. | None | Not applicable: no linkage across databases |
+| 13a | Participants: Report numbers of individuals at each stage of study, for example numbers potentially eligible, examined for eligibility, confirmed eligible, included in the study, completing follow-up, and analysed. | [Flow](#stab-flow) | Reported |
+| 13b | Participants: Give reasons for non-participation at each stage. | [Cohort rules](#stab-cohort-rules) | Reported |
+| 13c | Participants: Consider use of a flow diagram. | [Flow](#stab-flow) | Partly reported: the flow is a table, not a diagram |
+| RECORD 13.1 | Participants: Describe in detail the selection of the persons included in the study (study population selection) including filtering based on data quality, data availability and linkage. The selection of included persons can be described in the text and/or by means of the study flow diagram. | [Methods: Cohort and measures](#sec-m-cohort); [Flow](#stab-flow) | Reported |
+| 14a | Descriptive data: Give characteristics of study participants (for example demographic, clinical, social) and information on exposures and potential confounders. | [Characteristics](#tbl-population) | Reported |
+| 14b | Descriptive data: Indicate number of participants with missing data for each variable of interest. | [Completeness](#stab-completeness) | Reported |
+| 14c | Descriptive data: Cohort study: summarise follow-up time (for example, average and total amount). | None | Not applicable: admissions are counted, not followed |
+| 15 | Outcome data: Cohort study: report numbers of outcome events or summary measures over time. Cross-sectional study: report numbers of outcome events or summary measures. | [Results](#sec-results) | Reported |
+| 16a | Main results: Give unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision (for example, 95% confidence interval). Make clear which confounders were adjusted for and why they were included. | [Results](#sec-results) | Partly reported: crude and standardised values are given; only provincial rates carry intervals |
+| 16b | Main results: Report category boundaries when continuous variables were categorised. | [Characteristics](#tbl-population) | Reported |
+| 16c | Main results: If relevant, consider translating estimates of relative risk into absolute risk for a meaningful time period. | None | Not applicable: shares and amounts are absolute measures |
+| 17 | Other analyses: Report other analyses done, for example analyses of subgroups and interactions, and sensitivity analyses. | [Sensitivity](#sec-r-q8) | Reported |
+| 18 | Key results: Summarise key results with reference to study objectives. | [Principal findings](#sec-d-principal) | Reported |
+| 19 | Limitations: Discuss limitations of the study, taking into account sources of potential bias or imprecision. Discuss both direction and magnitude of any potential bias. | [Strengths and limitations](#sec-d-limitations) | Reported |
+| RECORD 19.1 | Limitations: Discuss the implications of using data that were not created or collected to answer the specific research question(s). Include discussion of misclassification bias, unmeasured confounding, missing data, and changing eligibility over time, as they pertain to the study being reported. | [Strengths and limitations](#sec-d-limitations) | Reported |
+| 20 | Interpretation: Give a cautious overall interpretation of results considering objectives, limitations, multiplicity of analyses, results from similar studies, and other relevant evidence. | [Discussion](#sec-discussion) | Reported |
+| 21 | Generalisability: Discuss the generalisability (external validity) of the study results. | [Discussion](#sec-discussion) | Reported |
+| 22 | Funding: Give the source of funding and the role of the funders for the present study and, if applicable, for the original study on which the present article is based. | [Role of the funding source](#sec-funding) | Reported |
+| RECORD 22.1 | Accessibility of protocol, raw data, and programming code: Authors should provide information on how to access any supplemental information such as the study protocol, raw data, or programming code. | [Data sharing](#sec-data-sharing); [Code and revision history](#sec-code) | Reported |
+
+*Source of the recommendations:* STROBE: von Elm E, et al. Lancet 2007;370:1453-57. RECORD: Benchimol EI, et al. PLoS Med 2015;12:e1001885. Recommendation text as published; dashes of the original are written as colons.

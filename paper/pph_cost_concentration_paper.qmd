@@ -1,0 +1,55 @@
+---
+title: "Concentration of preventable hospital cost in JKN, 2017 to 2024"
+pagetitle: "Concentration of preventable hospital cost in JKN, 2017 to 2024 · ARC Institute"
+subtitle: "Where preventable inpatient spending is concentrated in Indonesia's national health insurance claims"
+arc-centre: "Health Financing"
+arc-doc: "Research article"
+research-code: "HFN-C-05"
+edition: 14
+author: "ARC Research Center, Health Financing"
+date: "2026-12-25"
+date-format: "D MMMM YYYY"
+number-sections: false
+format:
+  html:
+    template-partials: [style/title-block.html, style/_title-meta-author.html]
+---
+
+```{r}
+#| label: setup
+#| include: false
+#| cache: false
+# Runs the steps in order. Both documents read the same stored tables.
+stopifnot(file.exists("engine_pph_cost.R"))
+for (f in c("01_load", "02_setup", "03_text_helpers", "02c_adjust", "05_collage")) source(file.path("R", paste0(f, ".R")))
+```
+
+{{< include sections/a00_summary.qmd >}}
+
+{{< include sections/a02_context.qmd >}}
+
+{{< include sections/a01_introduction.qmd >}}
+
+{{< include sections/a03_methods.qmd >}}
+
+{{< include sections/a04_results.qmd >}}
+
+{{< include sections/a05_discussion.qmd >}}
+
+{{< include sections/a06_backmatter.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
+
+
+{{< include sections/s01_supp_methods.qmd >}}
+
+{{< include sections/s02_supp_results.qmd >}}
+
+{{< include sections/s03_supp_discussion.qmd >}}
+
+{{< include sections/s04_checklist.qmd >}}
+
+{{< include sections/b01_code_history.qmd >}}

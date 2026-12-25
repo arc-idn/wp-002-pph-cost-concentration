@@ -1,0 +1,19 @@
+<header id="title-block-header" class="arc-paper-header quarto-title-block default">
+  <p class="arc-centre">ARC Research Center$if(arc-centre)$ · $arc-centre$$endif$</p>
+  $if(arc-doc)$<p class="arc-doc">$arc-doc$</p>$endif$
+  $if(title)$<h1 class="title">$title$</h1>$endif$
+  $if(subtitle)$<p class="subtitle lead">$subtitle$</p>$endif$
+  <div class="arc-meta">
+    <div class="arc-cell"><div class="arc-k">Research code</div><div class="arc-v arc-code">$research-code$</div></div>
+    <div class="arc-cell"><div class="arc-k">Edition</div><div class="arc-v arc-issue">$edition$</div></div>
+    <div class="arc-cell"><div class="arc-k">Published</div><div class="arc-v arc-date">$date$</div></div>
+    <div class="arc-cell"><div class="arc-k">Authors</div><div class="arc-v arc-authors">$for(by-author)$$_title-meta-author.html()$$sep$; $endfor$</div></div>
+  </div>
+  <div class="arc-meta arc-counts">
+    <div class="arc-cell" data-cell="words"><div class="arc-k">Main text</div><div class="arc-v"><span class="arc-n" data-n="words"></span> words</div></div>
+    <div class="arc-cell" data-cell="summary"><div class="arc-k">Summary</div><div class="arc-v"><span class="arc-n" data-n="summary"></span> words</div></div>
+    <div class="arc-cell" data-cell="exhibits"><div class="arc-k">Tables and figures</div><div class="arc-v"><span class="arc-n" data-n="tables"></span> tables, <span class="arc-n" data-n="figures"></span> figures</div></div>
+    <div class="arc-cell" data-cell="supplement"><div class="arc-k">Supplement</div><div class="arc-v"><span class="arc-n" data-n="stables"></span> tables, <span class="arc-n" data-n="sfigures"></span> figures</div></div>
+    <div class="arc-cell" data-cell="refs"><div class="arc-k">References</div><div class="arc-v"><span class="arc-n" data-n="refs"></span></div></div>
+  </div>
+</header>

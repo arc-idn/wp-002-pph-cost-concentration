@@ -1,0 +1,385 @@
+# Supplementary appendix {#sec-supplement .unnumbered}
+
+## Supplementary Methods {#sec-supp-methods .unnumbered}
+
+### Conceptual framework and hypotheses {#sec-supp-framework .unnumbered}
+
+The framework links primary care use to hospital admissions and then to the distribution of costs across admissions. Admissions for ambulatory care sensitive conditions can reflect weak primary care, a high disease burden, easy access to hospitals or hospital coding practices. Studies use the rate of preventable admissions as an indicator of primary care performance only after adjusting for such factors [@rosano2013; @purdy2009]. A high provincial rate is equally consistent with weak primary care, high disease prevalence and good access to hospital beds. A multilevel analysis of 2023 JKN sample data reached the same conclusion for Indonesia, where lower rates of preventable hospitalisation can reflect limited hospital access rather than better primary care [@solikha2026].
+
+The mix of conditions shapes the distribution of costs across admissions. Admissions for cardiac or cerebrovascular events are less frequent and cost several times as much as admissions for gastroenteritis, which are frequent and inexpensive. A purchaser who pays per admission therefore faces a skewed cost distribution even when costs vary little within each condition. The unit price of care, admission volume and clinical case mix can each contribute to concentration. The analysis separates the three sources because each calls for a different purchasing response. The Lorenz curve and Gini coefficient describe the distribution of costs across admissions [@lorenz1905; @gastwirth1972]. Decompositions by population subgroup identify where inequality arises [@shorrocks1984; @kitagawa1955].
+
+The hypotheses guided interpretation and were not preregistered tests.
+
+1. We expect the costliest tenth of admissions to account for far more than a tenth of spending because a minority of admissions are for severe cardiovascular conditions.
+2. We expect concentration to change little from year to year unless the case mix changes, with the pandemic years as the main possible exception.
+3. We expect more admissions to account for most spending growth because JKN membership and hospital use both expanded.
+4. We expect concentration to vary more by clinical group than by province because admission costs depend mainly on the condition treated.
+5. We expect concentration to be greater when measured by patient because repeat admissions add to spending for the same patients.
+6. We expect the main Gini coefficient to change substantially only if the definition excludes the costliest admissions or the unit of analysis changes.
+7. We expect differences in cost per admission between island groups to reflect differences in cost within age bands more than differences in the age composition of admitted patients.
+
+
+### Data {#sec-supp-data .unnumbered}
+
+#### Source and sampling frame {.unnumbered}
+
+The BPJS Kesehatan Sample Data provide a sample of administrative claims for JKN members. We used a one per cent random household sample. The sample includes whole families and supports analysis by person and household, time trends, and rates with membership as the denominator. A claims-only sample would lack a membership denominator and the ability to track the same members over time, so it would not support rates per member or trends among the same members. A study of preventable hospitalisation in Indonesia used the related National Health Insurance Sample Data for 2023 [@solikha2026]. @stab-source identifies the common source for all subsequent figures.
+
+::: {#stab-source}
+
+```{r}
+# State the source and sampling frame once, from the denominator table.
+dn <- as.data.table(A$denom)
+tbl(data.frame(
+  Item = c("Data", "Claims file", "Sampling frame", "Sample size", "Weight variable", "Period analysed", "Unit of analysis", "Cost variable"),
+  Specification = c("BPJS Kesehatan Sample Data (JKN administrative claims), regular membership sample",
+    "Secondary and tertiary care claims (FKRTL)",
+    "One per cent random sample of households, not of individuals",
+    paste0(ri(as.numeric(dn$n[nrow(dn)])), " members in ", dn$yr[nrow(dn)]),
+    "PSTV15, the weight that projects the sample to national membership",
+    paste0(min(A$years), " to ", max(A$years), ", ", length(A$years), " years"),
+    "One inpatient episode (FKL10 = 2)",
+    "FKL48, the amount verified and paid")))
+```
+
+Source, sampling frame and unit of analysis. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+#### Cohort definition {.unnumbered}
+
+An inpatient claim counts as a preventable admission if the main diagnosis is on Indonesia's list of potentially preventable hospitalisations (INA-PPH, version 2). The main definition of the list contains `r Ni(hl$n_true_codes)` three-character codes from the International Classification of Diseases (ICD-10) [@arc2026list]. The unit of analysis is the inpatient episode, one claim row with FKL10 equal to 2. The definition of preventable hospitalisation excludes outpatient contacts. The cohort uses the main diagnosis (FKL17A) because the field records the disease that explains the stay after the patient has been examined. The hospital records the admission diagnosis (FKL15A) on arrival, often as a symptom. @stab-cohort-rules lists the decisions defining the cohort. A different reasonable choice at any step would change the result. The sensitivity analysis in the Results tests decisions for which alternatives are available, and @tbl-fields compares the two diagnosis fields.
+
+::: {#stab-cohort-rules}
+
+```{r}
+# List the cohort rules in the order they are applied.
+tbl(data.frame(
+  Step = c("Setting", "Diagnosis field", "Condition list", "Period", "Repeated claims", "Cost filter", "Weighting"),
+  Rule = c("Inpatient claims only (FKL10 = 2). Outpatient contacts are excluded.",
+    "The main diagnosis (FKL17A), truncated to three ICD-10 characters. The admission diagnosis (FKL15A) is counted as a comparison.",
+    paste0("One of the ", A$n_true_codes, " core codes of INA-PPH, version 2."),
+    paste0(min(A$years), " to ", max(A$years), " by year of admission. The sample is less complete in 2015 and 2016, so both years are left out."),
+    "A claim that two files of the sample carry counts once.",
+    "No cost filter. Zero-cost and very high-cost episodes are retained, and the effect of removing the costliest admissions is measured in the sensitivity analysis.",
+    "Every population figure is weighted by PSTV15. Unweighted counts appear only where the question concerns the sample itself.")))
+```
+
+The decisions that define the cohort. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+#### Period covered {.unnumbered}
+
+The analysis covers `r Ni(length(A$years))` years from `r Y(1)` to `r Y(8)`, by year of admission. The sample also includes claims from 2015 and 2016. Trends start in `r Y(1)` because the two earlier years are less complete [@arc2026pph]. We counted claims appearing in two sample files once.
+
+#### List of conditions {.unnumbered}
+
+The study defines potentially preventable hospitalisations using Indonesia's own list, adapted for the Indonesian setting. An Indonesian expert panel agreed on the list after comparing published lists [@arc2026list]. Definitions of ambulatory care sensitive conditions vary by country and study, changing the share of admissions counted as preventable [@purdy2009; @alfradique2009]. @stab-acsc-groups and @sfig-acsc-groups show how the codes are distributed across disease groups and the four condition types (acute, chronic, vaccine-preventable and other). Code counts and spending describe different aspects of each group. The Results show how the ranking by spending differs from the ranking by code count. The full list assigns each code to a condition, a disease group and a condition type (@stab-acsc-map).
+
+::: {#stab-acsc-groups}
+
+```{r}
+# Count the codes of the list by disease group and type.
+am <- as.data.table(A$acsc)[, .(codes = .N), by = .(disease_group, acsc_type)][order(-codes)]
+tbl(am[, .(`Disease group` = disease_group, `Condition type` = acsc_type, `ICD-10 codes` = codes)])
+```
+
+Codes on the list of preventable conditions, by disease group and condition type. Group names follow the list. 'Cancer' includes only benign lipoma, 'Rare conditions' includes cervical cancer, and 'Symptoms and signs' includes only hypovolaemic shock. Source: INA-PPH, version 2.
+
+:::
+
+::: {#sfig-acsc-groups}
+
+```{r}
+#| fig-height: 5.5
+#| fig-width: 7.09
+# drawn at the printed width of the text block (180 mm), so every label prints at its drawn size
+# Draw the code counts with black axes.
+ggplot(am, aes(reorder(disease_group, codes), codes, fill = acsc_type)) +
+  geom_col(width = .7) + coord_flip() +
+  scale_fill_manual(values = TYPE_COLS, name = NULL) +
+  labs(x = NULL, y = "Number of ICD-10 codes") + th(10, "top")
+```
+
+Distribution of codes on the list across disease groups, coloured by condition type. Source: INA-PPH, version 2.
+
+:::
+
+#### Weighting and denominator {.unnumbered}
+
+Every national figure is weighted with PSTV15, the household weight that projects the sample to national membership. Membership grew from `r Ni(yv(A$denom,"wpop",min(A$years))/1e6)` million in `r Y(1)` to `r Ni(yv(A$denom,"wpop",max(A$years))/1e6)` million in `r Y(8)`, so a constant number of admissions would imply a falling admission rate. Rates per 100,000 members use weighted membership in the same year as the denominator. @stab-denominator gives the denominator and average projection factor for each year. Weights vary by household, and the effective weight for each figure differs from the average.
+
+::: {#stab-denominator}
+
+```{r}
+# Report the denominator behind every rate.
+tbl(dn[, .(Year = yr, `Sample members` = ri(as.numeric(n)), `Weighted membership` = ri(as.numeric(wpop)),
+           `Implied weight` = rb(as.numeric(wpop) / as.numeric(n), 1))])
+```
+
+Weighted membership and sample size by year, with the implied average weight. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+#### Variables {.unnumbered}
+
+@stab-variables pairs each variable with its source field. Cost is the verified amount paid (FKL48). Payments outside the claim, including transport and out-of-pocket payments, are excluded, so cost measures only the JKN payer's burden. The last word of the Indonesian Case-Based Groups (INA-CBG) label is the payment system's only measure of severity.
+
+::: {#stab-variables}
+
+```{r}
+# List the derivation of each variable.
+tbl(data.frame(
+  Variable = c("Cost", "Episode", "Length of stay", "Death", "Condition type", "Disease group", "Severity", "Membership segment",
+               "Subsidy status", "Ward class", "Facility ownership", "Age", "Island group", "Catastrophic admission"),
+  Derivation = c("FKL48, verified and paid, in rupiah, weighted for national figures",
+    "One claim row with FKL10 = 2",
+    "Discharge date minus admission date, in days; a same-day stay counts as one day for bed-day rates",
+    "Discharge status recorded as death",
+    "Assigned per ICD-10 code on the list: acute, chronic, vaccine-preventable or other",
+    "Assigned per ICD-10 code on the same list",
+    "Read from the terminal word of the INA-CBG group label: RINGAN (mild), SEDANG (moderate) or BERAT (severe)",
+    "PSTV05 membership class: PBI national budget, PBI provincial budget, PPU, PBPU, non-worker",
+    "PBI (subsidised) vs non-PBI (contributory)",
+    "The ward class on the claim: I, II or III",
+    "Government or private, from the facility register",
+    "Age at admission, in completed years",
+    "Province mapped to Sumatra, Java, Bali and Nusa Tenggara, Kalimantan, Sulawesi, or Maluku and Papua",
+    "An episode above the 90th percentile of episode cost")))
+```
+
+Variables and the claims field used to derive each variable. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+#### Data checks {.unnumbered}
+
+To check the cohort, we traced admissions from raw claim rows to the analysis. The sample contained `r Ni(DN$n_rows)` inpatient claims on the list from `r Ni(DN$n_persons)` distinct people in `r Ni(DN$n_households)` households. Weighted to national membership, the claims represented `r Ni(hl$total_epi_w)` admissions. @stab-flow reports each step of the cohort flow. The unit of analysis is the admission, and the patient-level analysis in the Results groups the admissions by patient.
+
+::: {#stab-flow}
+
+```{r}
+# Report the derivation of the cohort, from raw rows to admissions.
+ff <- dp("f0_flow")
+tbl(ff[, .(Step = step, Value = ri(value))])
+```
+
+From raw inpatient rows on the list to the admissions analysed. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+The fields used in the analysis were almost complete in every year. Every row contained the main diagnosis, length of stay and case-mix group. In every year, more than `r P(floor(10*min(dp("q_completeness")$cost_positive))/10)` of rows had a positive cost (@stab-completeness).
+
+::: {#stab-completeness}
+
+```{r}
+# Report field completeness by year.
+qc <- dp("q_completeness")
+tbl(qc[, .(Year = yr, `Raw admissions` = ri(episodes), `Diagnosis present` = pct(dx_present), `Cost positive` = pct(cost_positive),
+           `Length of stay usable` = pct(los_usable), `Case-mix group present` = pct(inacbg_present))])
+```
+
+Completeness of the fields used in the analysis, by year. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+The condition type Other includes conditions of pregnancy, newborns and infants and accounted for only `r P(dp("q_unclassified")$share_cost[dp("q_unclassified")$acsc_type=="Other"],1)` of preventable spending (@stab-unclassified).
+
+::: {#stab-unclassified}
+
+```{r}
+# Report the share of spending outside the named types.
+qu <- dp("q_unclassified")
+tbl(qu[, .(Type = acsc_type, Admissions = ri(episodes), `Spending (Rp billion)` = rb(cost_b, 0), `Share of spending` = pct(share_cost))])
+```
+
+Admissions and spending by condition type, including the type Other. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+A small share of rows carries a large share of the projection weight. The most heavily weighted one per cent of rows accounts for `r P(DN$weight_top1_share)` of total weight (@stab-weight-tail and @stab-weight-influence). The concentration of weights limits how finely the data can be broken down. Estimates based on a few heavily weighted records are less precise than the decimal places suggest.
+
+::: {#stab-weight-tail}
+
+```{r}
+# Report the percentiles of the weight.
+qw <- dp("q_weight_tail")
+tbl(qw[, .(Percentile = percentile, `Survey weight` = rb(weight, 2))])
+```
+
+Distribution of the survey weight across episodes. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+::: {#stab-weight-influence}
+
+```{r}
+# Report the weight held by the heaviest rows.
+qi <- dp("q_weight_influence")
+tbl(qi[, .(`Heaviest rows` = paste0("Top ", top_rows_pct, "%"), `Share of total weight` = pct(share_of_weight))])
+```
+
+Share of the national projection that rests on the most heavily weighted rows. Source: BPJS Kesehatan Sample Data.
+
+:::
+
+
+### Measures and analysis {#sec-supp-analysis .unnumbered}
+
+#### Outcome and cost {.unnumbered}
+
+The outcome was the cost of a preventable inpatient admission. Cost was the verified amount paid (FKL48), weighted to national membership with PSTV15. A catastrophic admission cost more than the weighted 90th percentile of cost per admission (Rp `r N(A$cost_p90/1e6,1)` million). Billions are 10^9^ rupiah and trillions are 10^12^ rupiah. The admission rate is the weighted number of admissions per 100,000 weighted members in the same year.
+
+#### Measures of concentration {.unnumbered}
+
+The Lorenz curve plots the cumulative share of spending by the cumulative share of admissions, from cheapest to costliest. The diagonal represents perfectly even spending [@lorenz1905]. The Gini coefficient summarises the gap between the Lorenz curve and the diagonal. The coefficient ranges from zero when every admission costs the same to one when a single admission accounts for all spending [@gastwirth1972]. Purchasers can read the same distribution directly from the spending shares of the costliest 1, 5, 10 and 20 per cent of admissions and of each cost decile. For each measure, @stab-statistics lists the assumption that would change the measure most.
+
+::: {#stab-statistics}
+
+```{r}
+# Describe each measure with the assumption that would change it.
+tbl(data.frame(
+  Measure = c("Gini coefficient", "Top decile share", "Top percentile share", "Lorenz curve", "Pareto ordering",
+              "Between and within decomposition", "Shift-share", "Kitagawa decomposition", "Spearman rank correlation"),
+  `What it shows` = c("Inequality of cost across admissions: 0 when every admission costs the same, 1 when one admission holds everything",
+    "Share of total spending held by the costliest tenth of admissions",
+    "Share of total spending held by the costliest hundredth of admissions",
+    "Cumulative share of spending by cumulative share of admissions",
+    "Conditions ranked by spending, with cumulative shares",
+    "How much of the total inequality lies between groups and how much lies inside groups",
+    "A change in spending split into a volume part and a unit-cost part",
+    "A gap in cost per admission split into an age-composition part and a within-age part",
+    "Whether the ranking of conditions holds from year to year"),
+  `Sensitive to` = c("The upper tail, and the choice of the admission or the patient as the unit",
+    "The upper tail, more bluntly",
+    "Extreme values almost entirely",
+    "Little, because the curve shows the whole distribution",
+    "The grouping level, condition or ICD-10 code",
+    "The number of groups, because more groups mechanically raise the between share",
+    "The choice of base year",
+    "The width of the age bands",
+    "The number of conditions common to both years"),
+  check.names = FALSE))
+```
+
+Measures, what they show and what can change each estimate.
+
+:::
+
+#### Sources of concentration {.unnumbered}
+
+The analysis used three decompositions to identify sources of concentration. A shift-share decomposition split the change in spending between the first and last years into contributions from admission volume, cost per admission and their interaction. We repeated the decomposition within each disease group. The Gini decomposition split total inequality into differences between groups in a classification, differences within groups and an overlap term for group cost distributions that cross [@shorrocks1984]. We repeated the decomposition for `r Ni(nrow(gdc))` classifications: disease group, condition type, province, membership segment, ward class, age group, facility ownership and island group. A Kitagawa decomposition split the gap in cost per admission between a subgroup and the national figure into contributions from the age composition of admitted patients and from cost within age bands [@kitagawa1955].
+
+#### Age-sex standardisation {.unnumbered}
+
+Crude comparisons of cost per admission, length of stay and case fatality can mislead because admission groups differ by age and sex. Each comparison is directly standardised for age and sex. We used 10-year age bands from 0 to 9 years through 70 to 79 years, and a band for ages 80 years or more, by sex, giving `r Ni(ADJ$meta$n_strata)` strata in all. The standard is the weighted age and sex distribution of all `r Ni(ADJ$meta$n_patients)` sampled patients with a preventable admission from `r Y(1)` to `r Y(8)`. We counted each patient once in the latest year of admission, using age at admission and the largest weight for that year. Within each stratum, we weighted mean cost, mean length of stay and the share of admissions ending in death in the same way as the crude values. We calculated the standardised value for each group by weighting the group's value in each stratum by the standard share and summing across strata. Cost per bed-day is the standardised cost per admission divided by the standardised length of stay. The comparison by sex is standardised for age only. Standardised comparisons cover condition type, recorded severity and both together, ward class within condition type (cost per bed-day), membership segment, subsidy status, ward class, facility ownership, island group, province, sex and, for case fatality, disease group.
+
+Provincial admission rates per 100,000 members are standardised in the same way to the weighted age and sex distribution of all `r Ni(ADJ$meta$n_members_2024)` sampled members in 2024. Membership in 2024 is the denominator for the provincial rates. We used age in 2024 for both admissions and members. The 95% interval treats member counts as fixed. The numerator holds all preventable admissions from 2017 to 2024, so the provincial rates are cumulative and are not annual rates.
+
+If a group has no admissions in a stratum, we exclude the stratum and rescale the standard over the strata present. We report n/a when strata without admissions make up more than a quarter of the standard. The rule applies to the condition type Other, covering conditions of pregnancy, newborns and infants, and to every cell of that type. The rule also applies to the disease groups of maternal conditions, conditions of the newborn, and helminth and parasitic diseases, and to the few admissions without a recorded membership segment or province. Every other reported group lacks at most `r P(100*ADJ$meta$lack_max_printed,1)` of the standard, and every province has members in every stratum. We excluded `r Ni(ADJ$meta$n_left_out)` sampled admissions (`r P(ADJ$meta$pct_left_out,1)` of weighted admissions) with no recorded age or sex from the standardised estimates only.
+
+Counts, spending and spending shares, the spending tables for conditions, ICD-10 codes and disease groups, the decompositions, the concentration measures, the trends and the results by age group remain crude. These results describe how preventable spending is distributed, and several conditions occur only at some ages. The Kitagawa decomposition by island group and membership segment separates age composition from cost within age bands. The supplementary tables give the crude value of every standardised comparison alongside the standardised value. Standardisation removes differences in age and sex. Differences in severity, comorbidity and the route to hospital remain.
+
+#### Sensitivity of estimates {.unnumbered}
+
+The costliest decile's share measures concentration at the upper end of the cost distribution directly, and the main Gini coefficient is sensitive to the upper end. A defensible change in definition can therefore shift both estimates. We recalculated both measures under `r Ni(nrow(sv))` specifications, comprising the published specification and `r Ni(nrow(sv)-1)` variants that each changed one decision. Variants used weighted or unweighted data, capped costs at the 99th and 99.9th percentiles, or excluded deaths, long stays or the costliest decile. Other variants restricted the cohort to chronic or acute conditions, the first or last year, or government or private facilities, or changed the unit from admission to patient. We also removed each disease group and each condition type in turn to test whether any single group or type accounted for the result. We treated a change of more than `r Dd("thr_gini")` in the Gini coefficient as material.
+
+#### Concentration by patient {.unnumbered}
+
+We grouped admissions by patient using the person identifier in the claims data. We summed spending for each patient before recalculating the concentration measures. The paper reports only the resulting summary figures.
+
+#### Inference and limits {.unnumbered}
+
+All estimates are descriptive. We report weighted point estimates without confidence intervals, except for provincial admission rates standardised for age and sex, which have 95% intervals. The one per cent household sample entails material sampling uncertainty for small provinces and small cells. The list determines whether the diagnosis qualifies an admission as preventable, without information on whether the patient received care. The estimates therefore do not identify causal effects.
+
+
+### Full list of conditions {#sec-supp-list .unnumbered}
+
+Every result depends on which codes are classified as preventable. Readers who question a group's inclusion can count the codes in the group and assess the sensitivity of the totals. @stab-acsc-type and @stab-acsc-map list the codes. @stab-cond-full, @stab-icd-full and @stab-group-full rank conditions, codes and groups by spending. @stab-decile-full, @stab-age-full, @stab-inacbg-full, @stab-hicost-full, @stab-catcond-full and @stab-quad-full give the remaining Results tables in full.
+
+::: {#stab-acsc-type}
+
+```{r}
+# Count the codes by condition type.
+am2 <- as.data.table(A$acsc_map)
+tbl(am2[, .(`Codes on the list` = .N), by = .(`Condition type` = acsc_type)][order(-`Codes on the list`)])
+```
+
+Codes on the list of preventable conditions by condition type. Source: INA-PPH, version 2.
+
+:::
+
+::: {#stab-acsc-map}
+
+```{r}
+# Report the full mapping of codes.
+addXL("28_acsc_list", am2)
+tbl(am2[, .(`ICD-10` = icd3, Condition = disease_name, `Disease group` = disease_group, Type = acsc_type)])
+```
+
+The condition, disease group and condition type for every code on the list. Source: INA-PPH, version 2.
+
+:::
+
+### Methods and cohort definition in one table {#sec-supp-method-table .unnumbered}
+
+@stab-method-summary summarises the data source, cohort definition and weighting.
+
+::: {#stab-method-summary}
+
+```{r}
+# State the method and cohort definition in one table.
+vd <- data.frame(
+  Aspect = c("Source", "Unit of analysis", "Case definition", "Level of care", "Cost field", "Codes on the list", "Period", "Projection weight"),
+  Specification = c("BPJS Kesehatan Sample Data, regular membership (one per cent household sample)", "Inpatient episode", "Main diagnosis (FKL17A) at three characters, on the list",
+                    "FKL10 = 2 (inpatient)", "FKL48 (verified and paid cost)", paste0(hl$n_true_codes, " three-character ICD-10 codes (INA-PPH, version 2, core)"),
+                    "2017 to 2024, by year of admission", "PSTV15, projecting the sample to national membership"))
+addXL("00_method", vd); tbl(vd)
+```
+
+Methods and cohort definition in one reference table.
+
+:::
+
+
+### Data still required {#sec-supp-required .unnumbered}
+
+Estimating how much preventable spending might be averted through primary care requires information on the care patients received before admission. A companion study linked preventable admissions to the same patients' primary care claims in the year before admission [@arc2026nocontact]. The next step is to add the diagnoses recorded and the medicines dispensed at those visits. The more detailed linkage would show whether an admission followed no recorded primary care contact, recorded contact without continuing treatment, or continuing treatment.
+
+Distinguishing clinical burden from coding practice requires information on how hospitals choose diagnosis codes at admission and discharge. Comparing both codes with medical records in a sample of hospitals would show how often the main diagnosis identifies the disease that caused the admission.
+
+Interpreting differences between provinces requires measures of access to primary care and hospital beds. Data on facility supply, workforce, distance and medicine availability would help distinguish strong primary care from limited hospital access as explanations for a low admission rate. Estimates for small provinces also need larger samples or design-based measures of uncertainty.
+
+Assessing whether the rise in admissions reflects need requires data on disease burden and changes in coding and tariffs. Comparable measures of clinical severity independent of the case-mix group would allow analysts to distinguish differences in clinical severity from differences in payment labels. More complete claims for 2015 and 2016 would extend the series by two years.
+
+
+::: {#stab-causal}
+
+```{r}
+# Describe the designs that could answer the causal question.
+tbl(data.frame(
+  Design = c("Link the inpatient claim to the same patient's earlier outpatient claims",
+             "Difference-in-differences around a primary-care policy change",
+             "Instrumental variable based on distance or facility supply",
+             "Cluster-randomised trial of an ambulatory care intervention"),
+  `What the design would identify` = c(
+    "Whether an admission was preceded by contact with primary care, and at what interval. The link turns list membership into an observed care pathway.",
+    "Whether preventable admissions fell in areas exposed to the change, relative to areas not exposed, net of common trends.",
+    "Whether variation in access that is plausibly unrelated to underlying illness changes the admission rate.",
+    "Whether the intervention causes fewer preventable admissions, with the assignment mechanism known."),
+  `What the design requires` = c(
+    "The patient identifier joined across outpatient and inpatient claims.",
+    "A dated, geographically staggered policy with a credible comparison group, and pre-period trends that can be shown rather than assumed.",
+    "An instrument that moves access without moving illness, a strong and testable claim in itself.",
+    "Field implementation, ethical approval and a follow-up long enough for admissions to accumulate."),
+  Feasibility = c("High. The outpatient claims are in the same sample.", "Medium. Depends on identifying a suitable policy.",
+                  "Low to medium. Instruments in this setting are contestable.", "Low within the claims data. The design is a separate study."),
+  check.names = FALSE))
+```
+
+Four designs for causal inference, with the effect each design would identify and the data each would require.
+
+:::
+
+{{< include sections/s01b_guide.qmd >}}

@@ -1,15 +1,16 @@
+# Render: quarto render pph_cost_concentration_paper.qmd --cache-refresh
 project:
   type: default
   render:
-    - report_pph_cost.qmd
+    - pph_cost_concentration_paper.qmd
   post-render:
-    - disclosure/round3/apply_round3.py
-    - disclosure/gate.py
+    - style/arc_header_counts.ts   # counts in the header (words, tables and figures, references), read from the page
+    - style/inline_svg.py          # SVG figures placed in the page so that their text uses the page's Open Sans
 lang: en-GB
 format:
   html:
-    theme: [default, R/_arc/arc-report.scss]
-    css: [R/arc_report_quarto.css, R/paper.css]
+    theme: [default, style/arc-report.scss]
+    css: [style/arc_report_quarto.css, style/paper.css]
     toc: true
     toc-location: left
     toc-depth: 3
@@ -18,23 +19,38 @@ format:
       sidebar-width: 300px
       body-width: 880px
       margin-width: 60px
-    number-sections: true
     embed-resources: true
     anchor-sections: true
     fig-cap-location: bottom
     tbl-cap-location: top
-    fig-width: 9
-    fig-height: 5
     fig-format: svg
     html-math-method: mathml
     lightbox: true
-    include-after-body: R/mobile_toc.html
+    include-after-body: style/mobile_toc.html
 crossref:
   title-delim: "."
+  custom:                          # supplement of the paper: Figure S1 ... and Table S1 ...
+    - kind: float
+      key: sfig
+      reference-prefix: "Figure S"
+      caption-prefix: "Figure S"
+      space-before-numbering: false
+    - kind: float
+      key: stab
+      reference-prefix: "Table S"
+      caption-prefix: "Table S"
+      space-before-numbering: false
+      caption-location: top
 execute:
   echo: false
   warning: false
   message: false
+  cache: true                      # prose-only edits re-render in about a minute; --cache-refresh before a data or code edition
+knitr:
+  opts_chunk:
+    autodep: true
 bibliography: references.bib
-csl: R/apa.csl
+csl: style/apa.csl
 link-citations: true
+citations-hover: true             # a hover on a citation shows the reference
+crossrefs-hover: true             # a hover on "Figure N" shows the figure itself
